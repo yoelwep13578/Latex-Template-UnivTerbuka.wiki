@@ -18,7 +18,7 @@ Pengembangan proyek ini didasarkan pada beberapa tujuan utama:
 
 3. **Literasi Teknologi**: Memperkenalkan _type-setting system_ LaTeX sebagai alternatif yang lebih stabil dan bertenaga dibandingkan pengolah kata (_word processor_).
 
-## Harapan dan Visi Ke Depan
+## Harapan dan Visi ke Depan
 
 Melalui penggunaan _template_ ini, diharapkan tercipta sebuah lingkungan akademik yang lebih pas dengan poin-poin harapan sebagai berikut:
 
