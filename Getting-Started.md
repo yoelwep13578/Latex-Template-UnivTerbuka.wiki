@@ -50,7 +50,7 @@ Distribusi LaTeX adalah paket lengkap yang berisi sistem _typesetting_ TeX, baha
 ![Linux](https://img.shields.io/badge/Linux-k?style=flat-square&logo=linux&logoColor=black&color=ffff00)
 ![Mac](https://img.shields.io/badge/MacOS-k?style=flat-square&logo=apple&color=333333)
 
-Instalasinya sangat mudah. Silakan klik tulisan MacTeX di atas, lalu _download_ sesuai sistem operasi yang Anda gunakan, kemudian jalankan _installer_ dan mulai lakukan proses instalasi seperti biasa.
+Distribusi MikTeX hanya memiliki versi dasar (_base_) sehingga ukurannya kecil, yang berarti Anda perlu menginstal _package_ LaTeX lain yang diperlukan. Instalasinya sangat mudah. Silakan klik tulisan MikTeX di atas, lalu _download_ sesuai sistem operasi yang Anda gunakan, kemudian jalankan _installer_ dan mulai lakukan proses instalasi seperti biasa.
 
 > [!NOTE]
 > MikTeX juga dapat diinstal melalui _terminal_ dengan menjalankan perintah ini:
@@ -61,11 +61,20 @@ Instalasinya sangat mudah. Silakan klik tulisan MacTeX di atas, lalu _download_ 
 > winget install MiKTeX.MiKTeX
 > ```
 
+Setelah instalasi MikTeX selesai, silakan instal beberapa _package_ tambahan dengan cara berikut:
+
+1. Buka aplikasi MikTeX Console (ada di _start menu_)
+2. Pada halaman _sidebar Overview_, pilih **Switch to administrator mode**
+3. Pilih _Settings_ di _sidebar_ kiri, lalu pilih _tab General_
+4. Pada bagian _"you can choose whether missing packages are to be installed on-the-fly"_, pilih/ganti pilihannya menjadi _"Always install missing packages on-the-fly"_
+
+Setelah mengubah setelan tersebut, MikTeX langsung menginstal _package_ yang diperlukan oleh _template_ ini saat Anda memakainya.
+
 #### [**TexLive**](https://https://www.tug.org/texlive/)
 ![Windows](https://img.shields.io/badge/Windows-k?style=flat-square&logo=windows&color=blue)
 ![Linux Recommended](https://img.shields.io/badge/Linux-k?style=flat-square&logo=linux&logoColor=white&label=Direkomendasikan%20untuk&color=ffff00)
 
-Instalasinya sangat mudah. Silakan klik tulisan TeXLive di atas, lalu _download_ sesuai sistem operasi yang Anda gunakan, kemudian jalankan _installer_ dan mulai lakukan proses instalasi seperti biasa.
+Distribusi TeXLive memiliki versi yang beragam, dimulai dari versi dasar (_base_) hingga versi _full_. Instalasinya sangat mudah. Silakan klik tulisan TeXLive di atas, lalu _download_ sesuai sistem operasi yang Anda gunakan, kemudian jalankan _installer_ dan mulai lakukan proses instalasi seperti biasa.
 
 > [!NOTE]
 > TeXLive juga dapat diinstal melalui _terminal_ dengan menjalankan perintah ini:
@@ -91,6 +100,6 @@ Instalasinya sangat mudah. Silakan klik tulisan TeXLive di atas, lalu _download_
 #### [**MacTeX**](https://www.tug.org/mactex/mactex-download.html)
 ![Mac Recommended](https://img.shields.io/badge/MacOS-k?style=flat-square&logo=apple&label=Direkomendasikan%20untuk&color=333333)
 
-Instalasinya sangat mudah. Silakan klik tulisan MacTeX di atas, lalu _download_ sesuai sistem operasi yang Anda gunakan, kemudian jalankan _installer_ dan mulai lakukan proses instalasi seperti biasa.
+Distribusi MacTeX sama saja seperti TeXLive. Instalasinya sangat mudah. Silakan klik tulisan MacTeX di atas, lalu _download_ sesuai sistem operasi yang Anda gunakan, kemudian jalankan _installer_ dan mulai lakukan proses instalasi seperti biasa.
 
 ### _Text/Code Editor_
