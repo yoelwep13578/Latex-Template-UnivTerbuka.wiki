@@ -64,9 +64,9 @@ Distribusi MikTeX hanya memiliki versi dasar (_base_) sehingga ukurannya kecil, 
 Setelah instalasi MikTeX selesai, silakan instal beberapa _package_ tambahan dengan cara berikut:
 
 1. Buka aplikasi MikTeX Console (ada di _start menu_)
-2. Pada halaman _sidebar Overview_, pilih **Switch to administrator mode**
+2. Pada halaman _sidebar Overview_, pilih **_Switch to administrator mode_**
 3. Pilih _Settings_ di _sidebar_ kiri, lalu pilih _tab General_
-4. Pada bagian _"you can choose whether missing packages are to be installed on-the-fly"_, pilih/ganti pilihannya menjadi _"Always install missing packages on-the-fly"_
+4. Pada bagian _"you can choose whether missing packages are to be installed on-the-fly"_, pilih/ganti pilihannya menjadi **_Always install missing packages on-the-fly_**
 
 Setelah mengubah setelan tersebut, MikTeX langsung menginstal _package_ yang diperlukan oleh _template_ ini saat Anda memakainya.
 
