@@ -52,7 +52,7 @@ Distribusi LaTeX adalah paket lengkap yang berisi sistem _typesetting_ TeX, baha
 
 Distribusi MikTeX hanya memiliki versi dasar (_base_) sehingga ukurannya kecil, yang berarti Anda perlu menginstal _package_ LaTeX lain yang diperlukan. Instalasinya sangat mudah. Silakan klik tulisan MikTeX di atas, lalu _download_ sesuai sistem operasi yang Anda gunakan, kemudian jalankan _installer_ dan mulai lakukan proses instalasi seperti biasa.
 
-> [!NOTE]
+> [!TIP]
 > MikTeX juga dapat diinstal melalui _terminal_ dengan menjalankan perintah ini:
 > 
 > **Windows** `winget`
@@ -76,7 +76,7 @@ Setelah mengubah setelan tersebut, MikTeX langsung menginstal _package_ yang dip
 
 Distribusi TeXLive memiliki versi yang beragam, dimulai dari versi dasar (_base_) hingga versi _full_. Instalasinya sangat mudah. Silakan klik tulisan TeXLive di atas, lalu _download_ sesuai sistem operasi yang Anda gunakan, kemudian jalankan _installer_ dan mulai lakukan proses instalasi seperti biasa.
 
-> [!NOTE]
+> [!TIP]
 > TeXLive juga dapat diinstal melalui _terminal_ dengan menjalankan perintah ini:
 > 
 > **Debian** dan turunannya
@@ -119,7 +119,7 @@ TeX Studio dikenal sebagai alat bantu penulisan LaTeX yang memiliki banyak fitur
 
 Jika tertarik, Anda dapat menginstal Tex Studio dengan mengeklik tulisan TeX Studio untuk diarahkan ke pengunduhan, kemudian _download_ dan jalankan untuk melakukan proses instalasi seperti biasanya.
 
-> [!NOTE]
+> [!TIP]
 > Anda dapat menginstalnya melalui terminal dengan menjalankan perintah berikut.
 > 
 > **Windows**
@@ -156,7 +156,7 @@ Sebelumnya, TeX Studio merupakan pemisahan/salinan dari TeX Maker---TeX Maker ad
 
 Jika tertarik, Anda dapat menginstal alat ini dengan mengeklik tulisan Tex Maker di atas untuk diarahkan menuju pengunduhan, kemudian _download_ dan jalankan untuk memulai proses instalasi seperti biasa.
 
-> [!NOTE]
+> [!TIP]
 > Anda dapat menginstalnya melalui terminal dengan menjalankan perintah berikut.
 > 
 > **Windows**
@@ -192,7 +192,7 @@ VS Code (Visual Studio Code) umumnya dipakai oleh kalangan _coder_, _programmer_
 
 Jika Anda tertarik, Anda dapat mengeklik tulisan VS Code di atas untuk diarahkan ke pengunduhan VS Code, setelah di-_download_, jalankan dan mulai proses instalasi seperti biasa.
 
-> [!NOTE]
+> [!TIP]
 > Anda dapat menginstalnya melalui terminal dengan menjalankan perintah berikut.
 > 
 > **Windows**
@@ -222,14 +222,328 @@ Setelah VS Code terinstal, silakan pasang _extension_ LaTeX Workspace.
 > VS Code dan sejenisnya merupakan _editor_ berbasis _web_ serta menjalankan _Language Server Protocol_ sebagai penunjang _auto-complete_-nya. Memakai VS Code untuk menulis dokumen LaTeX mungkin terasa _overkill_ karena alat ini memiliki banyak fitur (di luar kebutuhan LaTeX) dan memerlukan _resource_ komputer yang agak besar.
 
 
-# Men-_download Template_
+# Memperoleh _Template_
+
+## Macam-macam _Template_
 
 Repositori ini menyediakan beberapa _template_ sebagai berikut.
 
-- **Artikel Ilmiah**. _Template_ untuk penyusunan karya tulis artikel ilmiah
-- **Artikel**. _Template_ untuk tugas tutorial (_online_, _webinar_, dll.) berbentuk artikel
-- **Makalah**. _Template_ untuk tugas tutorial (_online_, _webinar_, dll.) berbentuk makalah
-- **Tugas Tutorial**. _Template_ untuk tugas tutorial (_online_, _webinar_, dll.) biasa
-- **Diskusi Tutorial**. _Template_ untuk diskusi tutorial (_online_, _webinar_, dll.) mingguan
+- **Artikel Ilmiah**. _Template_ untuk penyusunan karya tulis artikel ilmiah.
+- **Artikel**. _Template_ untuk tugas tutorial (_online_, _webinar_, dll.) berbentuk artikel.
+- **Makalah**. _Template_ untuk tugas tutorial (_online_, _webinar_, dll.) berbentuk makalah.
+- **Tugas Tutorial**. _Template_ untuk tugas tutorial (_online_, _webinar_, dll.) biasa.
+- **Diskusi Tutorial**. _Template_ untuk diskusi tutorial (_online_, _webinar_, dll.) mingguan.
+
+Semua _template_ di atas memiliki tiga edisi sebagai berikut.
+
+- **With Example**. _Template_ edisi ini memiliki isi/konten yang cukup banyak untuk memuat pameran (_showcase_) semua fitur, contoh pemakaian, dan contoh tampilannya. Edisi ini hanya disarankan untuk di-_compile_ dengan metode [menulis _offline_/_compile_ sendiri](#menentukan-metode-kompilasi) atau di-_compile_ memakai layanan _online_ selain Overleaf. Pilihlah versi ini jika Anda ingin membaca dan melihat-lihat contoh dokumennya terlebih dulu.
+
+> [!NOTE]
+> Jika edisi With Example digunakan di Overleaf, kemungkinan besar _template_ ini tidak bisa di-_compile_ karena terkena [_compile timed out_](https://www.overleaf.com/learn/how-to/Overleaf_plan_limits).
+
+- **Rewritten Showcase**. _Template_ edisi ini memiliki isi/konten berupa contoh karya tulis yang ditulis kembali (_rewrite_) dengan _template_ ini. Edisi ini tidak dimasukkan ke dalam _Release_, melainkan hanya ditaruh di _compiler online_ Crixet supaya Anda dapat melihat contoh penulisannya secara mandiri.
+
+  ![Artikel Ilmiah](https://img.shields.io/badge/Artikel%20Ilmiah-Bet?style=flat-square&color=black) [Kapabilitas](https://app.crixet.com/?u=c6757643-482b-4976-9e45-7ca5fcaa41f8&pg=1&m=main.tex&d=7) <br>
+  ![Artikel Ilmiah](https://img.shields.io/badge/Artikel%20Ilmiah-Bet?style=flat-square&color=black) [Metode Jaringan](https://app.crixet.com/?u=333065a5-4d01-49a6-a82a-58ef805d6270&pg=1&m=main.tex&d=7) <br>
+  ![Artikel Tugas](https://img.shields.io/badge/Artikel%20(Tugas)-Bet?style=flat-square&color=black) [Pendidikan Kewarganegaraan](https://app.crixet.com/?u=ca2f55bb-70ad-432b-9ff2-e1d6b7ad74a6&pg=1&m=main.tex&d=7) <br>
+  ![Makalah Tugas](https://img.shields.io/badge/Makalah%20(Tugas)-Bet?style=flat-square&color=black) [Bahasa Indonesia](https://app.crixet.com/?u=b0986b9f-bd8d-4f21-b614-fba1e734453e&pg=1&m=main.tex&d=7) <br>
+  ![Buku Tugas Tutorial](https://img.shields.io/badge/Buku%20Tugas-Bet?style=flat-square&color=black) [Manajemen](https://app.crixet.com/?u=80cda949-1bb4-4286-8f36-c15526743a89&pg=1&m=main.tex&d=7) <br>
+  ![Jawaban Diskusi Tutorial](https://img.shields.io/badge/Jawaban%20Diskusi-Bet?style=flat-square&color=black) [Komputer 1](https://app.crixet.com/?u=16ac98c0-cded-4485-880a-c19b2f93ba7a&pg=1&m=main.tex)
+
+- **Simple**. _Template_ edisi ini hanya berisi satu paragraf _dummy_ di setiap bagian (kosongan). Edisi ini dapat digunakan di _compiler online_ seperti Overleaf, Crixet, atau di-_compile_ sendiri secara _offline_. Pilihlah edisi ini jika Anda ingin memakai _template ini_ secara langsung.
+
+## Men-_download Template_
+
+Setelah membaca keterangan di atas, Anda dapat men-_download template_ ini dengan cara _download_ dari _source_ (men-_download_ dari _master/main_), cara selektif melalui _release_, atau pilih sendiri di bawah ini.
+
+**_Source Master_ dan _Release_**
+
+[![Clone Main sebagai Zip](https://img.shields.io/badge/Main-Clone_sebagai_Zip-303030?style=for-the-badge&logoColor=white&logo=git)](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/archive/refs/heads/main.zip)
+[![Download dari Release](https://img.shields.io/github/v/tag/yoelwep13578/Latex-Template-UnivTerbuka?style=for-the-badge&logo=github&label=Download%20dari%20Release&color=EF2D5E)](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/releases/latest)
+
+> [!TIP]
+> _Source template_ ini juga dapat di-_clone_ dengan menggunakan perintah Git.
+> ```bash
+> git clone https://github.com/yoelwep13578/Latex-Template-UnivTerbuka.git ~/Downloads/Latex-Template-UnivTerbuka
+> ```
+
+**Pilih Sendiri**
+
+| Simple |
+|--------|
+| [![Artikel Biasa](https://img.shields.io/badge/Artikel_Biasa-303030?style=for-the-badge&logoColor=white&logo=GoogleDocs)](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/releases/download/v1.3.1/Template.Artikel---Simple---v1.3.1.zip) [![Artikel Ilmiah](https://img.shields.io/badge/Artikel_Ilmiah-303030?style=for-the-badge&logoColor=white&logo=GoogleDocs)](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/releases/download/v1.3.1/Template.Artikel.Ilmiah---Simple---v1.3.1.zip) [![Makalah](https://img.shields.io/badge/Makalah-303030?style=for-the-badge&logoColor=white&logo=GoogleDocs)](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/releases/download/v1.3.1/Template.Makalah---Simple---v1.3.1.zip) [![Lembar Jawaban Diskusi](https://img.shields.io/badge/Lembar_Jawaban_Diskusi_Tutorial-303030?style=for-the-badge&logoColor=white&logo=GoogleDocs)](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/releases/download/v1.3.1/Template.Diskusi.Tutorial---Simple---v1.3.1.zip) [![Buku Jawaban Tugas](https://img.shields.io/badge/Buku_Jawaban_Tugas_Tutorial-303030?style=for-the-badge&logoColor=white&logo=GoogleDocs)](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/releases/download/v1.3.1/Template.Tugas.Tutorial---Simple---v1.3.1.zip) |
+
+| With Example |
+|--------------|
+| [![Artikel Biasa](https://img.shields.io/badge/Artikel_Biasa-303030?style=for-the-badge&logoColor=white&logo=GoogleDocs)](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/releases/download/v1.3.1/Template.Artikel---With.Example---v1.3.1.zip) [![Artikel Ilmiah](https://img.shields.io/badge/Artikel_Ilmiah-303030?style=for-the-badge&logoColor=white&logo=GoogleDocs)](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/releases/download/v1.3.1/Template.Artikel.Ilmiah---With.Example---v1.3.1.zip) [![Makalah](https://img.shields.io/badge/Makalah-303030?style=for-the-badge&logoColor=white&logo=GoogleDocs)](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/releases/download/v1.3.1/Template.Makalah---With.Example---v1.3.1.zip) [![Lembar Jawaban Diskusi](https://img.shields.io/badge/Lembar_Jawaban_Diskusi_Tutorial-303030?style=for-the-badge&logoColor=white&logo=GoogleDocs)](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/releases/download/v1.3.1/Template.Diskusi.Tutorial---With.Example---v1.3.1.zip) [![Buku Jawaban Tugas](https://img.shields.io/badge/Buku_Jawaban_Tugas_Tutorial-303030?style=for-the-badge&logoColor=white&logo=GoogleDocs)](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/releases/download/v1.3.1/Template.Tugas.Tutorial---With.Example---v1.3.1.zip) |
+
 
 # Menyiapkan _Template_
+
+Setelah Anda men-_download template_ ini, Anda perlu mengatur penempatan _folder_ agar rapi dan mudah dijangkau. LaTeX sebenarnya berbentuk dari banyak _file_ dan _folder_ sehingga harus diperlakukan dan disimpan selayaknya _folder_ proyek.
+
+Ibaratnya, jika Anda menyusun dokumen menggunakan _word processor_, biasanya akan disimpan sebagai satu _file_ seperti struktur ini:
+
+```
+Dokumen Kuliah
+├── Diskusi Sesi 1 - STSI9999.docx
+├── Diskusi Sesi 2 - STSI9999.odt
+├── Diskusi Sesi 3 - STSI9999.docx
+├── Tugas 1 - STSI9999.odt
+├── Diskusi Sesi 4 - STSI9999.docx
+└── ...
+```
+
+Sedangkan jika Anda menyusun dokumen menggunakan LaTeX, Anda perlu menyimpannya sebagai _folder_ proyek seperti ini:
+
+```
+Dokumen Kuliah
+├── 🗁 Diskusi Sesi 1 - STSI9999
+│   ├── 🗁 image
+│   ├── 🗁 pdf
+│   ├── 🗁 preset
+│   ├── 🗁 section
+│   ├── main.tex
+│   ├── variable.tex
+│   └── reference.bib
+├── 🗁 Diskusi Sesi 2 - STSI9999
+│   ├── 🗁 image
+│   ├── 🗁 pdf
+│   ├── 🗁 preset
+│   ├── 🗁 section
+│   ├── main.tex
+│   ├── variable.tex
+│   └── reference.bib
+├── 🗁 Diskusi Sesi 3 - STSI9999
+│   ├── 🗁 image
+│   ├── 🗁 pdf
+│   ├── 🗁 preset
+│   ├── 🗁 section
+│   ├── main.tex
+│   ├── variable.tex
+│   └── reference.bib
+├── 🗁 Tugas 1 - STSI9999
+│   ├── 🗁 image
+│   ├── 🗁 pdf
+│   ├── 🗁 preset
+│   ├── 🗁 section
+│   ├── main.tex
+│   ├── variable.tex
+│   └── reference.bib
+└── 🗁 Diskusi 4 - STSI9999
+    ├── 🗁 image
+    ├── 🗁 pdf
+    ├── 🗁 preset
+    ├── 🗁 section
+    ├── main.tex
+    ├── variable.tex
+    └── reference.bib
+```
+
+## Dari _Source Master/Main_ (_Zip Main_ atau _Clone Git_)
+
+Jika Anda men-_download_ dari _source master/main_ atau melakukan _clone_ dengan Git, Anda memiliki semua jenis _template_ dan semua edisi dari tiap jenis _template_-nya, yang dapat digambarkan seperti struktur ini:
+
+```
+Latex-Template-UnivTerbuka
+├── README.md
+├── Template Artikel
+│   ├── Rewritten Showcase
+│   │   ├── image
+│   │   ├── Informasi Karya Tulis.txt
+│   │   ├── main.tex
+│   │   ├── pdf
+│   │   ├── preset
+│   │   ├── reference.bib
+│   │   ├── section
+│   │   └── variable.tex
+│   ├── Simple
+│   │   ├── image
+│   │   ├── main.tex
+│   │   ├── pdf
+│   │   ├── preset
+│   │   ├── reference.bib
+│   │   ├── section
+│   │   └── variable.tex
+│   └── With Example
+│       ├── image
+│       ├── main.tex
+│       ├── pdf
+│       ├── preset
+│       ├── reference.bib
+│       ├── section
+│       └── variable.tex
+├── Template Artikel Ilmiah
+│   ├── Rewritten Showcase
+│   │   ├── Kapabilitas Proses Kinerja Layanan Mal Pelayanan Publik Kota Bogor
+│   │   └── Metode Klasifikasi Jaringan Syaraf Tiruan Backpropagation Pada Mahasiswa Statistika Universitas Terbuka
+│   ├── Simple
+│   │   ├── image
+│   │   ├── main.tex
+│   │   ├── pdf
+│   │   ├── preset
+│   │   ├── reference.bib
+│   │   ├── section
+│   │   └── variable.tex
+│   └── With Example
+│       ├── image
+│       ├── main.tex
+│       ├── pdf
+│       ├── preset
+│       ├── reference.bib
+│       ├── section
+│       └── variable.tex
+├── Template Diskusi Tuton
+│   ├── Rewritten Showcase
+│   │   ├── image
+│   │   ├── Informasi Karya Tulis.txt
+│   │   ├── main.tex
+│   │   ├── pdf
+│   │   ├── preset
+│   │   ├── reference.bib
+│   │   ├── section
+│   │   └── variable.tex
+│   ├── Simple
+│   │   ├── image
+│   │   ├── main.tex
+│   │   ├── pdf
+│   │   ├── preset
+│   │   ├── reference.bib
+│   │   ├── section
+│   │   └── variable.tex
+│   └── With Example
+│       ├── image
+│       ├── main.tex
+│       ├── pdf
+│       ├── preset
+│       ├── reference.bib
+│       ├── section
+│       └── variable.tex
+├── Template Makalah
+│   ├── Rewritten Showcase
+│   │   ├── image
+│   │   ├── Informasi Karya Tulis.txt
+│   │   ├── main.tex
+│   │   ├── pdf
+│   │   ├── preset
+│   │   ├── reference.bib
+│   │   ├── section
+│   │   └── variable.tex
+│   ├── Simple
+│   │   ├── image
+│   │   ├── main.tex
+│   │   ├── pdf
+│   │   ├── preset
+│   │   ├── reference.bib
+│   │   ├── section
+│   │   └── variable.tex
+│   └── With Example
+│       ├── image
+│       ├── main.tex
+│       ├── pdf
+│       ├── preset
+│       ├── reference.bib
+│       ├── section
+│       └── variable.tex
+└── Template Tugas Tuton
+    ├── Rewritten Showcase
+    │   ├── image
+    │   ├── Informasi Karya Tulis.txt
+    │   ├── main.tex
+    │   ├── pdf
+    │   ├── preset
+    │   ├── reference.bib
+    │   ├── section
+    │   └── variable.tex
+    ├── Simple
+    │   ├── image
+    │   ├── main.pdf
+    │   ├── main.tex
+    │   ├── pdf
+    │   ├── preset
+    │   ├── reference.bib
+    │   ├── section
+    │   └── variable.tex
+    └── With Example
+        ├── image
+        ├── main.tex
+        ├── pdf
+        ├── preset
+        ├── reference.bib
+        ├── section
+        └── variable.tex
+```
+
+Pada direktori _master_ seperti ini, _folder template_ memiliki _sub-folder_ ketiga edisi yang telah disebutkan sebelumnya, sehingga Anda harus memilih _template_ dengan _sub-folder_ yang ada.
+
+> **Contoh 1**:
+> Misalnya _template_ Tugas Tutorial edisi Simple, maka pilihlah _folder_ `Simple` yang ada di dalam _folder_ `Template Tugas Tutorial`. Anda akan mendapatkannya seperti struktur ini:
+> 
+> ```
+> Template Tugas Tutorial
+> └── Simple
+>     ├── image
+>     ├── main.tex
+>     ├── pdf
+>     ├── preset
+>     ├── reference.bib
+>     ├── section
+>     └── variable.tex
+> ```
+> 
+> **Contoh 2**:
+> Misalnya _template_ Makalah edisi With Example, maka pilihlah _folder_ `With Example` yang ada di dalam _folder_ `Template Makalah`. Anda akan mendapatkannya seperti struktur ini:
+> 
+> ```
+> Template Makalah
+> └── With Example
+>     ├── image
+>     ├── main.tex
+>     ├── pdf
+>     ├── preset
+>     ├── reference.bib
+>     ├── section
+>     └── variable.tex
+> ```
+
+Silakan ekstrak/salin _folder_ tersebut ke direktori dokumen yang biasanya Anda tempati, kemudian gantilah nama _folder_ yang baru saja diekstrak/disalin sesuai dengan keinginan Anda.
+
+<img src="https://github.com/user-attachments/assets/7c6959f8-9593-4fab-bbf8-926575044ebb" />
+
+## Dari Pilihan Sendiri (_Release_)
+
+_Template_ yang Anda _download_ dengan pilihan sendiri hanya memiliki satu folder utama yang berisi _template_ ini.
+
+> **Contoh 1**:
+> Misalnya _template_ Tugas Tutorial edisi With Example, maka isinya seperti ini:
+> 
+> ```
+> Template.Tugas.Tutorial---Simple---vx.x.x.zip
+> └── Template.Tugas.Tutorial---Simple---vx.x.x
+>     ├── image
+>     ├── main.tex
+>     ├── pdf
+>     ├── preset
+>     ├── reference.bib
+>     ├── section
+>     └── variable.tex
+> ```
+> 
+> **Contoh 2**:
+> Misalnya _template_ Makalah edisi With Example, maka isinya seperti ini:
+> 
+> ```
+> Template.Makalah---With.Example---vx.x.x.zip
+> └── Template.Makalah---With.Example---vx.x.x
+>     ├── image
+>     ├── main.tex
+>     ├── pdf
+>     ├── preset
+>     ├── reference.bib
+>     ├── section
+>     └── variable.tex
+> ```
+
+Silakan ekstrak/salin _folder_ tersebut ke direktori dokumen yang biasanya Anda tempati, kemudian gantilah nama _folder_ yang baru saja diekstrak/disalin sesuai dengan keinginan Anda.
+
+<img src="https://github.com/user-attachments/assets/215b61c2-33c0-4abc-9177-e5535d87e0ab" />
