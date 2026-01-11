@@ -243,8 +243,8 @@ Semua _template_ di atas memiliki tiga edisi sebagai berikut.
 
 - **Rewritten Showcase**. _Template_ edisi ini memiliki isi/konten berupa contoh karya tulis yang ditulis kembali (_rewrite_) dengan _template_ ini. Edisi ini tidak dimasukkan ke dalam _Release_, melainkan hanya ditaruh di _compiler online_ Crixet supaya Anda dapat melihat contoh penulisannya secara mandiri.
 
-  ![Artikel Ilmiah](https://img.shields.io/badge/Artikel%20Ilmiah-Bet?style=flat-square&color=black) [Kapabilitas](https://app.crixet.com/?u=c6757643-482b-4976-9e45-7ca5fcaa41f8&pg=1&m=main.tex&d=7) <br>
-  ![Artikel Ilmiah](https://img.shields.io/badge/Artikel%20Ilmiah-Bet?style=flat-square&color=black) [Metode Jaringan](https://app.crixet.com/?u=333065a5-4d01-49a6-a82a-58ef805d6270&pg=1&m=main.tex&d=7) <br>
+  ![Artikel Ilmiah](https://img.shields.io/badge/Artikel%20Ilmiah-Bet?style=flat-square&color=black) [Kapabilitas Proses Kinerja Layanan Mal Pelayanan Publik Kota Bogor](https://app.crixet.com/?u=c6757643-482b-4976-9e45-7ca5fcaa41f8&pg=1&m=main.tex&d=7) <br>
+  ![Artikel Ilmiah](https://img.shields.io/badge/Artikel%20Ilmiah-Bet?style=flat-square&color=black) [Metode Klasifikasi Jaringan Syaraf Tiruan Backpropagation Pada Mahasiswa Statistika Universitas Terbuka](https://app.crixet.com/?u=333065a5-4d01-49a6-a82a-58ef805d6270&pg=1&m=main.tex&d=7) <br>
   ![Artikel Tugas](https://img.shields.io/badge/Artikel%20(Tugas)-Bet?style=flat-square&color=black) [Pendidikan Kewarganegaraan](https://app.crixet.com/?u=ca2f55bb-70ad-432b-9ff2-e1d6b7ad74a6&pg=1&m=main.tex&d=7) <br>
   ![Makalah Tugas](https://img.shields.io/badge/Makalah%20(Tugas)-Bet?style=flat-square&color=black) [Bahasa Indonesia](https://app.crixet.com/?u=b0986b9f-bd8d-4f21-b614-fba1e734453e&pg=1&m=main.tex&d=7) <br>
   ![Buku Tugas Tutorial](https://img.shields.io/badge/Buku%20Tugas-Bet?style=flat-square&color=black) [Manajemen](https://app.crixet.com/?u=80cda949-1bb4-4286-8f36-c15526743a89&pg=1&m=main.tex&d=7) <br>
