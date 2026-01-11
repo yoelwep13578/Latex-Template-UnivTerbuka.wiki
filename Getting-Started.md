@@ -512,7 +512,7 @@ Silakan ekstrak/salin _folder_ tersebut ke direktori dokumen yang biasanya Anda 
 
 ## Dari Pilihan Sendiri (_Release_)
 
-_Template_ yang Anda _download_ dengan pilihan sendiri hanya memiliki satu folder utama yang berisi _template_ ini.
+_Template_ yang Anda _download_ dengan pilihan sendiri hanya memiliki satu _folder_ utama yang berisi _template_ ini.
 
 > **Contoh 1**:
 > Misalnya _template_ Tugas Tutorial edisi With Example, maka isinya seperti ini:
