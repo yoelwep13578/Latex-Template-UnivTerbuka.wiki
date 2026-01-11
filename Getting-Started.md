@@ -224,5 +224,12 @@ Setelah VS Code terinstal, silakan pasang _extension_ LaTeX Workspace.
 
 # Men-_download Template_
 
+Repositori ini menyediakan beberapa _template_ sebagai berikut.
+
+- **Artikel Ilmiah**. _Template_ untuk penyusunan karya tulis artikel ilmiah
+- **Artikel**. _Template_ untuk tugas tutorial (_online_, _webinar_, dll.) berbentuk artikel
+- **Makalah**. _Template_ untuk tugas tutorial (_online_, _webinar_, dll.) berbentuk makalah
+- **Tugas Tutorial**. _Template_ untuk tugas tutorial (_online_, _webinar_, dll.) biasa
+- **Diskusi Tutorial**. _Template_ untuk diskusi tutorial (_online_, _webinar_, dll.) mingguan
 
 # Menyiapkan _Template_
