@@ -28,13 +28,13 @@ Crixet merupakan layanan alternatif yang sangat baik bagi pengguna yang membutuh
 > [!NOTE]
 > Crixet masih dalam tahap beta.
 
-### [Papeeria](https://papeeria.com)
+### [TeX Page](https://texpage.com)
 
 <p align="center">
-<img width="80%" src="https://github.com/user-attachments/assets/f523c5aa-cbff-4216-a345-3d992e6b1ae7" />
+<img width="80%" src="https://github.com/user-attachments/assets/5e7acf43-5638-4598-b491-735fd0c5d36e" />
 </p>
 
-Papeeria merupakan layanan alternatif yang memiliki keseimbangan antara kemudahan penggunaan dan fitur teknis yang lengkap. Layanan ini juga tidak ada batasan waktu kompilasi, sehingga cocok untuk mengerjakan dokumen akademik besar sekaligus menginginkan proses pengerjaan yang rapi.
+TeX Page merupakan layanan alternatif yang memiliki keseimbangan antara kemudahan penggunaan dan fitur teknis yang lengkap. Layanan ini juga tidak ada batasan waktu kompilasi, sehingga cocok untuk mengerjakan dokumen akademik besar sekaligus menginginkan proses pengerjaan yang rapi.
 
 
 ## 🖨️ Metode _Offline_ (Instalasi Mandiri)
@@ -567,7 +567,7 @@ Setelah Anda memperoleh _template_ ini dan telah ditempatkan di direktori yang m
 
 ## Metode _Online_
 
-Layanan LaTeX _online_ yang dibahas di sini hanyalah Overleaf, Crixet, dan Papeeria.
+Layanan LaTeX _online_ yang dibahas di sini hanyalah Overleaf, Crixet, dan TeX Paper.
 
 ### Overleaf
 
@@ -587,7 +587,7 @@ Selanjutnya, Anda dapat meng-_upload_ semua _file_ yang ada di dalam _folder tem
 > [!NOTE]
 > Jika ditanyai pertanyaan seperti _main.tex exist_ yang meminta untuk di-_overwrite_, pilihlah _overwrite_ (timpa _file_).
 
-Umumnya mesin bawaan yang dipilih adalah `PDFTeX` atau `PDFLaTeX`. Anda perlu mengganti mesin _compiler_-nya ke `LuaLaTeX` dengan mengeklik _**icon gear**_ di pojok kanan bawah (_settings_) ⟶ _**Compiler**_ ⟶ pada bagian _Compiler_, gantilah menjadi `LuaLaTeX`.
+Umumnya mesin bawaan yang dipilih adalah `PDFTeX` atau `PDFLaTeX`. Overleaf tidak dapat mengganti ke `LuaLaTeX` secara otomatis meski sudah dilengkapi _magic comment_ `!TeX program = lualatex`. Anda perlu mengganti mesin _compiler_-nya ke `LuaLaTeX` dengan mengeklik _**icon gear**_ di pojok kanan bawah (_settings_) ⟶ _**Compiler**_ ⟶ pada bagian _Compiler_, gantilah menjadi `LuaLaTeX`.
 
 <img src="https://github.com/user-attachments/assets/12e1a385-d0cd-49de-8863-26c6954128a7" />
 
@@ -595,11 +595,47 @@ Anda dapat menutup _window settings_ tersebut, lalu cobalah untuk meng-_compile 
 
 <img src="https://github.com/user-attachments/assets/16503945-2c0d-4704-a5f8-ade8fd38bc43" />
 
+Jika sudah begini, berarti Anda perlu beralih ke alternatif lain, baik memakai layanan selain Overleaf maupun meng-_compile_-nya sendiri secara _offline_.
+
 
 ### Crixet
 
+Anda dapat mencoba menggunakan Crixet secara langsung tanpa perlu _sign up/login_, tapi lebih baik _sign up/login_ jika Anda ingin menyimpan dokumen LaTeX di sana dalam waktu yang lama. Silakan kunjungi https://app.crixet.com, kemudian buatlah proyek baru dengan mengeklik _**Start from Scratch**_ atau _**+ New**_. _Editor_ akan tampil seperti ini.
+
+<img src="https://github.com/user-attachments/assets/b6788ff5-a7b9-4f44-913b-e0731f610356" />
+
+> [!TIP]
+> Untuk mengganti nama proyek, klik tulisan _**New Project**_ di sebelah kiri atas ⟶ _**Rename**_ ⟶ lalu ganti namanya sesuai keinginan Anda
+
+Selanjutnya, hapuslah _file_ `main.tex` yang ada di Crixet (klik kanan di _file_ `main.tex` ⟶ _**Delete**_), kemudian _upload_ semua _file_ dalam _folder template_ yang Anda miliki ke Crixet dengan cara _drag-n-drop_ menuju _sidebar_ kiri.
+
+<img src="https://github.com/user-attachments/assets/1aa21bdc-4469-4056-af76-51e91af62814" />
+
+Setelahnya, silakan coba _compile_ dokumennya dengan mengeklik tombol _**Compile/Recompile**_. Anda tidak perlu mengganti mesin _compiler_ secara manual karena Crixet dapat mengganti ke `LuaLaTeX` secara otomatis melalui _magic comment_ `!TeX program = lualatex`
+
+<img src="https://github.com/user-attachments/assets/9a3a0cd3-7941-47d7-9853-9d20950da243" />
 
 
-### Papeeria
+### TeX Page
+
+Untuk memakai layanan TeX Page, Anda perlu _sign up/login_ terlebih dulu. Silakan kunjungi https://texpage.com lalu _sign in/login_ dengan _e-mail_, akun Google, akun Facebook, atau dengan akun VK. Setelah Anda _sign up/login_, buatlah proyek baru dengan mengeklik tombol **+ _New_** di pojok kiri atas ⟶ _**Blank Project**_ ⟶ berikan nama proyeknya sesuai keinginan Anda. Bukalah proyek yang baru saja dibuat, lalu Anda akan melihat tampilan _editor_ seperti ini.
+
+<img src="https://github.com/user-attachments/assets/9858297c-ece1-4f0f-881c-b80f5bd32b00" />
+
+Selanjutnya, Anda perlu meng-_upload template_-nya ke TeX Page. Silakan klik **_icon upload_** <u>🢁</u> (di _sidebar_ kiri bagian atas) lalu _upload_ semua _file_ dan _folder_ di dalam _folder template_ yang Anda miliki di komputer ke TeX Page dengan _drag-n-drop_ ke kotak _drop_.
+
+<img src="https://github.com/user-attachments/assets/d61776ba-406e-42e8-bbfb-3bee55a120f9" />
+
+> [!NOTE]
+> Pada _file_ `main.tex` akan ada keterangan _This file already exist!_ Jika ini terjadi, cukup klik tombol _**Overwrite**_ (timpa _file_)
+
+Umumnya mesin bawaan yang dipilih adalah `PDFTeX` atau `PDFLaTeX`. TeX Page tidak dapat mengganti ke `LuaLaTeX` secara otomatis meski sudah dilengkapi _magic comment_ `!TeX program = lualatex`. Anda perlu mengganti mesin _compiler_-nya ke `LuaLaTeX` dengan mengeklik _**Settings**_ ⟶ pada bagian _Compiler_, gantilah menjadi `LuaLaTeX`.
+
+<img src="https://github.com/user-attachments/assets/a4dc8fd9-1ee5-4838-aa91-99cefdc432e3" />
+
+Sekarang tutuplah _sidebar Settings_ dan coba _compile_ dokumennya dengan mengeklik tombol _**Compile**_.
+
+<img alt="image" src="https://github.com/user-attachments/assets/f68ab3ea-7569-40d4-aa9a-21bdfb227cfe" />
+
 
 ## Metode _Offiline_
