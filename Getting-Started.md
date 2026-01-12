@@ -510,6 +510,12 @@ Silakan ekstrak/salin _folder_ tersebut ke direktori dokumen yang biasanya Anda 
 
 <img src="https://github.com/user-attachments/assets/7c6959f8-9593-4fab-bbf8-926575044ebb" />
 
+> [!TIP]
+> Anda juga boleh mengganti nama _file_ `main.tex` dengan nama yang sama seperti keinginan Anda sehingga hasil _compile_-nya ikut memiliki nama yang sama (bukan `main.pdf`).
+> 
+> 
+> <img src="https://github.com/user-attachments/assets/a5bfcbb8-8a04-4d80-8d5b-fb74414abe2d" />
+
 ## Dari Pilihan Sendiri (_Release_)
 
 _Template_ yang Anda _download_ dengan pilihan sendiri hanya memiliki satu _folder_ utama yang berisi _template_ ini.
@@ -547,3 +553,53 @@ _Template_ yang Anda _download_ dengan pilihan sendiri hanya memiliki satu _fold
 Silakan ekstrak/salin _folder_ tersebut ke direktori dokumen yang biasanya Anda tempati, kemudian gantilah nama _folder_ yang baru saja diekstrak/disalin sesuai dengan keinginan Anda.
 
 <img src="https://github.com/user-attachments/assets/215b61c2-33c0-4abc-9177-e5535d87e0ab" />
+
+> [!TIP]
+> Anda juga boleh mengganti nama _file_ `main.tex` dengan nama yang sama seperti keinginan Anda sehingga hasil _compile_-nya ikut memiliki nama yang sama (bukan `main.pdf`).
+> 
+> <img src="https://github.com/user-attachments/assets/a5bfcbb8-8a04-4d80-8d5b-fb74414abe2d" />
+
+
+
+# Menyiapkan _Template_ ke _LaTeX Editor_
+
+Setelah Anda memperoleh _template_ ini dan telah ditempatkan di direktori yang mudah dijangkau, sekarang Anda siapkan _template_-nya ke _LaTeX editor_ agar bisa digunakan untuk menulis dokumen seperti yang Anda inginkan. Proses penyiapan ini dibagi menjadi dua jenis, yaitu untuk [metode _compile_ lewat layanan _online_](#%EF%B8%8F-metode-online-tanpa-instalasi) dan [metode _compile offline_/mandiri](#%EF%B8%8F-metode-offline-instalasi-mandiri) dengan seperangkat keperluan yang telah Anda instal.
+
+## Metode _Online_
+
+Layanan LaTeX _online_ yang dibahas di sini hanyalah Overleaf, Crixet, dan Papeeria.
+
+### Overleaf
+
+Untuk memakai Overleaf, Anda perlu memiliki akun/mendaftarkan akunnya terlebih dulu. Silakan kunjungi https://overleaf.com lalu _signin/login_ dengan menggunakan _e-mail_, akun Google, ORCID, atau bahkan dengan akun _e-campus_ Universitas Terbuka.
+
+> [!NOTE]
+> Disarankan _signup/login_ dengan akun biasa. Memakai akun mahasiswa (_e-campus_) tidak mendapatkan keunggulan yang berbeda jauh dengan akun standar gratisan, terutama masalah _compile time out_.
+
+Buatlah proyek baru dengan mengeklik _**New Project**_ ⟶ _**Blank Project**_. Setelah membuat proyek baru, Anda akan mendapatkan tampilan _editor_ seperti ini:
+
+<img src="https://github.com/user-attachments/assets/a90e89b3-d4ba-4ffd-9589-dc25b593cae4" />
+
+Selanjutnya, Anda dapat meng-_upload_ semua _file_ yang ada di dalam _folder template_ komputer Anda ke proyek di Overleaf. Cara yang paling asik adalah dengan memilih semua _file_ dan _folder_ tersebut lalu _drag-n-drop_ ke Overleaf (di _sidebar_ kiri).
+
+<img src="https://github.com/user-attachments/assets/eb735908-6890-4cf2-bdbf-43cfff8cb8fe" />
+
+> [!NOTE]
+> Jika ditanyai pertanyaan seperti _main.tex exist_ yang meminta untuk di-_overwrite_, pilihlah _overwrite_ (timpa _file_).
+
+Umumnya mesin bawaan yang dipilih adalah `PDFTeX` atau `PDFLaTeX`. Anda perlu mengganti mesin _compiler_-nya ke `LuaLaTeX` dengan mengeklik _**icon gear**_ di pojok kanan bawah (_settings_) ⟶ _**Compiler**_ ⟶ pada bagian _Compiler_, gantilah menjadi `LuaLaTeX`.
+
+<img src="https://github.com/user-attachments/assets/12e1a385-d0cd-49de-8863-26c6954128a7" />
+
+Anda dapat menutup _window settings_ tersebut, lalu cobalah untuk meng-_compile template_ ini dengan mengeklik tombol _**Compile**_ atau _**Recompile**_. Namun, kembali lagi ke awal pembahasan---jika Anda memakai akun gratisan, jangan kaget bila hasilnya _compile timed out_ seperti ini:
+
+<img src="https://github.com/user-attachments/assets/16503945-2c0d-4704-a5f8-ade8fd38bc43" />
+
+
+### Crixet
+
+
+
+### Papeeria
+
+## Metode _Offiline_
