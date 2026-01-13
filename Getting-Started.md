@@ -639,3 +639,53 @@ Sekarang tutuplah _sidebar Settings_ dan coba _compile_ dokumennya dengan mengek
 
 
 ## Metode _Offiline_
+
+> [!IMPORTANT]
+> Pastikan Anda telah menginstal [distribusi LaTeX](#distribusi-latex). Dokumen LaTeX tidak dapat di-_compile_ tanpa distribusi LaTeX.
+
+### TeX Studio
+
+### TeX Maker
+
+TeX Maker perlu disetel terlebih dahulu agar:
+- Mesin _compiler_ memakai `LuaLaTeX`
+- Proses _build/compile_ berurutan menjadi: LuaLaTeX ⟶ BibTeX ⟶ LuaLaTeX (2 kali) ⟶ PDF Viewer
+
+Untuk menyetelnya, bukalah TeX Maker dan ikuti beberapa langkah berikut:
+1. Buka _Configurator_ dengan memilih salah satu cara ini:
+   - Cara 1: Pada bagian _menu bar_, klik _**Options**_ ⟶ _**Configure Texmaker**_
+   - Cara 2: Tekan `CTRL`+`,` (Koma) di _keyboard_
+2. Di sebelah kiri, pilih _**QuickBuild**_
+3. Pada bagian _Quick Build Commands_, pilihlah _**User**_
+4. Buatkan urutan proses _compile_-nya dengan memilih salah satu cara ini:
+   - Cara 1: Salin dan _paste_ perintah di bawah ini.
+     ```
+     lualatex -interaction=nonstopmode %.tex|bibtex %.aux|lualatex -interaction=nonstopmode %.tex|lualatex -interaction=nonstopmode %.tex
+     ```
+     
+     <img width="600" src="https://github.com/user-attachments/assets/1530c14e-9329-4a89-9465-af71d8439fa5" />
+
+    - Cara 2: Klik tombol _**Wizard**_ pada pilihan _User_, lalu tambahkan prosesnya satu-satu, mulai dari LuaLaTeX, BibTeX, LuaLaTeX, LuaLaTeX, dan PDF Viewer.
+
+      
+      <img width="520" src="https://github.com/user-attachments/assets/39818c16-e623-435f-b21d-b621a2049bb7" />
+
+      Setelahnya, klik **OK**
+
+5. Penyetelan selesai, silakan klik **OK** untuk menyimpan setelannya.
+
+Bukalah _folder template_ yang Anda miliki, lalu pilih _file_ `main.tex` (atau _file_ utama yang telah Anda ganti namanya) dan _drag-n-drop_ ke TeX Maker (di _sidebar_ kiri).
+
+<img src="https://github.com/user-attachments/assets/3552c282-fe7f-459d-ad70-99eb28295c8d" />
+
+Setelahnya, Anda bisa coba _compile_ dokumennya dengan menekan `F1` di _keyboard_ atau mengeklik _**Tools**_ ⟶ _**Quick Build**_. 
+
+> [!NOTE]
+> Jika PDF-nya tidak tampil di bagian sebelah kanan, Anda perlu me-_reload/refresh PDF viewer_ dengan salah satu cara ini.
+> - Menekan `F7` di _keyboard_ (_View PDF_)
+> - Di bagian _menubar_, klik **_Tools_** ⟶ _**View PDF**_.
+> - Di bagian _toolbar_ atas, klik ▶ di dekat tulisan _View PDF_.
+
+<img alt="image" src="https://github.com/user-attachments/assets/b8cf30de-2205-4657-919c-17d3cde79d0f" />
+
+### VS Code atau Sejenisnya
