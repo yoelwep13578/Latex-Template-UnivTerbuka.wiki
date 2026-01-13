@@ -54,4 +54,104 @@ LaTeX memiliki BibTeX, yaitu referensi yang dikelola secara terpisah. Jika ada p
 
 Dalam pengolah kata biasa, Anda mungkin terbiasa menulis dan menyetel format bab dan subjudulnya sendiri-sendiri. Di sisi lain, Anda mungkin terbiasa menekan tombol `Enter` beberapa kali atau memakai _page break_ untuk memindahkan bab ke halaman baru. Saat Anda menambah teks di bagian atasnya (dan tidak mengingat posisi _page break_-nya), posisi bab di bawahnya akan bergeser, terlongkap satu halaman, dan dapat merusak tata letak.
 
-Di LaTeX, terutama dengan _template_ seperti ini, Anda hanya perlu menulis konten---dan desain sudah diurus secara terpisah. Saat ingin membuat bab, Anda cukup mengetik `\chapter{Pendahuluan}`, dan LaTeX akan menempatkan judul bab tersebut selalu berada di posisi yang tepat dengan format yang identik di setiap bab. Anda tidak perlu khawatir akan perubahan format yang tidak disengaja akibat salah klik atau tekanan tombol spasi yang berlebihan.
+Di LaTeX, terutama dengan _template_ seperti ini, Anda hanya perlu menulis konten---dan desain sudah diurus secara terpisah. Saat ingin membuat bab pendahuluan, Anda cukup mengetik `\chapter{Pendahuluan}`, dan LaTeX akan menempatkan judul bab tersebut selalu berada di posisi yang tepat dengan format yang identik di setiap bab. Anda tidak perlu khawatir akan perubahan format yang tidak disengaja akibat salah klik atau tekanan tombol spasi yang berlebihan.
+
+### Informasi Penting yang Dapat Disimpan dan Dipanggil Layaknya Variabel
+
+Dalam _word processor_, Anda biasanya menuliskan informasi penting seperti nama Anda, nama dosen, nomor induk, kode kelas, kode mata kuliah, dan nama mata kuliah secara berulang-ulang di tempat atau halaman yang berbeda pula. Pengulangan tersebut dapat menambah-nambah kerjaan dan bisa salah tulis di bagian yang tidak Anda sadari.
+
+Di LaTeX, Anda dapat menyimpan informasi penting tersebut selayaknya variabel. Ketika ingin menyimpan NIM 098765XXX, Anda bisa menyimpannya dengan memakai `\newcommand{\nim}{098765XXX}` dan dapat dipanggil/ditampilkan ke bagian yang Anda inginkan cukup dengan menulis `\nim`. Dengan demikian, data NIM Anda akan sama di semua halaman, serta lebih mudah diganti-ganti dari `\newcommand`-nya.
+
+# Istilah Dasar LaTeX
+
+Untuk menguasai LaTeX, Anda perlu mengenali beberapa istilah dasar yang sering digunakan dalam proses penyusunan dokumen. Berbeda dengan pengolah kata biasa, LaTeX menggunakan pendekatan terstruktur yang memisahkan isi teks dengan instruksi format. Jika Anda mengenal bahasa _markup website_ seperti _HTML_, LaTeX akan menjadi lebih mudah untuk Anda kuasai.
+
+## Anatomi Kode: _Command_, _Environment_, dan _Preamble_
+
+Di dalam LaTeX, hampir semua pengaturan dilakukan melalui instruksi tertulis, bukan melalui klik pada menu.
+
+### _Command_ (Perintah)
+
+_Command_/perintah LaTeX diawali dengan tanda garis miring terbalik (_backslash_) `\` dan diikuti dengan nama perintah yang tersedia. Perintah memberi tahu LaTeX untuk melakukan tindakan tertentu, seperti `\chapter{...}` untuk membuat judul bab atau `\textbf{...}` untuk menebalkan teks.
+
+### _Environment_ (Lingkungan)
+
+Blok kode _environment_ LaTeX diawali dengan \begin{...} dan diakhiri dengan \end{...}. _Environment_ digunakan untuk mengatur format pada area yang lebih luas, seperti saat membuat daftar poin (`itemize`), tabel (`tabular`, `tblr`, `talltblr`, `longtblr`), gambar (`figure`),  atau penulisan rumus matematika yang panjang (`align` dan `equation`).
+
+### _Preamble_ (Preambul)
+
+_Preamble_ merupakan bagian yang terletak di paling atas dokumen, tepat sebelum `\begin{document}`. Di sinilah semua konfigurasi dilakukan, mulai dari menentukan jenis kertas (_documentclass_), setelan margin (_geometry_), ukuran _font_ (_documentclass_), hingga memanggil paket-paket tambahan yang diperlukan (_usepackage_).
+
+## Struktur Teknis: _Class_ dan _Package_
+
+LaTeX bekerja secara modular (terbagi-bagi), artinya Anda bisa menambah atau mengurangi fitur sesuai kebutuhan.
+
+### _Document Class_
+
+Nama _file_ yang memuat _document class_ diakhiri dengan `.cls` yang menentukan "identitas" dokumen Anda. Misalnya, _class_ `article` untuk artikel tanpa bab, atau `report` untuk laporan yang memiliki bab (seperti skripsi atau makalah). _Template_ yang Anda gunakan biasanya sudah menetapkan kelas dokumen tertentu agar tampilannya seragam, misalnya `article` untuk _template_ Artikel, Artikel Ilmiah, dan Lembar Jawaban Diskusi Tutorial.
+
+### _Package_ (Paket)
+
+Nama _file_ paket diakhiri dengan `.sty` yang berfungsi sebagai "ekstensi" atau fitur tambahan. Jika Anda ingin menyisipkan gambar, Anda memerlukan paket `graphicx`. Jika ingin menulis rumus kimia, Anda menggunakan paket `chemfig`.
+
+## Tipografi Tingkat Lanjut: _Ligature_ dan _Kerning_
+
+Salah satu alasan utama mengapa hasil cetak LaTeX terlihat jauh lebih profesional daripada pengolah kata biasa adalah penanganan detail huruf yang sangat teliti.
+
+### _Ligature_ (Ligatur)
+
+Inilah fitur unggulan LaTeX dalam menjaga keindahan teks. Ligatur adalah penggabungan dua atau tiga huruf yang berdekatan menjadi satu simbol tunggal agar tidak terlihat bertabrakan. Contoh klasiknya adalah huruf `fi`, `fl`, atau `ff`. Di pengolah kata biasa, bagian atas huruf `f` sering kali menempel pada titik huruf `i`. Sedangkan pada LaTeX, dua huruf tersebut secara otomatis digabungkan menjadi satu bentuk yang harmonis dan proporsional.
+
+### _Kerning_
+
+_Kerning_ adalah pengaturan jarak antar-karakter. LaTeX memastikan bahwa jarak antara huruf seperti `A` dan `V` tidak terlihat terlalu renggang, sehingga teks tetap enak untuk dibaca karena terasa lebih alami dan tidak melelahkan mata.
+
+## Proses Produksi: _Compilation_ dan _Engine_
+
+Karena LaTeX menggunakan sistem _markup_, teks yang Anda ketik tidak langsung menjadi PDF, tetapi perlu melewati proses kompilasi terlebih dulu oleh mesin LaTeX-nya.
+
+### _Compilation_ (Kompilasi)
+
+Kompilasi di dalam LaTeX merupakan proses pengubahan kode sumber (`.tex`) menjadi _file_ hasil akhir (biasanya `.pdf`). Selama proses ini, LaTeX membaca instruksi Anda, menghitung tata letak halaman, dan menyusun referensi.
+
+### _Engine_ (Mesin)
+
+Mesin LaTeX adalah program yang menjalankan proses kompilasi. Terdapat beberapa jenis mesin seperti pdfLaTeX (paling umum), XeLaTeX (bagus untuk penggunaan _font_ pribadi), dan LuaLaTeX (versi paling modern dengan fleksibilitas tinggi---dan kebetulan digunakan dalam _template_ ini).
+
+## Manajemen Referensi: _BibTeX_ dan _Citations_
+
+LaTeX memudahkan Anda dalam mengelola daftar pustaka tanpa perlu mengetik nomor atau urutan secara manual.
+
+BibTeX / BibLaTeX merupakan sistem manajemen _database_ referensi. Anda cukup menyimpan data buku atau jurnal dalam file terpisah berformat `.bib`, kemudian memanggilnya di dalam teks menggunakan perintah `\cite{...}`. LaTeX akan menyusun daftar pustaka secara otomatis di akhir dokumen sesuai dengan gaya sitasi yang Anda pilih.
+
+## Urutan Tingkatan Judul (_Heading Levels_)
+
+Dalam pengolah kata, umumnya Anda sudah kenal dengan istilah _heading 1, heading 2, heading 3,_ dan seterusnya. Akan tetapi, istilah _level_ tersebut memiliki nama yang berbeda, serta tidak semua _level_ dapat dipakai di semua jenis _class_ dokumen.
+
+### `\part{...}`
+
+Ini adalah tingkatan tertinggi. Biasanya hanya digunakan pada dokumen yang sangat tebal seperti buku teks atau disertasi yang memiliki beberapa bagian besar (misalnya: Bagian I: Dasar Teori, Bagian II: Implementasi). Penggunaan perintah ini tidak akan memulai bab baru, tetapi memberikan penanda pemisah besar.
+
+### `\chapter{...}` (Bab)
+
+Perintah ini hanya tersedia pada jenis dokumen (_document class_) `report` dan `book`. Pada kelas `article` (yang sering dipakai mahasiswa untuk tugas atau jurnal---bukan makalah), tingkatan dimulai langsung dari `section`. Setiap bab baru biasanya akan dimulai pada halaman baru secara otomatis.
+
+### `\section{...}` (Seksi/Subbab)
+
+Ini adalah tingkatan utama dalam sebuah artikel ilmiah. Jika Anda menggunakan kelas `article`, inilah judul paling besar yang bisa Anda gunakan untuk membagi pembahasan (misalnya: Pendahuluan, Metodologi, Hasil).
+
+### `\subsection{...}` (Sub-seksi/Sub-bagian)
+
+Digunakan untuk memecah pembahasan di dalam satu seksi menjadi beberapa poin yang lebih mendalam.
+
+### `\subsubsection{...}` (Sub-sub-seksi/Sub-sub-bagian)
+
+Tingkatan di bawah `subsection`. Secara standar, judul pada tingkatan ini masih sering diberikan nomor (misal: 1.1.1), tergantung pada pengaturan _template_ yang Anda gunakan.
+
+### `\paragraph{...}`
+
+Meskipun namanya "_paragraph_", ini sebenarnya adalah perintah untuk judul kecil di _level_ bawah `subsubsection`. Perbedaannya, judul ini biasanya tidak diletakkan di baris terpisah, melainkan menyatu di awal baris paragraf tersebut (sering kali dicetak tebal).
+
+### `\subparagraph{...}`
+
+Tingkatan paling rendah dalam struktur dokumen LaTeX. Sangat jarang digunakan kecuali untuk dokumen hukum atau teknis yang membutuhkan rincian sangat mendalam hingga ke poin terkecil.
