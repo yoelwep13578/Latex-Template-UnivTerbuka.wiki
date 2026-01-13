@@ -645,11 +645,24 @@ Sekarang tutuplah _sidebar Settings_ dan coba _compile_ dokumennya dengan mengek
 
 ### TeX Studio
 
+TeX Studio umumnya sudah memiliki setelan bawaan agar proses _build/compile_ berurutan menjadi: pdfLaTeX/xeLaTeX/LuaLaTeX ⟶ BibTeX ⟶ pdfLaTeX/xeLaTeX/LuaLaTeX (2 kali) ⟶ _PDF Viewer_. Anda juga tidak perlu mengganti _compiler_ ke `lualatex` karena TeX Studio dapat membaca _magic comment_ `!TeX program = lualatex`.
+
+Bukalah _folder template_ yang Anda miliki, lalu pilih _file_ `main.tex` (atau _file_ utama yang telah Anda ganti namanya) dan _drag-n-drop_ ke TeX Maker (di _sidebar_ kiri).
+
+<img src="https://github.com/user-attachments/assets/429a91e5-550e-47a4-8214-f99f01e9b5b8" />
+
+Setelahnya, Anda bisa coba _compile_ dokumennya dengan menekan `F5` di _keyboard_ atau mengeklik simbol ⏩ berwarna hijau.
+
+> [!NOTE]
+> Jika PDF-nya tidak tampil di bagian sebelah kanan, Anda perlu me-_reload/refresh PDF viewer_ dengan mengeklik _**simbol kertas**_ (di sebelah kanan dari simbol kotak merah).
+
+<img src="https://github.com/user-attachments/assets/8016f641-3298-4ca1-9375-999d826415aa" />
+
 ### TeX Maker
 
 TeX Maker perlu disetel terlebih dahulu agar:
 - Mesin _compiler_ memakai `LuaLaTeX`
-- Proses _build/compile_ berurutan menjadi: LuaLaTeX ⟶ BibTeX ⟶ LuaLaTeX (2 kali) ⟶ PDF Viewer
+- Proses _build/compile_ berurutan menjadi: LuaLaTeX ⟶ BibTeX ⟶ LuaLaTeX (2 kali) ⟶ _PDF Viewer_
 
 Untuk menyetelnya, bukalah TeX Maker dan ikuti beberapa langkah berikut:
 1. Buka _Configurator_ dengan memilih salah satu cara ini:
@@ -673,6 +686,8 @@ Untuk menyetelnya, bukalah TeX Maker dan ikuti beberapa langkah berikut:
       Setelahnya, klik **OK**
 
 5. Penyetelan selesai, silakan klik **OK** untuk menyimpan setelannya.
+
+> Karena setelan ini tersimpan, Anda tidak perlu menyetelnya lagi saat mengerjakan dokumen lain.
 
 Bukalah _folder template_ yang Anda miliki, lalu pilih _file_ `main.tex` (atau _file_ utama yang telah Anda ganti namanya) dan _drag-n-drop_ ke TeX Maker (di _sidebar_ kiri).
 
