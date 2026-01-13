@@ -100,9 +100,17 @@ Salah satu alasan utama mengapa hasil cetak LaTeX terlihat jauh lebih profesiona
 
 ### _Ligature_ (Ligatur)
 
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/4c315b70-faf1-4e20-b672-bd7314fac932" />
+</p>
+
 Inilah fitur unggulan LaTeX dalam menjaga keindahan teks. Ligatur adalah penggabungan dua atau tiga huruf yang berdekatan menjadi satu simbol tunggal agar tidak terlihat bertabrakan. Contoh klasiknya adalah huruf `fi`, `fl`, atau `ff`. Di pengolah kata biasa, bagian atas huruf `f` sering kali menempel pada titik huruf `i`. Sedangkan pada LaTeX, dua huruf tersebut secara otomatis digabungkan menjadi satu bentuk yang harmonis dan proporsional.
 
 ### _Kerning_
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/f82a3447-cdfc-4543-a075-f6fec4ff56ff" />
+</p>
 
 _Kerning_ adalah pengaturan jarak antar-karakter. LaTeX memastikan bahwa jarak antara huruf seperti `A` dan `V` tidak terlihat terlalu renggang, sehingga teks tetap enak untuk dibaca karena terasa lebih alami dan tidak melelahkan mata.
 
