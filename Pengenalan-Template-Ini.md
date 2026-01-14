@@ -176,6 +176,13 @@ _Template_ ini memiliki beberapa fitur yang dapat Anda setel sesuai keperluan.
 
 ## _Typeface/Font_
 
+> Setelan bawaan yang digunakan adalah:
+> 
+> - _Serif_: **Times New Roman**
+> - _Sans-Serif_: **Latin Modern Sans**
+> - _Monospace_: **Latin Modern Mono**
+> - _Math_: **XITS Math**
+
 Setelan ini tersedia di `main.tex` pada bagian kode berikut:
 
 ```tex
@@ -376,7 +383,8 @@ LMS adalah _typeface/font_ yang digunakan secara _default_ pada _template_ ini. 
   %]
   ```
 
-- **Latin Modern Mono** adalah _typeface/font_ yang digunakan sebagai _default_ di _template_ ini. Untuk memilih Latin Modern Mono, buat kodenya menjadi seperti ini.
+- **Latin Modern Mono** ![Static Badge](https://img.shields.io/badge/Computer%20Modern%20Mono-m?style=flat-square&label=Alternatif&color=black) 
+LMM adalah _typeface/font_ yang digunakan sebagai _default_ di _template_ ini. Untuk memilih Latin Modern Mono, buat kodenya menjadi seperti ini.
 
   ```tex
   % Monospace ----------------------------------------------- % 
@@ -402,7 +410,33 @@ LMS adalah _typeface/font_ yang digunakan secara _default_ pada _template_ ini. 
   %]
   ```
 
-- **Cascadia Code** adalah _typeface/font_ _monospace_ yang tersedia di Windows 10 atau sebarunya. Untuk memilih Cascadia Code, buat kodenya menjadi seperti ini.
+- **Courier New** umumnya tersedia di Windows. Untuk memilih Cascadia Code, buat kodenya menjadi seperti ini.
+
+  ```tex
+  % Monospace ----------------------------------------------- % 
+  %\setmonofont{Latin Modern Mono Light}[Scale=MatchLowercase] % LM (ada di TeXLive)
+  \setmonofont{Courier New}[Scale=MatchLowercase] % Courier New (Windows < 10)
+  %\setmonofont{Cascadia Code Light}[              % Cascadia Code (Windows >= 10)
+  %    BoldFont={Cascadia Code Bold},
+  %    ItalicFont={Cascadia Code Light Italic},
+  %    BoldItalicFont={Cascadia Code Bold Italic},
+  %    Scale=MatchLowercase
+  %]
+  %\setmonofont{Fira Code Light}[                  % Fira Code
+  %    BoldFont={Fira Code Medium},
+  %    Contextuals=Alternate,
+  %    Scale=MatchLowercase
+  %]
+  %\setmonofont{JetBrains Mono Thin}[              % JetBrains Mono
+  %    Contextuals={Alternate},
+  %    BoldFont={JetBrains Mono Bold},
+  %    BoldItalicFont={JetBrains Mono Bold Italic},
+  %    ItalicFont={JetBrains Mono Thin Italic},
+  %    Scale=MatchLowercase
+  %]
+  ```
+
+- **Cascadia Code** umumnya tersedia di Windows 10 dan sebarunya. Untuk memilih Cascadia Code, buat kodenya menjadi seperti ini.
 
   ```tex
   % Monospace ----------------------------------------------- % 
@@ -432,7 +466,7 @@ LMS adalah _typeface/font_ yang digunakan secara _default_ pada _template_ ini. 
 
   ```tex
   % Monospace ----------------------------------------------- % 
-  \setmonofont{Latin Modern Mono Light}[Scale=MatchLowercase] % LM (ada di TeXLive)
+  %\setmonofont{Latin Modern Mono Light}[Scale=MatchLowercase] % LM (ada di TeXLive)
   %\setmonofont{Courier New}[Scale=MatchLowercase] % Courier New (Windows < 10)
   %\setmonofont{Cascadia Code Light}[              % Cascadia Code (Windows >= 10)
   %    BoldFont={Cascadia Code Bold},
@@ -458,7 +492,7 @@ LMS adalah _typeface/font_ yang digunakan secara _default_ pada _template_ ini. 
 
   ```tex
   % Monospace ----------------------------------------------- % 
-  \setmonofont{Latin Modern Mono Light}[Scale=MatchLowercase] % LM (ada di TeXLive)
+  %\setmonofont{Latin Modern Mono Light}[Scale=MatchLowercase] % LM (ada di TeXLive)
   %\setmonofont{Courier New}[Scale=MatchLowercase] % Courier New (Windows < 10)
   %\setmonofont{Cascadia Code Light}[              % Cascadia Code (Windows >= 10)
   %    BoldFont={Cascadia Code Bold},
@@ -510,7 +544,235 @@ Untuk memilih XITS Math, buatlah kodenya menjadi seperti ini.
 
 ## Penomoran _Heading_
 
+> Setelan bawaan yang digunakan adalah:
+> 
+> - _**Alphanumeric**_ untuk _template_ Lembar Jawaban Diskusi Tutorial, Buku Tugas Tutorial, Makalah, dan Artikel
+> - _**Multilevel**_ untuk _template_ Artikel Ilmiah
+
+Setelan ini tersedia di `main.tex` pada bagian kode seperti ini.
+
+```tex
+%============================%
+% FORMATTING TEKS & PARAGRAF %
+%============================%
+
+\usepackage{titlesec}
+
+% PILIH SATU ---------------------------------------------
+
+% Alphanumeric Numbering (biasa/besar)
+\input{preset/alphanumeric-numbering-heading.tex}
+%\input{preset/alphanumeric-numbering-heading-bigfirst.tex}
+
+% Multilevel Numbering (biasa/besar)
+%\input{preset/multilevel-numbering-heading.tex}
+%\input{preset/multilevel-numbering-heading-bigfirst.tex}
+```
+
+Ada juga yang sepert ini.
+
+```tex
+%============================%
+% FORMATTING TEKS & PARAGRAF %
+%============================%
+
+\usepackage{titlesec}
+
+% PILIH SATU ------------------------------------
+% Numbering Alphanumeric
+\input{preset/alphanumeric-numbering-heading.tex}
+% Numbering Multilevel Number
+%\input{preset/multilevel-numbering-heading.tex}
+```
+
+Atau juga seperti ini.
+
+```tex
+%============================%
+% FORMATTING TEKS & PARAGRAF %
+%============================%
+
+\usepackage{titlesec}
+
+% PILIH SATU ------------------------------------
+% Numbering Alphanumeric
+%\input{preset/alphanumeric-numbering-heading.tex}
+% Numbering Multilevel Number
+\input{preset/multilevel-numbering-heading.tex}
+% Numbering Hanya untuk Level Rendah
+%\input{preset/lowlevel-numbering-heading.tex}
+```
+
+Setiap _template_ memiliki kesediaan format penomoran yang berbeda-beda.
+
+### _Alphanumeric Numbering_
+
+Penomoran _alphanumeric_ umumnya banyak dipakai pada karya tulis di Indonesia. Urutan jenis di setiap _level heading_ umumnya adalah `I, II, III` > `A, B, C` > `1, 2, 3` > `a, b, c` > `1), 2), 3)` > `a), b), c)` > `(1), (2), (3)` > `(a), (b), (c)`
+
+<img src="https://github.com/user-attachments/assets/d45f0a77-fb88-4075-bf6b-efea7be98e01" />
+
+Anda dapat memilih penomoran _alphanumeric_ dengan membuang tanda `%` pada `\input{preset/alphanumeric-numbering-heading.tex}`, sehingga kodenya menjadi seperti ini.
+
+```tex
+% PILIH SATU ---------------------------------------------
+
+% Alphanumeric Numbering (biasa/besar)
+\input{preset/alphanumeric-numbering-heading.tex}
+%\input{preset/alphanumeric-numbering-heading-bigfirst.tex}
+
+% Multilevel Numbering (biasa/besar)
+%\input{preset/multilevel-numbering-heading.tex}
+%\input{preset/multilevel-numbering-heading-bigfirst.tex}
+```
+
+```tex
+% PILIH SATU ------------------------------------
+% Numbering Alphanumeric
+\input{preset/alphanumeric-numbering-heading.tex}
+% Numbering Multilevel Number
+%\input{preset/multilevel-numbering-heading.tex}
+```
+
+```tex
+% PILIH SATU ------------------------------------
+% Numbering Alphanumeric
+\input{preset/alphanumeric-numbering-heading.tex}
+% Numbering Multilevel Number
+%\input{preset/multilevel-numbering-heading.tex}
+% Numbering Hanya untuk Level Rendah
+%\input{preset/lowlevel-numbering-heading.tex}
+```
+
+### _Alphanuneric Numbering Big First_
+
+> [!NOTE]
+> Jenis penomoran ini hanya ada untuk _template_ Lembar Jawaban Diskusi Tutorial dan Buku Tugas Tutorial.
+
+Penomoran _alphanumeric big first_ hanyalah _alphanumeric_ dengan ukuran _font heading level_ 1 yang dibuat besar.
+
+<p align="center">
+<img width="33%" src="https://github.com/user-attachments/assets/1e0ce90e-a8f0-46d5-8f81-5bea987a4125" />
+</p>
+
+Anda dapat memilih penomoran _alphanumeric big first_ dengan membuang tanda `%` pada `\input{preset/alphanumeric-numbering-heading-bigfirst.tex}`, sehingga kodenya menjadi seperti ini.
+
+```tex
+% PILIH SATU ---------------------------------------------
+
+% Alphanumeric Numbering (biasa/besar)
+%\input{preset/alphanumeric-numbering-heading.tex}
+\input{preset/alphanumeric-numbering-heading-bigfirst.tex}
+
+% Multilevel Numbering (biasa/besar)
+%\input{preset/multilevel-numbering-heading.tex}
+%\input{preset/multilevel-numbering-heading-bigfirst.tex}
+```
+
+### _Multilevel Numbering_
+
+Penomoran _multilevel_ umumnya dipakai sebagai bawaan LaTeX. Urutan jenis di setiap _level heading_ disusun dengan angka tambahan, seperti `1, 2, 3` > `1.1, 1.2, 1.3` > `1.1.1, 1.1.2, 1.1.3` > `1.1.1.1, 1.1.1.2, 1.1.1.3` > dan seterusnya.
+
+<img src="https://github.com/user-attachments/assets/ecab5b68-3657-45a5-be7b-39a6b0687e9e" />
+
+Anda dapat memilih penomoran _multilevel_ dengan membuang tanda `%` pada `\input{preset/multilevel-numbering-heading.tex}`, sehingga kodenya menjadi seperti ini.
+
+```tex
+% PILIH SATU ---------------------------------------------
+
+% Alphanumeric Numbering (biasa/besar)
+%\input{preset/alphanumeric-numbering-heading.tex}
+%\input{preset/alphanumeric-numbering-heading-bigfirst.tex}
+
+% Multilevel Numbering (biasa/besar)
+\input{preset/multilevel-numbering-heading.tex}
+%\input{preset/multilevel-numbering-heading-bigfirst.tex}
+```
+
+```tex
+% PILIH SATU ------------------------------------
+% Numbering Alphanumeric
+%\input{preset/alphanumeric-numbering-heading.tex}
+% Numbering Multilevel Number
+\input{preset/multilevel-numbering-heading.tex}
+```
+
+```tex
+% PILIH SATU ------------------------------------
+% Numbering Alphanumeric
+%\input{preset/alphanumeric-numbering-heading.tex}
+% Numbering Multilevel Number
+\input{preset/multilevel-numbering-heading.tex}
+% Numbering Hanya untuk Level Rendah
+%\input{preset/lowlevel-numbering-heading.tex}
+```
+
+### _Multilevel Numbering Big First_
+
+> [!NOTE]
+> Jenis penomoran ini hanya ada untuk _template_ Lembar Jawaban Diskusi Tutorial dan Buku Tugas Tutorial.
+
+Penomoran _multilevel big first_ hanyalah _multilevel_ dengan ukuran _font heading level_ 1 yang dibuat besar.
+
+<p align="center">
+<img width="33%" src="https://github.com/user-attachments/assets/89d172e5-c8e7-441e-b8e5-b8d09eeb27ab" />
+</p>
+
+Anda dapat memilih penomoran _multilevel big first_ dengan membuang tanda `%` pada `\input{preset/multilevel-numbering-heading-bigfirst.tex}`, sehingga kodenya menjadi seperti ini.
+
+```tex
+% PILIH SATU ---------------------------------------------
+
+% Alphanumeric Numbering (biasa/besar)
+%\input{preset/alphanumeric-numbering-heading.tex}
+%\input{preset/alphanumeric-numbering-heading-bigfirst.tex}
+
+% Multilevel Numbering (biasa/besar)
+%\input{preset/multilevel-numbering-heading.tex}
+\input{preset/multilevel-numbering-heading-bigfirst.tex}
+```
+
+### _Low Level Numbering_
+
+> [!NOTE]
+> Penomoran _low level_ hanya tersedia untuk _template_ Artikel Ilmiah.
+
+Pada penomoran _low level_, semua _heading_ yang tidak berparagraf tidak memiliki nomor, sedangkan penomoran hanya dipakai untuk _heading_ berparagraf.
+
+<p align="center">
+<img width="33%" src="https://github.com/user-attachments/assets/43458238-55c9-40df-a39a-065264c97b85" />
+</p>
+
+Anda dapat memilih penomoran _low level_ dengan membuang tanda `%` pada `\input{preset/lowlevel-numbering-heading.tex}`, sehingga kodenya menjadi seperti ini.
+
+```tex
+% PILIH SATU ------------------------------------
+% Numbering Alphanumeric
+%\input{preset/alphanumeric-numbering-heading.tex}
+% Numbering Multilevel Number
+%\input{preset/multilevel-numbering-heading.tex}
+% Numbering Hanya untuk Level Rendah
+\input{preset/lowlevel-numbering-heading.tex}
+```
+
+
+
 ## Bahasa Sitasi APA
+
+Setelan ini tersedia di `main.tex` pada bagian kode seperti ini.
+
+```
+% Bahasa APA 6
+%\input{preset/APA-bahasa-indonesia.tex}
+\input{preset/APA-bahasa-campuran.tex}
+```
+
+### Bahasa Inggris
+
+### Bahasa Campuran
+
+### Bahasa Indonesia
+
+
 
 ## _Compile Mark_
 
