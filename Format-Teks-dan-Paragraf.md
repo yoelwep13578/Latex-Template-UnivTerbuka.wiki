@@ -126,10 +126,51 @@ Katakanlah ada seseorang yang meleceti kendaraan orang lain atas keteledorannya 
 
 ### _Serif_
 
+Kebanyakan karya tulis di Indonesia, bahkan untuk jawaban tugas, lebih ditekankan untuk memakai _font_ seperti Times New Roman sebagai _font_ utamanya. Font tersebut tergolong dalam jenis _serif_ karena memiliki kaki-kaki.
+
+Untuk memakai _font serif_, cukup tulis saja seperti teks biasa karena sudah disetel otomatis. Perintah yang sebenarnya adalah `\textrm`.
+
+```tex
+Bacalah teks di bawah ini untuk melihat pengujian tampilan.
+
+Teks ini ditulis dengan memakai huruf berjenis serif. Adapun sebutan selain serif adalah roman, yang umumnya disematkan pada beberapa nama huruf seperti Times Roman, Times New Roman, Latin Modern Roman, Computer Modern Roman, dan lain sebagainya.
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/4fa8f07b-dcc0-4f3d-8e25-383da0579358" />
+</p>
+
 ### _Sans-Serif_
+
+Mengingat dari kebudayaan dan aturan _font serif_, _font sans-serif_ seakan-akan jarang digunakan. Di LaTeX, _sans-serif_ umumnya dipakai untuk menulis _heading_/subjudul; keterangan pada lampiran gambar, tabel, kode program, dll; serta menandai istilah teknis atau navigasi sehingga bagian tersebut tidak dianggap sebagai bacaan dari narasi.
+
+Untuk memakai _font sans-serif_, gunakan perintah `\textsf`.
+
+```tex
+\textsf{Bacalah teks di bawah ini untuk melihat pengujian tampilan.}
+
+Katalog Universitas Terbuka dapat diperoleh dengan mengunjungi situs resmi Universitas Terbuka. Setelah halamannya tampil, lihatlah pada bagian atas dan klik \textsf{Akademik}, lalu pilih \textsf{Katalog} di bagian kanan. Setelah halaman katalog tampil, silakan pilih \textsf{Program Diploma dan Sarjana} dan Anda akan memperoleh tiga katalog yang dapat dipilih.
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/984b4153-5686-4913-956f-8e6be63f998e" />
+</p>
 
 ### _Monospace_
 
+_Font monospace_ umumnya dipakai dalam istilah sistem komputer, seperti nama _file_, lokasi direktori, potongan kode, baris perintah, dan istilah lainnya. Pada dokumen tercetak, _font monospace_ sangat dianjurkan untuk digunakan menulis URL _link_ supaya pembaca tidak merasa kesulitan saat mengetikkan URL dari dokumen tercetak tersebut.
+
+Untuk memakai _font monospace_, gunakan perintah `\texttt`.
+
+```tex
+\texttt{Bacalah teks di bawah ini untuk melihat pengujian tampilan.}
+
+Sistem operasi berbasis Arch Linux umumnya menggunakan \texttt{pacman} sebagai pengelola paketnya. Konfigurasi \texttt{pacman} tersimpan di \texttt{/etc/pacman.conf}, yang umumnya berisi daftar repositori semua aplikasi yang dibutuhkan. Selain \texttt{pacman}, ada juga pengeola paket seperti \texttt{yaru} dan \texttt{yay} untuk memperoleh mayoritas aplikasi sehari-hari melalui Arch User Repository (AUR).
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/59a1aa5a-d865-4e90-82d7-1ff6785d1dc6" />
+</p>
 
 # Baris dan Paragraf
 
