@@ -758,6 +758,8 @@ Anda dapat memilih penomoran _low level_ dengan membuang tanda `%` pada `\input{
 
 ## Bahasa Sitasi APA
 
+> Setelan bahasa APA bawaan yang digunakan adalah **Bahasa Campuran**.
+
 Setelan ini tersedia di `main.tex` pada bagian kode seperti ini.
 
 ```
@@ -768,26 +770,284 @@ Setelan ini tersedia di `main.tex` pada bagian kode seperti ini.
 
 ### Bahasa Inggris
 
-### Bahasa Campuran
+Gaya sitasi APA yang asli sebenarnya berbahasa Inggris. Untuk memakai APA Bahasa Inggris, berikan tanda `%` pada semua pilihan yang ada sehingga kodenya menjadi seperti ini.
+
+```
+% Bahasa APA 6
+%\input{preset/APA-bahasa-indonesia.tex}
+%\input{preset/APA-bahasa-campuran.tex}
+```
 
 ### Bahasa Indonesia
 
+APA pada versi Bahasa Indonesia di _template_ ini akan menerjemahkan semua singkatan dan istilahnya.
+
+Perintah | Istilah Asli (EN) | Terjemahan (ID) | Keterangan
+-- | -- | -- | --
+`\refname` / `\bibname` | References / Bibliography | Daftar Pustaka | Judul bagian atau bab referensi.
+`\bibnodate` | n.d. (no date) | t.t. | Singkatan untuk "tanpa tanggal".
+`\BIP` | in press | dalam proses terbit | Karya yang sudah diterima tapi belum naik cetak.
+`\bibmessage` | Message | Pesan | Untuk entri berupa pesan elektronik/komunikasi.
+`\bibcomputersoftware` | Computer software | Perangkat lunak | Kategori perangkat lunak komputer.
+`\bibprogramminglanguage` | Programming language | Bahasa pemrograman | Identitas bahasa pemrograman yang dipakai.
+|||
+`\BOthers` | et al. | dkk. | Singkatan dari "dan kawan-kawan".
+`\BIn` | In | Dalam | Digunakan untuk bab dalam buku kumpulan tulisan.
+`\BED` / `\BEDS` | Ed. / Eds. | Penyunt. | Singkatan untuk Penyunting (Editor).
+`\BTRANS` | Trans. | Penerj. | Singkatan untuk Penerjemah.
+`\BCHAIR` | Chair | Ketua | Biasanya untuk ketua simposium atau konferensi.
+|||
+`\BVOL` / `\BVOLS` | Vol. / Vols. | Jilid | Menunjukkan volume buku.
+`\BNUM` / `\BNUMS` | No. | No. | Menunjukkan nomor edisi jurnal.
+`\BEd` | ed. | ed. | Singkatan untuk "edisi".
+`\BCHAP` | chap. | bab | Menunjuk pada bab spesifik dalam buku.
+`\BPG` | p. | h. | Singkatan "halaman" (tunggal).
+`\BPGS` | pp. | hlm. | Singkatan "halaman" (jamak/rentang).
+|||
+`\BTR` | Tech. Rep. | Lap. Tek. | Singkatan dari Laporan Teknis.
+`\BPhD` | Doctoral dissertation | Disertasi doktor | Karya tulis akhir jenjang S3.
+`\BMTh` | Master's thesis | Tesis magister | Karya tulis akhir jenjang S2.
+`\BUMTh` | Unpub. master's thesis | Tesis magister tidak diterbitkan | Status jika tesis tidak masuk repositori publik.
+|||
+`\BAvailFrom` | Available from | Tersedia dari | Menunjukkan lokasi keberadaan dokumen.
+`\BRetrieved` | Retrieved ... from | Diakses ..., dari | Keterangan tanggal akses situs web.
+`\BRetrievedFrom` | Retrieved from | Diakses dari | Keterangan sumber tanpa tanggal akses.
+
+
+> [!NOTE]
+> Penerjemahan istilah dan singkatan APA dalam Bahasa Indonesia bersifat tidak sempurna. Contohnya bilangan ordinal pada `1st ed.`, `2nd ed.`, `3rd ed.`, `4th ed.` akan tetap tampil seperti itu.
+
+Untuk memakai APA Bahasa Indonesia, buatlah kodenya menjadi seperti ini.
+
+```
+% Bahasa APA 6
+\input{preset/APA-bahasa-indonesia.tex}
+%\input{preset/APA-bahasa-campuran.tex}
+```
+
+### Bahasa Campuran
+
+APA Bahasa Campuran pada _template_ ini hanya menerjemahkan istilah APA-nya saja, sedangkan singkatan akan dipertahankan dengan bahasa aslinya.
+
+Perintah | Istilah Asli (EN) | Terjemahan (ID) | Keterangan
+-- | -- | -- | --
+`\refname` / `\bibname` | References / Bibliography | Daftar Pustaka | Judul bagian atau bab referensi.
+`\BIP` | in press | dalam proses terbit | Karya yang sudah diterima tapi belum naik cetak.
+`\bibmessage` | Message | Pesan | Untuk entri berupa pesan elektronik/komunikasi.
+`\bibcomputersoftware` | Computer software | Perangkat lunak | Kategori perangkat lunak komputer.
+`\bibprogramminglanguage` | Programming language | Bahasa pemrograman | Identitas bahasa pemrograman yang dipakai.
+|||
+`\BIn` | In | Dalam | Digunakan untuk bab dalam buku kumpulan tulisan.
+`\BCHAIR` | Chair | Ketua | Biasanya untuk ketua simposium atau konferensi.
+|||
+`\BPhD` | Doctoral dissertation | Disertasi doktor | Karya tulis akhir jenjang S3.
+`\BMTh` | Master's thesis | Tesis magister | Karya tulis akhir jenjang S2.
+`\BUMTh` | Unpub. master's thesis | Tesis magister tidak diterbitkan | Status jika tesis tidak masuk repositori publik.
+|||
+`\BAvailFrom` | Available from | Tersedia dari | Menunjukkan lokasi keberadaan dokumen.
+`\BRetrieved` | Retrieved ... from | Diakses ..., dari | Keterangan tanggal akses situs web.
+`\BRetrievedFrom` | Retrieved from | Diakses dari | Keterangan sumber tanpa tanggal akses.
+
+Untuk memakai APA Bahasa Campuran, buatlah kodenya menjadi seperti ini.
+
+```
+% Bahasa APA 6
+%\input{preset/APA-bahasa-indonesia.tex}
+\input{preset/APA-bahasa-campuran.tex}
+```
 
 
 ## _Compile Mark_
 
+> _Compile mark_ **tidak digunakan** dalam setelan bawaan _template_-nya.
+
+_Compile mark_ hanyalah sebuah tanda berupa tulisan `Di-compile dengan LaTeX pada <TANGGAL>` di bagian paling bawah pada halaman Daftar Pustaka/Referensi. Setelan ini ada di `main.tex` pada bagian dalam _environment_ `document`.
+
+```tex
+\begin{document}
+
+    ...
+
+    % Compile Mark
+    %\vfill
+    %{\footnotesize\noindent Di-\textit{compile} dengan \LaTeX\ pada \tanggalLengkap}
+```
+
+Untuk memunculkan _compile mark_-nya, buanglah tanda `%` di bagian tersebut sehingga kodenya menjadi seperti ini.
+
+```tex
+% Compile Mark
+\vfill
+{\footnotesize\noindent Di-\textit{compile} dengan \LaTeX\ pada \tanggalLengkap}
+```
+
+
 # Cara Penggunaan
 
-## Mengisi Informasi Penting sebagai Variabel
+## Mengisi Informasi Penting sebagai Variabel di `variable.tex`
+
+Untuk _template_ **Lembar Jawaban Diskusi**, **Buku Tugas Tutorial**, **Makalah**, dan **Artikel**, bagian `variable.tex` yang perlu Anda isi adalah di _Normal Text Variable_ seperti ini.
+
+```tex
+%======================%
+% NORMAL TEXT VARIABLE %
+%======================%
+
+\newcommand{\judul}{Tugas \skemaTutorial\ \tugasKe}
+
+% Informasi Mata Kuliah, Sesi, Tugas, dan Tutor
+\newcommand{\skemaTutorial}{Tutorial \textit{Online}}
+\newcommand{\sesiKe}{3}
+\newcommand{\tugasKe}{1}
+\newcommand{\tanggalLengkap}{\today}
+\newcommand{\tahun}{\the\year}
+
+\newcommand{\namaMataKuliah}{Pengendalian Berbasis Desktop}
+\newcommand{\kodeMataKuliah}{STSI9999}
+\newcommand{\KodeMataKuliah}{STSI-9999}
+
+\newcommand{\kodeKelas}{256}
+
+\newcommand{\namaTutorPengampu}{Revo Wibowo, S.Pd., M.Pd., M.Sc.}
+
+% Informasi Mahasiswa
+\newcommand{\namaMahasiswa}{Yoeru Sandaru}
+\newcommand{\nimMahasiswa}{081298765432}
+\newcommand{\programStudi}{Sains Data}
+\newcommand{\kodeProgramStudi}{/257}
+\newcommand{\fakultas}{Sains dan Teknologi}
+\newcommand{\kodeFakultas}{/127}
+\newcommand{\utDaerah}{UT Medan}
+\newcommand{\kodeUTDaerah}{/28}
+\newcommand{\perguruanTinggi}{Universitas Terbuka}
+```
+
+Sedangkan pada _template_ **Artikel Ilmiah**, bagian `variable.tex` yang perlu diisi adalah di _Normal Text Variable_ seperti ini.
+
+```tex
+%======================%
+% NORMAL TEXT VARIABLE %
+%======================%
+
+\newcommand{\judul}{Judul Artikel Ilmiah dengan Maksimal Dua Belas Kata}
+
+% Informasi Waktu
+\newcommand{\tanggalLengkap}{\today}
+\newcommand{\tahun}{\the\year}
+
+% Informasi Mahasiswa
+\newcommand{\namaMahasiswa}{Yoeru Sandaru}
+\newcommand{\niMahasiswa}{081298765432}
+\newcommand{\programStudi}{Matematika}
+\newcommand{\fakultas}{Fakultas Sains dan Teknologi}
+\newcommand{\utDaerah}{UT Medan}
+\newcommand{\perguruanTinggi}{Universitas Terbuka}
+\newcommand{\daerahMahasiswa}{Medan}
+\newcommand{\negaraMahasiswa}{Indonesia}
+
+\newcommand{\emailMahasiswa}{\niMahasiswa @ecampus.ut.ac.id} % Email E-Campus sesuai NIM
+
+% Informasi Tutor/Dosen Pembimbing
+\newcommand{\namaDosen}{Revo Wibowo}
+\newcommand{\niDosen}{081298765432}
+\newcommand{\programStudiDosen}{Matematika}
+\newcommand{\fakultasDosen}{Fakultas Sains dan Teknologi}
+\newcommand{\utDaerahDosen}{UT Medan}
+\newcommand{\perguruanTinggiDosen}{Universitas Terbuka}
+\newcommand{\daerahDosen}{Medan}
+\newcommand{\negaraDosen}{Indonesia}
+
+\newcommand{\emailDosen}{bowo@ecampus.ut.ac.id}
+```
+
+> [!NOTE]
+> Anda tidak perlu mengubah isi variabel `\judul` pada _template_ **Lembar Jawaban Diskusi** dan **Buku Tugas Tutorial**.
+
+> Format perintahnya adalah seperti ini.
+> ```tex
+> \newcommand{<NAMA VARIABEL>}{<ISIAN VARIABEL>}
+> ```
+> 
+> Anda hanya perlu fokus mengisi di bagian `<ISIAN VARIABEL>`. Pada sebagian isian variabel juga terdapat perintah seperti:
+> 
+> - `\today` untuk memunculkan tanggal hari ini (berdasarkan setelan waktu komputer Anda)
+> - `\the\year` untuk memunculkan tahun ini (berdasarkan setelan waktu komputer Anda)
+
+Gantilah isian variabelnya sesuai dengan data Anda dan keperluan Anda, dimulai dari judul karya tulis, mata kuliah, sesi, tugas, tutor, hingga informasi mahasiswa (Anda) sendiri.
+
 
 ## Mulai Menulis di _File_ `.tex` dalam _Folder_ `section`
 
-### Abstrak
+### Abstrak (Artikel Ilmiah)
 
-### Kata Pengantar
+Bagian Abstrak berada di `section/abstrak.tex` dengan isi seperti ini.
+
+```tex
+\begin{abstract}
+    \itshape\noindent\normalsize
+    % Tulis Abstrak Bahasa Indonesia di Sini
+    Abstrak merupakan rangkuman dari isi tulisan dalam format yang sangat singkat, terdiri dari satu paragraf dengan jumlah kata 150--200 kata. Abstrak memberikan informasi yang jelas tentang isi artikel dengan menunjukkan hasil utama yang diperoleh beserta kesimpulannya. Abstrak bukan ringkasan dari isi artikel sehingga tidak memuat tabel, gambar, dan daftar pustaka.
+    
+    \vspace{\baselineskip}\normalfont\noindent\footnotesize
+    % Tulis Kata Kuncinya di Sini
+    \textbf{Kata Kunci}: Tiga sampai lima kata kunci yang ditulis dengan huruf kecil dan berurut sesuai abjad
+\end{abstract}
+
+%=================================%
+%      ABSTRAK BAHASA INGGRIS     %
+% Dapat digunakan jika diperlukan %
+%=================================%
+
+%\begin{otherlanguage}{english}
+%\begin{abstract}
+%    \itshape\noindent\normalsize
+%    % Tulis Abstrak Bahasa Inggris di Sini
+%    An abstract is a summary of the content of a paper in a very concise format, consisting of one paragraph with 150-200 words. The abstract provides clear information about the content of the article by presenting the main results obtained and their conclusions. The abstract is not a summary of the content of the article, so it does not include tables, figures, or references.
+%    
+%    \vspace{\baselineskip}\normalfont\itshape\noindent\footnotesize
+%    % Tulis Kata Kuncinya di Sini
+%    \textbf{Keywords}: Three to five keywords written in lowercase letters and listed in alphabetical order
+%\end{abstract}
+%\end{otherlanguage}
+```
+
+
+### Kata Pengantar (Makalah)
+
+Bagian Kata Pengantar berada di `section/kata-pengantar.tex` dengan isian seperti ini.
+
+```tex
+\chapter*{Kata Pengantar}
+
+%=========================================================%
+%               TULIS KATA PENGANTAR DI SINI              %
+% Jangan Lupa untuk Menghapus Contoh Tulisan di Bawah Ini %
+%=========================================================%
+
+Puji syukur kehadirat Tuhan Yang Maha Esa atas rahmat dan karunia-Nya, sehingga penulis dapat menyelesaikan makalah dengan judul ``\judul'' ini dengan baik dan tepat waktu. Makalah ini disusun untuk memenuhi tugas ke-\tugasKe\ mata kuliah \namaMataKuliah.
+
+Penyusunan makalah ini tidak lepas dari bimbingan dan bantuan dari berbagai pihak. Oleh karena itu, pada kesempatan ini penulis ingin mengucapkan terima kasih yang sebesar-besarnya kepada:
+
+\begin{enumerate}[]
+    \item \namaTutorPengampu, selaku tutor mata kuliah \namaMataKuliah yang telah memberikan materidan arahan selama proses penyusunan makalah ini.
+    \item Orang tua dan keluarga yang selalu memberikan dukungan moral dan material.
+    \item Teman-teman komunitas Prodi \programStudi\  yang telah bekerja sama,  memberi saran, dan berbagi ilmu.
+    \item Semua pihak yang tidak dapat penulis sebutkan satu per satu, atas kontribusi dan dukungannya.
+\end{enumerate}
+
+Penulis menyadari bahwa makalah ini masih jauh dari sempurna. Oleh karena itu, kritik dan saran yang membangun dari pembaca sangat penulis harapkan demi perbaikan di masa mendatang. Semoga makalah ini dapat memberikan manfaat serta wawasan bagi pembaca.
+
+\vfill
+\hfill \daearhMahasiswa, \tanggalLengkap
+
+\linesskip{1}
+
+\hfill \namaMahasiswa
+\vfill
+```
 
 > [!CAUTION]
-> Jangan hapus bagian akhir ini (nama kota, tanggal, dan nama)
+> Jangan hapus bagian akhir ini karena digunakan untuk menampilkan nama kota, tanggal, dan nama Anda.
 > 
 > ```tex
 > \vfill
@@ -800,5 +1060,43 @@ Setelan ini tersedia di `main.tex` pada bagian kode seperti ini.
 > ```
 
 
-### Pendahuluan, Kajian Teori, Pembahasan, Penutup
+### Pendahuluan, Kajian Teori, Pembahasan, Penutup, dan Bagian Lainnya
 
+Untuk bagian-bagian ini, Anda hanya perlu menulis isi tulisan Anda di bawah bagian petunjuk seperti ini.
+
+```tex
+%============================================================%
+%               TULIS ISI <NAMA BAGIAN> DI SINI              %
+%   Jangan Lupa untuk Menghapus Contoh Tulisan di Bawah Ini  %
+%============================================================%
+
+Tulis di sini.
+
+```
+
+> [!TIP]
+> Untuk _template_ **Makalah**, ada kalanya makalah bagian kedua memakai **Kajian Pustaka**, **Kerangka Pikir**, atau **Metode** alih-alih **Kajian Teori**. Nama bagian tersebut berada di baris 1 seperti ini.
+> 
+> ```tex
+> \chapter{Kajian Teori}
+> ```
+> 
+> Anda dapat mengganti `Kajian Teori` dengan nama lain sesuai keperluan.
+
+> [!TIP]
+> Untuk _template_ **Artikel**, ada kalanya makalah bagian kedua memakai **Kajian Pustaka**, **Kerangka Pikir**, atau **Metode** alih-alih **Kajian Teori**. Nama bagian tersebut berada di baris 1 seperti ini.
+> 
+> ```tex
+> \section{Kajian Teori}
+> ```
+> 
+> Anda dapat mengganti `Kajian Teori` dengan nama lain sesuai keperluan.
+
+> [!TIP]
+> Untuk _template_ **Artikel Ilmiah**, ada kalanya bagian kedua memakai nama **Kerangka Pikir**, **Kajian Pustaka**, **Kajian Teori**, atau lainnya alih-alih **Metode**. Nama bagian tersebut berada di baris 1 seperti ini.
+> 
+> ```tex
+> \section{Metode}
+> ```
+> 
+> Anda dapat mengganti `Metode` dengan nama lain sesuai keperluan.
