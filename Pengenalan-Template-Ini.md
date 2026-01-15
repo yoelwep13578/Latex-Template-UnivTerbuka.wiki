@@ -1029,6 +1029,66 @@ Bagian Abstrak berada di `section/abstrak.tex` dengan isi seperti ini.
 %\end{otherlanguage}
 ```
 
+#### Satu Abstrak: Bahasa Indonesia
+
+Untuk menulis satu abstrak saja, cukup tulis saja mengikuti format ini.
+
+```tex
+\begin{abstract}
+    \itshape\noindent\normalsize
+    % Tulis Abstrak Bahasa Indonesia di Sini
+    Tulis abstraknya di sini.
+    
+    \vspace{\baselineskip}\normalfont\noindent\footnotesize
+    % Tulis Kata Kuncinya di Sini
+    \textbf{Kata Kunci}: Tulis kata kunci di sini.
+\end{abstract}
+```
+
+#### Dua Abstrak: Bahasa Indonesia dan Bahasa Inggris
+
+Untuk memakai dua abstrak (Bahasa Indonesia dan Bahasa Inggris), buanglah tanda `%` pada bagian yang memuat abstrak Bahasa Inggris sehingga kodenya menjadi seperti ini.
+
+```tex
+%=================================%
+%      ABSTRAK BAHASA INGGRIS     %
+% Dapat digunakan jika diperlukan %
+%=================================%
+
+\begin{otherlanguage}{english}
+\begin{abstract}
+    \itshape\noindent\normalsize
+    % Tulis Abstrak Bahasa Inggris di Sini
+    An abstract is a summary of the content of a paper in a very concise format, consisting of one paragraph with 150-200 words. The abstract provides clear information about the content of the article by presenting the main results obtained and their conclusions. The abstract is not a summary of the content of the article, so it does not include tables, figures, or references.
+    
+    \vspace{\baselineskip}\normalfont\itshape\noindent\footnotesize
+    % Tulis Kata Kuncinya di Sini
+    \textbf{Keywords}: Three to five keywords written in lowercase letters and listed in alphabetical order
+\end{abstract}
+\end{otherlanguage}
+```
+
+Tulislah isi abstrak berbahasa Inggris dengan mengikuti format seperti ini.
+
+```tex
+%=================================%
+%      ABSTRAK BAHASA INGGRIS     %
+% Dapat digunakan jika diperlukan %
+%=================================%
+
+\begin{otherlanguage}{english}
+\begin{abstract}
+    \itshape\noindent\normalsize
+    % Tulis Abstrak Bahasa Inggris di Sini
+    Tulis abstrak berbahasa Inggris di sini.
+    
+    \vspace{\baselineskip}\normalfont\itshape\noindent\footnotesize
+    % Tulis Kata Kuncinya di Sini
+    \textbf{Keywords}: Tulis kata kunci berbahasa Inggris di sini.
+\end{abstract}
+\end{otherlanguage}
+```
+
 
 ### Kata Pengantar (Makalah)
 
@@ -1054,6 +1114,27 @@ Penyusunan makalah ini tidak lepas dari bimbingan dan bantuan dari berbagai piha
 \end{enumerate}
 
 Penulis menyadari bahwa makalah ini masih jauh dari sempurna. Oleh karena itu, kritik dan saran yang membangun dari pembaca sangat penulis harapkan demi perbaikan di masa mendatang. Semoga makalah ini dapat memberikan manfaat serta wawasan bagi pembaca.
+
+\vfill
+\hfill \daearhMahasiswa, \tanggalLengkap
+
+\linesskip{1}
+
+\hfill \namaMahasiswa
+\vfill
+```
+
+Tulislah isi kata pengantar dengan mengikuti format seperti ini.
+
+```tex
+\chapter*{Kata Pengantar}
+
+%=========================================================%
+%               TULIS KATA PENGANTAR DI SINI              %
+% Jangan Lupa untuk Menghapus Contoh Tulisan di Bawah Ini %
+%=========================================================%
+
+Tulis di sini.
 
 \vfill
 \hfill \daearhMahasiswa, \tanggalLengkap
