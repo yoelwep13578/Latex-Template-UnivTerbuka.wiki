@@ -968,13 +968,31 @@ Sedangkan pada _template_ **Artikel Ilmiah**, bagian `variable.tex` yang perlu d
 > \newcommand{<NAMA VARIABEL>}{<ISIAN VARIABEL>}
 > ```
 > 
-> Anda hanya perlu fokus mengisi di bagian `<ISIAN VARIABEL>`. Pada sebagian isian variabel juga terdapat perintah seperti:
+> Anda hanya perlu fokus mengisi di bagian `<ISIAN VARIABEL>`.
+> 
+> Pada sebagian isian variabel juga terdapat perintah seperti ini.
 > 
 > - `\today` untuk memunculkan tanggal hari ini (berdasarkan setelan waktu komputer Anda)
 > - `\the\year` untuk memunculkan tahun ini (berdasarkan setelan waktu komputer Anda)
 
 Gantilah isian variabelnya sesuai dengan data Anda dan keperluan Anda, dimulai dari judul karya tulis, mata kuliah, sesi, tugas, tutor, hingga informasi mahasiswa (Anda) sendiri.
 
+> [!TIP]
+> Pada _template_ Artikel Ilmiah, ada salah satu variabel yang memuat email mahasiswa seperti ini
+> 
+> ```tex
+> \newcommand{\emailMahasiswa}{\niMahasiswa @ecampus.ut.ac.id} % Email E-Campus sesuai NIM
+> ```
+> 
+> Isian bawaan di atas akan memakai akun _e-campus_ berdasarkan Nomor Induk Mahasiswa. Jika Anda memiliki _e-mail_ pribadi ataupun spesial, Anda dapat menggantinya menjadi seperti contoh ini.
+>
+> ```tex
+> \newcommand{\emailMahasiswa}{sandaruyoe13@gmail.com}
+> ```
+>
+> ```tex
+> \newcommand{\emailMahasiswa}{yoe@ecampus.ut.ac.id}
+> ```
 
 ## Mulai Menulis di _File_ `.tex` dalam _Folder_ `section`
 
