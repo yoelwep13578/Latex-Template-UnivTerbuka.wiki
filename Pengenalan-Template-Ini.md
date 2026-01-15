@@ -85,7 +85,7 @@ Isian _folder template_ yang telah Anda siapkan sebelumnya akan terlihat seperti
 
   - `pendahuluan.tex` adalah bagian Pendahuluan. Tulislah isi pendahuluan di _file_ ini.
 
-  - `metode.tex` adalah bagian Metode Penelitian---tapi ada kalanya juga bagian kedua ini berupa Kerangka Pikir.  Tulislah isi kajian teori/pustaka di _file_ ini. Anda juga bisa mengganti Metode menjadi Kerangka Pikir dengan mengubah `\section{Metode}` menjadi `\chapter{Kerangka Pikir}`.
+  - `metode.tex` adalah bagian Metode Penelitian---tapi ada kalanya juga bagian kedua ini berupa Kerangka Pikir.  Tulislah isi kajian teori/pustaka di _file_ ini. Anda juga bisa mengganti Metode menjadi Kerangka Pikir dengan mengubah `\section{Metode}` menjadi `\section{Kerangka Pikir}`.
 
   - `pembahasan.tex` adalah bagian Pembahasan. Tulislah isi pembahasan di _file_ ini.
 
