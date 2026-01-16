@@ -2,6 +2,120 @@
 
 ## Perintah Dasar Matematika LaTeX
 
+### Simbol Yunani
+
+Simbol Yunani sering digunakan dalam rumus fisika atau statistik. Hampir semua perintahnya mengikuti nama asli simbol tersebut.
+
+| Nama | Perintah LaTeX | Output |
+|------|----------------|--------|
+| Alpha (huruf besar) | `\Alpha` | ![](https://latex.codecogs.com/svg.latex?\Alpha) |
+| Alpha (huruf kecil) | `\alpha` | ![](https://latex.codecogs.com/svg.latex?\alpha) |
+| Beta | `\beta` | ![](https://latex.codecogs.com/svg.latex?\beta) |
+| Gamma (huruf besar) | `\Gamma` | ![](https://latex.codecogs.com/svg.latex?\Gamma) |
+| Gamma (huruf kecil) | `\gamma` | ![](https://latex.codecogs.com/svg.latex?\gamma) |
+| Delta (huruf besar) | `\Delta` | ![](https://latex.codecogs.com/svg.latex?\Delta) |
+| Delta (huruf kecil) | `\delta` | ![](https://latex.codecogs.com/svg.latex?\delta) |
+| Pi (huruf besar) | `\Pi` | ![](https://latex.codecogs.com/svg.latex?\Pi) |
+| Pi (huruf kecil) | `\pi` | ![](https://latex.codecogs.com/svg.latex?\pi) |
+| Sigma (huruf besar) | `\Sigma` | ![](https://latex.codecogs.com/svg.latex?\Sigma) |
+| Sigma (huruf kecil) | `\sigma` | ![](https://latex.codecogs.com/svg.latex?\sigma) |
+| Omega (huruf besar) | `\Omega` | ![](https://latex.codecogs.com/svg.latex?\Omega) |
+| Omega (huruf kecil) | `\omega` | ![](https://latex.codecogs.com/svg.latex?\omega) |
+| Theta (huruf besar) | `\Theta` | ![](https://latex.codecogs.com/svg.latex?\Theta) |
+| Theta (huruf kecil) | `\theta` | ![](https://latex.codecogs.com/svg.latex?\theta) |
+
+### Operasi Matematika Dasar
+
+| Deskripsi | Perintah LaTeX | Output |
+|-----------|----------------|--------|
+| Pecahan | `\frac{a}{b}` | ![](https://latex.codecogs.com/svg.latex?\frac{a}{b}) |
+| Pecahan miring (paket xfrac) | `\sfrac{a}{b}` | ![](https://latex.codecogs.com/svg.latex?\sfrac{a}{b}) |
+| Pangkat (superscript) | `a^{b}` | ![](https://latex.codecogs.com/svg.latex?a^{b}) |
+| Subscript | `a_{b}` | ![](https://latex.codecogs.com/svg.latex?a_{b}) |
+| Akar kuadrat | `\sqrt{a}` | ![](https://latex.codecogs.com/svg.latex?\sqrt{a}) |
+| Akar ke-n | `\sqrt[n]{a}` | ![](https://latex.codecogs.com/svg.latex?\sqrt[n]{a}) |
+| Penjumlahan | `a + b` | ![](https://latex.codecogs.com/svg.latex?a+b) |
+| Pengurangan | `a - b` | ![](https://latex.codecogs.com/svg.latex?a-b) |
+| Perkalian (titik) | `a \cdot b` | ![](https://latex.codecogs.com/svg.latex?a\cdot%20b) |
+| Perkalian (silang) | `a \times b` | ![](https://latex.codecogs.com/svg.latex?a\times%20b) |
+| Pembagian (garis miring) | `a / b` | ![](https://latex.codecogs.com/svg.latex?a/b) |
+| Sama dengan | `a = b` | ![](https://latex.codecogs.com/svg.latex?a=b) |
+| Tidak sama dengan | `a \neq b` | ![](https://latex.codecogs.com/svg.latex?a\neq%20b) |
+| Kurang dari | `a < b` | ![](https://latex.codecogs.com/svg.latex?a<b) |
+| Lebih dari | `a > b` | ![](https://latex.codecogs.com/svg.latex?a>b) |
+| Kurang dari atau sama dengan | `a \leq b` | ![](https://latex.codecogs.com/svg.latex?a\leq%20b) |
+| Lebih dari atau sama dengan | `a \geq b` | ![](https://latex.codecogs.com/svg.latex?a\geq%20b) |
+
+### Simbol dan Notasi Khusus
+
+| Deskripsi | Perintah LaTeX | Output |
+|-----------|----------------|--------|
+| Tak hingga | `\infty` | ![](https://latex.codecogs.com/svg.latex?\infty) |
+| Integral | `\int_{a}^{b} f(x) dx` | ![](https://latex.codecogs.com/svg.latex?\int_{a}^{b}f(x)dx) |
+| Integral ganda | `\iint` | ![](https://latex.codecogs.com/svg.latex?\iint) |
+| Integral triple | `\iiint` | ![](https://latex.codecogs.com/svg.latex?\iiint) |
+| Turunan (d) | `\frac{d}{dx}` | ![](https://latex.codecogs.com/svg.latex?\frac{d}{dx}) |
+| Turunan parsial | `\frac{\partial}{\partial x}` | ![](https://latex.codecogs.com/svg.latex?\frac{\partial}{\partial%20x}) |
+| Sigma (penjumlahan) | `\sum_{i=1}^{n} a_i` | ![](https://latex.codecogs.com/svg.latex?\sum_{i=1}^{n}a_i) |
+| Pi (perkalian) | `\prod_{i=1}^{n} a_i` | ![](https://latex.codecogs.com/svg.latex?\prod_{i=1}^{n}a_i) |
+| Limit | `\lim_{x \to \infty} f(x)` | ![](https://latex.codecogs.com/svg.latex?\lim_{x\to\infty}f(x)) |
+| Vektor | `\vec{v}` | ![](https://latex.codecogs.com/svg.latex?\vec{v}) |
+| Matriks 2x2 | `\begin{pmatrix} a & b \\ c & d \end{pmatrix}` | ![](https://latex.codecogs.com/svg.latex?\begin{pmatrix}a&b\\c&d\end{pmatrix}) |
+| Matriks dengan kurung siku | `\begin{bmatrix} a & b \\ c & d \end{bmatrix}` | ![](https://latex.codecogs.com/svg.latex?\begin{bmatrix}a&b\\c&d\end{bmatrix}) |
+
+### Fungsi Matematika
+
+| Deskripsi | Perintah LaTeX | Output |
+|-----------|----------------|--------|
+| Sinus | `\sin(x)` | ![](https://latex.codecogs.com/svg.latex?\sin(x)) |
+| Cosinus | `\cos(x)` | ![](https://latex.codecogs.com/svg.latex?\cos(x)) |
+| Tangen | `\tan(x)` | ![](https://latex.codecogs.com/svg.latex?\tan(x)) |
+| Logaritma natural | `\ln(x)` | ![](https://latex.codecogs.com/svg.latex?\ln(x)) |
+| Logaritma basis 10 | `\log_{10}(x)` | ![](https://latex.codecogs.com/svg.latex?\log_{10}(x)) |
+| Logaritma | `\log(x)` | ![](https://latex.codecogs.com/svg.latex?\log(x)) |
+| Eksponensial | `e^{x}` | ![](https://latex.codecogs.com/svg.latex?e^{x}) |
+| Nilai mutlak | `\|x\|` | ![](https://latex.codecogs.com/svg.latex?\|x\|) |
+| Faktorial | `n!` | ![](https://latex.codecogs.com/svg.latex?n!) |
+
+### Himpunan
+
+| Deskripsi | Perintah LaTeX | Output |
+|-----------|----------------|--------|
+| Himpunan kosong | `\emptyset` | ![](https://latex.codecogs.com/svg.latex?\emptyset) |
+| Anggota himpunan | `x \in A` | ![](https://latex.codecogs.com/svg.latex?x\in%20A) |
+| Bukan anggota himpunan | `x \notin A` | ![](https://latex.codecogs.com/svg.latex?x\notin%20A) |
+| Subset | `A \subset B` | ![](https://latex.codecogs.com/svg.latex?A\subset%20B) |
+| Subset atau sama | `A \subseteq B` | ![](https://latex.codecogs.com/svg.latex?A\subseteq%20B) |
+| Union/gabungan | `A \cup B` | ![](https://latex.codecogs.com/svg.latex?A\cup%20B) |
+| Intersection/irisan | `A \cap B` | ![](https://latex.codecogs.com/svg.latex?A\cap%20B) |
+| Untuk semua | `\forall x` | ![](https://latex.codecogs.com/svg.latex?\forall%20x) |
+| Ada/terdapat | `\exists x` | ![](https://latex.codecogs.com/svg.latex?\exists%20x) |
+
+### Tanda Kurung dan _Demimiter_
+
+| Deskripsi | Perintah LaTeX | Output |
+|-----------|----------------|--------|
+| Kurung biasa | `(a + b)` | ![](https://latex.codecogs.com/svg.latex?(a+b)) |
+| Kurung siku | `[a + b]` | ![](https://latex.codecogs.com/svg.latex?[a+b]) |
+| Kurung kurawal | `\{a + b\}` | ![](https://latex.codecogs.com/svg.latex?\{a+b\}) |
+| Kurung yang menyesuaikan ukuran | `\left(\frac{a}{b}\right)` | ![](https://latex.codecogs.com/svg.latex?\left(\frac{a}{b}\right)) |
+| Kurung siku yang menyesuaikan ukuran | `\left[\frac{a}{b}\right]` | ![](https://latex.codecogs.com/svg.latex?\left[\frac{a}{b}\right]) |
+| Kurung kurawal yang menyesuaikan ukuran | `\left\{\frac{a}{b}\right\}` | ![](https://latex.codecogs.com/svg.latex?\left\{\frac{a}{b}\right\}) |
+| Lantai (floor) | `\lfloor x \rfloor` | ![](https://latex.codecogs.com/svg.latex?\lfloor%20x\rfloor) |
+| Langit-langit (ceiling) | `\lceil x \rceil` | ![](https://latex.codecogs.com/svg.latex?\lceil%20x\rceil) |
+
+### Panah
+
+| Deskripsi | Perintah LaTeX | Output |
+|-----------|----------------|--------|
+| Panah kanan | `\rightarrow` atau `\to` | ![](https://latex.codecogs.com/svg.latex?\rightarrow) |
+| Panah kiri | `\leftarrow` | ![](https://latex.codecogs.com/svg.latex?\leftarrow) |
+| Panah kanan kiri | `\leftrightarrow` | ![](https://latex.codecogs.com/svg.latex?\leftrightarrow) |
+| Panah kanan ganda | `\Rightarrow` | ![](https://latex.codecogs.com/svg.latex?\Rightarrow) |
+| Panah kiri ganda | `\Leftarrow` | ![](https://latex.codecogs.com/svg.latex?\Leftarrow) |
+| Menyebabkan | `\implies` | ![](https://latex.codecogs.com/svg.latex?\implies) |
+| Jika dan hanya jika | `\iff` | ![](https://latex.codecogs.com/svg.latex?\iff) |
+
 ## Aturan Dasar: Tulisan _Italic_ Hanya untuk Variabel
 
 
