@@ -1,3 +1,52 @@
+# Karakter
+
+## Karakter Khusus
+
+Dalam LaTeX, cara mengetik karakter tertentu berbeda dengan pengolah kata biasa (_word processor_). Hal ini karena LaTeX adalah sebuah bahasa pemrograman dokumen, yang beberapa karakternya memiliki "tugas khusus" sebagai bagian dari instruksi kode. Terdapat 10 karakter yang tidak bisa Anda ketik secara langsung karena merupakan bagian dari fungsi kode LaTeX. Jika Anda mengetiknya begitu saja, LaTeX akan menganggapnya sebagai perintah dan dokumen Anda akan gagal dikompilasi.
+
+Untuk memunculkan karakter ini sebagai teks biasa, Anda harus menambahkan tanda garis miring terbalik (_backslash_) `\` di depannya.
+
+Karakter | Cara Menulis di LaTeX | Fungsi Aslinya dalam Kode
+-- | -- | --
+& | `\&` | Penyeimbang kolom pada tabel atau align.
+% | `\%` | Membuat komentar (teks setelahnya tidak terbaca).
+$ | `\$` | Membuka/menutup mode matematika.
+\# | `\#` | Parameter dalam pembuatan perintah baru.
+_ | `\_` | Membuat huruf bawah (_subscript_) dalam lingkungan matematika.
+{ | `\{` | Membuka argumen perintah.
+} | `\}` | Menutup argumen perintah.
+~ | `\textasciitilde` | Membuat spasi yang tidak bisa diputus (_non-breaking space_).
+^ | `\textasciicircum` | Membuat huruf atas (_superscript_) dalam lingkungan matematika.
+\ | `\textbackslash` | Digunakan untuk perintah.
+
+## Tanda Petik yang Seharusnya
+
+Berbeda dengan _word processor_ yang memiliki fitur _Smart Quotes_ otomatis, LaTeX sangat teliti dalam membedakan mana petik pembuka dan mana petik penutup. Jika Anda hanya menggunakan tanda petik satu `'` dan dua `"` di keyboard, hasilnya di PDF akan terlihat sebagai petik penutup di kedua sisinya.
+
+### Petik Tunggal
+
+Tanda petik tunggal dibuka dengan satu _backtick_ `` ` `` dan ditutup dengan satu tanda petik tunggal `'`.
+
+```tex
+Nama `Universitas Terbuka', terinspirasi dari nomenklatur The Open University di Inggris, mencerminkan semangat yang diusung dalam menyelenggarakan sistem pendidikannya, yakni Pendidikan Terbuka dan Jarak Jauh.
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/c5bc91bf-d112-47f9-8043-07eeae599706" />
+</p>
+
+### Petik Ganda
+
+Tanda petik ganda dibuka dengan dua _backtick_ ``` `` ``` dan ditutup dengan dua tanda petik tunggal `''`.
+
+```tex
+Nama ``Universitas Terbuka'', terinspirasi dari nomenklatur The Open University di Inggris, mencerminkan semangat yang diusung dalam menyelenggarakan sistem pendidikannya, yakni Pendidikan Terbuka dan Jarak Jauh.
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/0630421a-f5c3-46bc-a0ba-1b818699c434" />
+</p>
+
 # Format Teks
 
 ## Format Teks Dasar
