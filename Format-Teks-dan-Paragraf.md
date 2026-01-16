@@ -142,7 +142,7 @@ Teks ini ditulis dengan memakai huruf berjenis serif. Adapun sebutan selain seri
 
 ### _Sans-Serif_
 
-Mengingat dari kebudayaan dan aturan _font serif_, _font sans-serif_ seakan-akan jarang digunakan. Di LaTeX, _sans-serif_ umumnya dipakai untuk menulis _heading_/subjudul; keterangan pada lampiran gambar, tabel, kode program, dll; serta menandai istilah teknis atau navigasi sehingga bagian tersebut tidak dianggap sebagai bacaan dari narasi.
+Mengingat dari kebudayaan dan aturan _font serif_, _font sans-serif_ seakan-akan jarang digunakan. Di LaTeX, _sans-serif_ umumnya dipakai untuk menonjolkan perbedaan pada _heading_/subjudul; keterangan pada lampiran gambar, tabel, kode program, dll; serta menandai istilah teknis atau navigasi sehingga bagian-bagian tersebut menjadi bacaan terpisah dari narasi.
 
 Untuk memakai _font sans-serif_, gunakan perintah `\textsf`.
 
@@ -172,18 +172,86 @@ Sistem operasi berbasis Arch Linux umumnya menggunakan \texttt{pacman} sebagai p
 <img width="70%" src="https://github.com/user-attachments/assets/59a1aa5a-d865-4e90-82d7-1ff6785d1dc6" />
 </p>
 
+> [!NOTE]
+> `\texttt` tidak dapat mengisolasi karakter sensitif maupun kode yang dapat bentrok dengan kode LaTeX. Untuk mengatasinya, gunakan perintah `\verb`, `\lstinline`, atau lainnya dengan membaca Wiki Baris Kode dan Kode Program.
+
+
+
 # Baris dan Paragraf
 
 ## Baris Baru (Penggal)
 
+Untuk membuat baris baru yang langsung memotong, gunakan `\\`.
+
+```tex
+Teks ini adalah baris pertama. \\
+Teks ini adalah baris kedua. \\
+Teks ini adalah baris ketiga.
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/f5bd0481-0f3d-4de4-b016-3f541d853ae3" />
+</p>
+
 ## Baris Baru (Melebar)
+
+Untuk membuat baris baru yang dapat melebar menyesuaikan rata kanan-kiri, gunakan perintah `\linebreak`.
+
+```tex
+Teks ini adalah baris pertama yang dibuat melebar supaya pas rata kanan-kiri. \linebreak
+Teks ini adalah baris kedua yang dibuat melebar supaya pas rata kanan-kiri. \linebreak
+Teks ini adalah baris ketiga.
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/aa36f114-771e-4299-9524-859cda64d7d3" />
+</p>
+
+> [!CAUTION]
+> `\linebreak` dapat merusak tampilan spasi saat digunakan pada kalimat yang terlalu pendek.
+> 
+> ```tex
+> Teks ini adalah baris pertama. \linebreak
+> Teks ini adalah baris kedua. \linebreak
+> Teks ini adalah baris ketiga.
+> ```
+> <p align="center">
+> <img width="70%" src="https://github.com/user-attachments/assets/e9a03962-887f-4ab3-ae78-a201f2641006" />
+> </p>
 
 ## Paragraf Baru
 
+Untuk membuat paragraf baru, cukup tekan `Enter` dua kali sehingga melongkapi satu baris seperti ini.
+
+```tex
+Teks ini adalah baris pertama. Teks ini juga termasuk di dalam paragraf pertama. Teks yang semakin panjang akan membentuk paragraf, yang tampil seperti ini.
+
+Teks ini adalah baris kedua. Teks ini juga termasuk di dalam paragraf kedua. Teks yang semakin panjang akan membentuk paragraf, yang tampil seperti ini.
+
+Teks ini adalah baris ketiga. Teks ini juga termasuk di dalam paragraf ketiga. Teks yang semakin panjang akan membentuk paragraf, yang tampil seperti ini.
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/980d3554-5a7f-4b42-b1c3-fcf3d43f64ec" />
+</p>
 
 # Format Paragraf
 
 ## Normal
+
+Paragraf di _template_ ini telah disetel supaya paragraf pertama (di bawah _heading_) tidak menjorok ke dalam. Anda hanya perlu menuliskan teksnya seperti biasa.
+
+```tex
+Goresan itu memanjang, kontras, dan menyakitkan mata, membelah kilap cat mobil sedan yang terparkir rapi di bahu jalan. Di sampingnya, seorang pria berdiri mematung dengan sepeda motor yang stangnya masih menyentuh bodi kendaraan tersebut. Alih-alih mencari pemiliknya dengan rasa bersalah, ia justru sibuk mengusap-usap bagian yang lecet dengan ludah, seolah-olah cairan itu memiliki keajaiban untuk menghapus dosa kecerobohannya sebelum ada mata yang menangkap basah aksinya.
+
+Ketika sang pemilik mobil akhirnya datang dan menuntut penjelasan dengan nada bicara yang masih berusaha tenang, raut wajah pria itu berubah seketika. Tak ada permintaan maaf yang tulus atau niat untuk berdiskusi soal biaya perbaikan; yang ada hanyalah lipatan dahi yang dipaksakan dan gestur tubuh yang mendadak lunglai. Ia mulai memasang tameng tak kasat mata, sebuah narasi lama yang selalu berhasil membelokkan logika ke arah simpati palsu, mempersiapkan diri untuk mengeluarkan jurus pamungkas yang paling sulit didebat.
+
+``Ya ampun, Pak, teganya menagih saya sebanyak itu,'' ucapnya sambil memasang wajah paling memelas yang bisa ia rakit. Ia menghela napas panjang, memastikan suaranya terdengar bergetar seolah seluruh beban dunia sedang menimpanya saat itu juga. Dengan nada yang merendah namun tajam menyalahkan keadaan, ia akhirnya mengucapkan kalimat sakral yang seolah memberinya izin untuk lepas tanggung jawab: ``Tolonglah, Pak, jangan dipersulit, saya ini cuma orang kecil.''
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/d8094d59-57aa-410e-ba72-a134bd6a5e7f" />
+</p>
 
 ## Tidak Menjorok (_No Indent_)
 
