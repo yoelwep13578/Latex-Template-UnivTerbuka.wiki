@@ -5,7 +5,6 @@
 ### Normal
 
 Untuk membuat teks normal, cukup tulis saja seperti biasa.
-
 ```tex
 Teks biasa akan tampil seperti ini.
 
@@ -255,10 +254,79 @@ Ketika sang pemilik mobil akhirnya datang dan menuntut penjelasan dengan nada bi
 
 ## Tidak Menjorok (_No Indent_)
 
-## Menjorok Seluruhnya (_Full Indent_)
+Untuk membuat paragraf tidak menjorok, tambahkan `\noindent` di bagian paling awal dari tulisan Anda.
 
-## Kutipan Satu Paragraf
+```tex
+\noindent Goresan itu memanjang, kontras, dan menyakitkan mata, membelah kilap cat mobil sedan yang terparkir rapi di bahu jalan. Di sampingnya, seorang pria berdiri mematung dengan sepeda motor yang stangnya masih menyentuh bodi kendaraan tersebut. Alih-alih mencari pemiliknya dengan rasa bersalah, ia justru sibuk mengusap-usap bagian yang lecet dengan ludah, seolah-olah cairan itu memiliki keajaiban untuk menghapus dosa kecerobohannya sebelum ada mata yang menangkap basah aksinya.
 
-## Kutipan Lebih dari Satu Paragraf
+\noindent Ketika sang pemilik mobil akhirnya datang dan menuntut penjelasan dengan nada bicara yang masih berusaha tenang, raut wajah pria itu berubah seketika. Tak ada permintaan maaf yang tulus atau niat untuk berdiskusi soal biaya perbaikan; yang ada hanyalah lipatan dahi yang dipaksakan dan gestur tubuh yang mendadak lunglai. Ia mulai memasang tameng tak kasat mata, sebuah narasi lama yang selalu berhasil membelokkan logika ke arah simpati palsu, mempersiapkan diri untuk mengeluarkan jurus pamungkas yang paling sulit didebat.
+
+\noindent ``Ya ampun, Pak, teganya menagih saya sebanyak itu,'' ucapnya sambil memasang wajah paling memelas yang bisa ia rakit. Ia menghela napas panjang, memastikan suaranya terdengar bergetar seolah seluruh beban dunia sedang menimpanya saat itu juga. Dengan nada yang merendah namun tajam menyalahkan keadaan, ia akhirnya mengucapkan kalimat sakral yang seolah memberinya izin untuk lepas tanggung jawab: ``Tolonglah, Pak, jangan dipersulit, saya ini cuma orang kecil.''
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/61c1663d-3c3a-4fec-89c2-95218262ef4d" />
+</p>
+
+
+## Kutipan
+
+Untuk membuat paragraf kutipan, gunakan _environment_ `quote`.
+
+> Contoh pemakaian `quote` ada di paragraf kedua.
+
+```tex
+Pemilik mobil itu terdiam, menatap ke arah goresan yang kini justru semakin buram akibat bekas usapan ludah dan debu yang bercampur. Ia memperhatikan detail motor itu---kabel yang menjuntai, jok yang sobek, dan kepulan asap tipis dari knalpotnya---lalu beralih menatap wajah pria di hadapannya. Sang pemilik mobil menyadari bahwa di jalanan ini, status sosial seringkali dijadikan senjata untuk menumpulkan tajamnya tanggung jawab moral. Ketegangan itu pecah ketika seorang saksi mata dari kedai kopi di seberang jalan berteriak menyahut, seolah bosan dengan skenario yang terus berulang di trotoar tersebut.
+
+\begin{quote}
+    ``Masalahnya bukan soal besar atau kecilnya orang, tapi soal besar atau kecilnya nyali untuk mengakui kesalahan tanpa harus menjual harga diri demi sepeser uang cat.''
+\end{quote}
+
+Kata-kata itu menghujam tepat ke ulu hati sang pengendara motor. Sang pemilik mobil hanya tersenyum tipis, sebuah senyum yang lebih menyakitkan daripada makian. Tanpa mengucap sepatah kata pun, sang pemilik mobil masuk ke dalam kendaraannya dan menyalakan mesin yang menderu halus. Ia membiarkan goresan panjang itu tetap di sana sebagai pengingat permanen bahwa kemiskinan harta tidak selalu berjalan beriringan dengan kekayaan budi. Ia melaju pergi, meninggalkan pria itu berdiri sendirian di bahu jalan, masih memegang stang motornya yang bergetar, terbungkus dalam keheningan yang kini terasa jauh lebih berat daripada tuntutan biaya perbaikan yang sebelumnya ia takuti.
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/5b5386ac-95f2-4d52-a1c9-54ae1aca0932" />
+</p>
 
 ## Kutipan: _Blockquote_
+
+### Ukuran Menjorok Biasa
+
+Untuk membuat paragraf kutipan dengan kedalaman bawaan, gunakan _environment_ `blockquote`.
+
+> Contoh pemakaian `quote` ada di paragraf kedua.
+
+```tex
+Pemilik mobil itu terdiam, menatap ke arah goresan yang kini justru semakin buram akibat bekas usapan ludah dan debu yang bercampur. Ia memperhatikan detail motor itu---kabel yang menjuntai, jok yang sobek, dan kepulan asap tipis dari knalpotnya---lalu beralih menatap wajah pria di hadapannya. Sang pemilik mobil menyadari bahwa di jalanan ini, status sosial seringkali dijadikan senjata untuk menumpulkan tajamnya tanggung jawab moral. Ketegangan itu pecah ketika seorang saksi mata dari kedai kopi di seberang jalan berteriak menyahut, seolah bosan dengan skenario yang terus berulang di trotoar tersebut.
+
+\begin{blockquote}
+    ``Masalahnya bukan soal besar atau kecilnya orang, tapi soal besar atau kecilnya nyali untuk mengakui kesalahan tanpa harus menjual harga diri demi sepeser uang cat.''
+\end{blockquote}
+
+Kata-kata itu menghujam tepat ke ulu hati sang pengendara motor. Sang pemilik mobil hanya tersenyum tipis, sebuah senyum yang lebih menyakitkan daripada makian. Tanpa mengucap sepatah kata pun, sang pemilik mobil masuk ke dalam kendaraannya dan menyalakan mesin yang menderu halus. Ia membiarkan goresan panjang itu tetap di sana sebagai pengingat permanen bahwa kemiskinan harta tidak selalu berjalan beriringan dengan kekayaan budi. Ia melaju pergi, meninggalkan pria itu berdiri sendirian di bahu jalan, masih memegang stang motornya yang bergetar, terbungkus dalam keheningan yang kini terasa jauh lebih berat daripada tuntutan biaya perbaikan yang sebelumnya ia takuti.
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/a5fd0c53-5f45-4d0b-92db-d3bc39339ac8" />
+</p>
+
+### Ukuran Menjorok Sama Seperti Paragraf
+
+Untuk membuat paragraf kutipan dengan kedalaman sama seperti ukuran _indent_ paragraf, gunakan _environment_ `indentbquote`.
+
+> Contoh pemakaian `quote` ada di paragraf kedua.
+
+```tex
+Pemilik mobil itu terdiam, menatap ke arah goresan yang kini justru semakin buram akibat bekas usapan ludah dan debu yang bercampur. Ia memperhatikan detail motor itu---kabel yang menjuntai, jok yang sobek, dan kepulan asap tipis dari knalpotnya---lalu beralih menatap wajah pria di hadapannya. Sang pemilik mobil menyadari bahwa di jalanan ini, status sosial seringkali dijadikan senjata untuk menumpulkan tajamnya tanggung jawab moral. Ketegangan itu pecah ketika seorang saksi mata dari kedai kopi di seberang jalan berteriak menyahut, seolah bosan dengan skenario yang terus berulang di trotoar tersebut.
+
+\begin{indentbquote}
+    ``Masalahnya bukan soal besar atau kecilnya orang, tapi soal besar atau kecilnya nyali untuk mengakui kesalahan tanpa harus menjual harga diri demi sepeser uang cat.''
+\end{indentbquote}
+
+Kata-kata itu menghujam tepat ke ulu hati sang pengendara motor. Sang pemilik mobil hanya tersenyum tipis, sebuah senyum yang lebih menyakitkan daripada makian. Tanpa mengucap sepatah kata pun, sang pemilik mobil masuk ke dalam kendaraannya dan menyalakan mesin yang menderu halus. Ia membiarkan goresan panjang itu tetap di sana sebagai pengingat permanen bahwa kemiskinan harta tidak selalu berjalan beriringan dengan kekayaan budi. Ia melaju pergi, meninggalkan pria itu berdiri sendirian di bahu jalan, masih memegang stang motornya yang bergetar, terbungkus dalam keheningan yang kini terasa jauh lebih berat daripada tuntutan biaya perbaikan yang sebelumnya ia takuti.
+```
+
+<p align="center">
+<img width="70%" height="701" alt="image" src="https://github.com/user-attachments/assets/5254736e-8f50-4d86-b322-a3759847dfc9" />
+</p>
