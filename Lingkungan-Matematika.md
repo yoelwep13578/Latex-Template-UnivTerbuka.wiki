@@ -86,8 +86,8 @@ Simbol Yunani sering digunakan dalam rumus fisika atau statistik. Hampir semua p
 | Bukan anggota himpunan | `x \notin A` | ![](https://latex.codecogs.com/svg.latex?x\notin%20A) |
 | Subset | `A \subset B` | ![](https://latex.codecogs.com/svg.latex?A\subset%20B) |
 | Subset atau sama | `A \subseteq B` | ![](https://latex.codecogs.com/svg.latex?A\subseteq%20B) |
-| Union/gabungan | `A \cup B` | ![](https://latex.codecogs.com/svg.latex?A\cup%20B) |
-| Intersection/irisan | `A \cap B` | ![](https://latex.codecogs.com/svg.latex?A\cap%20B) |
+| _Union_/gabungan | `A \cup B` | ![](https://latex.codecogs.com/svg.latex?A\cup%20B) |
+| _Intersection_/irisan | `A \cap B` | ![](https://latex.codecogs.com/svg.latex?A\cap%20B) |
 | Untuk semua | `\forall x` | ![](https://latex.codecogs.com/svg.latex?\forall%20x) |
 | Ada/terdapat | `\exists x` | ![](https://latex.codecogs.com/svg.latex?\exists%20x) |
 
@@ -101,8 +101,8 @@ Simbol Yunani sering digunakan dalam rumus fisika atau statistik. Hampir semua p
 | Kurung yang menyesuaikan ukuran | `\left(\frac{a}{b}\right)` | ![](https://latex.codecogs.com/svg.latex?\left(\frac{a}{b}\right)) |
 | Kurung siku yang menyesuaikan ukuran | `\left[\frac{a}{b}\right]` | ![](https://latex.codecogs.com/svg.latex?\left[\frac{a}{b}\right]) |
 | Kurung kurawal yang menyesuaikan ukuran | `\left\{\frac{a}{b}\right\}` | ![](https://latex.codecogs.com/svg.latex?\left\{\frac{a}{b}\right\}) |
-| Lantai (floor) | `\lfloor x \rfloor` | ![](https://latex.codecogs.com/svg.latex?\lfloor%20x\rfloor) |
-| Langit-langit (ceiling) | `\lceil x \rceil` | ![](https://latex.codecogs.com/svg.latex?\lceil%20x\rceil) |
+| Lantai (_floor_) | `\lfloor x \rfloor` | ![](https://latex.codecogs.com/svg.latex?\lfloor%20x\rfloor) |
+| Langit-langit (_ceiling_) | `\lceil x \rceil` | ![](https://latex.codecogs.com/svg.latex?\lceil%20x\rceil) |
 
 ### Panah
 
@@ -116,7 +116,52 @@ Simbol Yunani sering digunakan dalam rumus fisika atau statistik. Hampir semua p
 | Menyebabkan | `\implies` | ![](https://latex.codecogs.com/svg.latex?\implies) |
 | Jika dan hanya jika | `\iff` | ![](https://latex.codecogs.com/svg.latex?\iff) |
 
+### Format Teks dan Spasi
+
+| Nama | Perintah LaTeX | Output |
+|------|----------------|--------|
+| Teks miring (dalam _math mode_) | `\mathit{teks}` | ![](https://latex.codecogs.com/svg.latex?\mathit{teks}) |
+| Teks tebal (dalam _math mode_) | `\mathbf{teks}` | ![](https://latex.codecogs.com/svg.latex?\mathbf{teks}) |
+| Kaligrafi | `\mathcal{ABC}` | ![](https://latex.codecogs.com/svg.latex?\mathcal{ABC}) |
+| Blackboard bold | `\mathbb{R}` | ![](https://latex.codecogs.com/svg.latex?\mathbb{R}) |
+| Spasi kecil | `\,` | ![](https://latex.codecogs.com/svg.latex?a\,b) |
+| Spasi sedang | `\:` | ![](https://latex.codecogs.com/svg.latex?a\:b) |
+| Spasi besar | `\;` | ![](https://latex.codecogs.com/svg.latex?a\;b) |
+| Spasi negatif | `\!` | ![](https://latex.codecogs.com/svg.latex?a\!b) |
+
+
 ## Aturan Dasar: Tulisan _Italic_ Hanya untuk Variabel
+
+Sesuatu yang nilainya berubah (variabel) ditulis miring, sedangkan sesuatu yang tetap (konstanta tertentu) atau teks keterangan ditulis tegak.
+
+### Variabel Ditulis Miring
+
+Semua huruf yang mewakili variabel atau besaran yang dapat berubah harus ditulis miring. LaTeX sudah melakukan ini secara otomatis.
+
+### Konstanta dan Lambang yang Memiliki Nilai Tetap Ditulis Tegak
+
+Beberapa simbol matematika memiliki nilai tetap dan secara teknis bukan variabel, sehingga harus ditulis tegak. Beberapa contoh simbol yang dijadikan konstanta di antaranya:
+
+Simbol | Keterangan | Perintah LaTeX Murni | Perintah dari _Template_
+-------|------------|----------------------|-------------------------
+e | Bilangan Euler | `\mathrm{e}` | `\upe`
+i | Unit Imajiner | `\mathrm{i}` | `\upi`
+π | Konstanta Pi | `\uppi` | 
+
+Untuk huruf lain, Anda dapat memakai:
+
+- Perintah berawalan `up`, seperti `\upalpha`, `\upbeta`, `\upgamma`, `\updelta`, `\uppi`, dan lainnya.
+- Perintah `\mathrm`, misalnya `\mathrm{d}` untuk huruf d.
+- Pada _template_ ini, Anda bisa memakai kumpulan perintah huruf kecil tegak dari `\upa` hingga `\upz` dan perintah huruf besar tegak dari `\upA` hingga `\upZ`
+
+### Operator dan Diferensial
+
+Operator tidak boleh ditulis miring karena operator adalah instruksi operasi.
+
+Simbol | Keterangan | Perintah LaTeX Murni | Perintah dari _Template_
+-------|------------|----------------------|-------------------------
+adj | Adjoin (Matriks) | `\mathrm{adj}`/`\text{adj}` | `\adj`
+d | Diferensial | `\mathrm{d}` | `\upd`
 
 
 # _Equation_
