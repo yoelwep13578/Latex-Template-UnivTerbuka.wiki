@@ -328,5 +328,5 @@ Kata-kata itu menghujam tepat ke ulu hati sang pengendara motor. Sang pemilik mo
 ```
 
 <p align="center">
-<img width="70%" height="701" alt="image" src="https://github.com/user-attachments/assets/5254736e-8f50-4d86-b322-a3759847dfc9" />
+<img width="70%" src="https://github.com/user-attachments/assets/5254736e-8f50-4d86-b322-a3759847dfc9" />
 </p>
