@@ -120,6 +120,7 @@ Simbol Yunani sering digunakan dalam rumus fisika atau statistik. Hampir semua p
 
 | Nama | Perintah LaTeX | Output |
 |------|----------------|--------|
+| Teks biasa (dalam _math mode_) | `\mathrm{teks}` | ![](https://latex.codecogs.com/svg.latex?\mathrm{teks}) |
 | Teks miring (dalam _math mode_) | `\mathit{teks}` | ![](https://latex.codecogs.com/svg.latex?\mathit{teks}) |
 | Teks tebal (dalam _math mode_) | `\mathbf{teks}` | ![](https://latex.codecogs.com/svg.latex?\mathbf{teks}) |
 | Kaligrafi | `\mathcal{ABC}` | ![](https://latex.codecogs.com/svg.latex?\mathcal{ABC}) |
@@ -138,15 +139,34 @@ Sesuatu yang nilainya berubah (variabel) ditulis miring, sedangkan sesuatu yang 
 
 Semua huruf yang mewakili variabel atau besaran yang dapat berubah harus ditulis miring. LaTeX sudah melakukan ini secara otomatis.
 
+```tex
+Variabel matematika dengan huruf akan terlihat seperti $a, b, c, d, e, f, g, h, \ldots, z$.
+\[
+    a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p, q, r, s, t, u, v, w, x, y, z
+\]
+\[
+    A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z
+\]
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/121dbe88-439e-4d8f-a765-64371222b481" />
+</p>
+
 ### Konstanta dan Lambang yang Memiliki Nilai Tetap Ditulis Tegak
 
 Beberapa simbol matematika memiliki nilai tetap dan secara teknis bukan variabel, sehingga harus ditulis tegak. Beberapa contoh simbol yang dijadikan konstanta di antaranya:
 
 Simbol | Keterangan | Perintah LaTeX Murni | Perintah dari _Template_
 -------|------------|----------------------|-------------------------
-e | Bilangan Euler | `\mathrm{e}` | `\upe`
-i | Unit Imajiner | `\mathrm{i}` | `\upi`
+![](https://latex.codecogs.com/svg.latex?\mathrm{e}) | Bilangan Euler | `\mathrm{e}` | `\upe`
+![](https://latex.codecogs.com/svg.latex?\mathrm{i}) | Unit Imajiner | `\mathrm{i}` | `\upi`
 π | Konstanta Pi | `\uppi` | 
+![](https://latex.codecogs.com/svg.latex?\mathrm{R}) | Konstanta Gas | `\mathrm{R}` | `\upR`
+![](https://latex.codecogs.com/svg.latex?\mathrm{G}) | Konstanta Gravitasi Universal | `\mathrm{G}` | `\upG`
+![](https://latex.codecogs.com/svg.latex?\mathrm{e}) | Muatan Elementer | `\mathrm{e}` | `\upe`
+![](https://latex.codecogs.com/svg.latex?\mathrm{c}) | Kecepatan Cahaya | `\mathrm{c}` | `\upc`
+![](https://latex.codecogs.com/svg.latex?m_\mathrm{e}) | Massa Elektron | `_\mathrm{e}` | `_\upe`
 
 Untuk huruf lain, Anda dapat memakai:
 
@@ -154,15 +174,36 @@ Untuk huruf lain, Anda dapat memakai:
 - Perintah `\mathrm`, misalnya `\mathrm{d}` untuk huruf d.
 - Pada _template_ ini, Anda bisa memakai kumpulan perintah huruf kecil tegak dari `\upa` hingga `\upz` dan perintah huruf besar tegak dari `\upA` hingga `\upZ`
 
-### Operator dan Diferensial
+### Operator Ditulis Tegak
 
 Operator tidak boleh ditulis miring karena operator adalah instruksi operasi.
 
+#### Aljabar Linear
+
 Simbol | Keterangan | Perintah LaTeX Murni | Perintah dari _Template_
 -------|------------|----------------------|-------------------------
-adj | Adjoin (Matriks) | `\mathrm{adj}`/`\text{adj}` | `\adj`
-d | Diferensial | `\mathrm{d}` | `\upd`
+![](https://latex.codecogs.com/svg.latex?\mathrm{adj}) | Adjoin Matriks | `\mathrm{adj}` | `\adj`
+![](https://latex.codecogs.com/svg.latex?\mathrm{tr}) | _Trace_ Matriks | `\mathrm{tr}` | 
+![](https://latex.codecogs.com/svg.latex?A^\mathrm{T}) | Transpos Matriks | `^\mathrm{T}` | `^\upt`
+![](https://latex.codecogs.com/svg.latex?\det) | Determinan | `\det` | 
 
+#### Statistik
+
+Simbol | Keterangan | Perintah LaTeX Murni | Perintah dari _Template_
+-------|------------|----------------------|-------------------------
+![](https://latex.codecogs.com/svg.latex?\mathrm{E}) | Ekspektasi | `\mathrm{E}` | `\upE`
+![](https://latex.codecogs.com/svg.latex?\mathrm{var}) atau ![](https://latex.codecogs.com/svg.latex?\mathrm{Var}) | Varians | `\mathrm{var}`/`\mathrm{Var}` | 
+![](https://latex.codecogs.com/svg.latex?\mathrm{cov}) | Kovarians | `\mathrm{cov}` | 
+![](https://latex.codecogs.com/svg.latex?\mathrm{P}) atau ![](https://latex.codecogs.com/svg.latex?\mathbb{P}) | Probabilitas | `\mathrm{P}`/`\mathbb{P}` | `\upP`
+
+#### Kalkulus Lanjutan
+
+Simbol | Keterangan | Perintah LaTeX Murni | Perintah dari _Template_
+-------|------------|----------------------|-------------------------
+![](https://latex.codecogs.com/svg.latex?\mathrm{d}) | Diferensial | `\mathrm{d}` | `\upd`
+![](https://latex.codecogs.com/svg.latex?\mathrm{Re}) atau ![](https://latex.codecogs.com/svg.latex?\Re) | Bagian _Real_ | `\mathrm{Re}`/`\Re` |
+![](https://latex.codecogs.com/svg.latex?\mathrm{Im}) atau ![](https://latex.codecogs.com/svg.latex?\Im) | Bagian Imajiner | `\mathrm{Im}`/`\Im` |
+![](https://latex.codecogs.com/svg.latex?\mathrm{Res}) | Residu | `\mathrm{Res}` | 
 
 # _Equation_
 
