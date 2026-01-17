@@ -47,6 +47,39 @@ Nama ``Universitas Terbuka'', terinspirasi dari nomenklatur The Open University 
 <img width="70%" src="https://github.com/user-attachments/assets/0630421a-f5c3-46bc-a0ba-1b818699c434" />
 </p>
 
+## Tanda Strip dan Hubung
+
+LaTeX memiliki tiga jenis panjang garis strip yang digunakan untuk tujuan yang berbeda.
+
+### Tanda Hubung (_Hyphen_)
+
+Tanda hubung ditulis dengan `-`.
+
+- `Makan-makan`
+- `Pra-musim liga sepak bola`
+- `Pasca-bencana banjir`
+- `Transportasi antar-kota`
+
+### Tanda Hubung Rentang (_En-Dash_)
+
+> [!NOTE]
+> Bahasa Indonesia umumnya tidak memakai _en-dash_, melainkan memakai tanda hubung (_hyphen_) atau tanda pisah (_em-dash_) untuk rentang.
+
+_En-dash_ digunakan untuk jarak (dari ... sampai ...), rentang angka, atau rentang halaman. _En-dash_ ditulis dengan `--`.
+
+- `Kereta cepat Jakarta--Bandung`
+- `9|Pinang Ranti--Pluit`
+- `Tuang 100--200ml minyak goreng`
+- `Halaman 90--98`
+
+### Tanda Pisah (_Em-Dash_)
+
+_Em-dash_ digunakan untuk tanda jeda atau kalimat sisipan. _Em-dash_ ditulis dengan `---`.
+
+- `Sambutlah Dia---Yang Mulia`
+- `Dia melihat sampah di sungai---bungkus plastik, botol, dan gabus terbawa bersama arus air`
+- `Ada tiga prinsip sistem komputer utama---masukan, proses, dan keluaran`
+
 # Format Teks
 
 ## Format Teks Dasar
