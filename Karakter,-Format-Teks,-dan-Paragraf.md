@@ -371,7 +371,7 @@ Kata-kata itu menghujam tepat ke ulu hati sang pengendara motor. Sang pemilik mo
 <img width="70%" src="https://github.com/user-attachments/assets/5b5386ac-95f2-4d52-a1c9-54ae1aca0932" />
 </p>
 
-## Kutipan: _Blockquote_
+## Kutipan: _Blockquote_ ![tcolorbox](https://img.shields.io/badge/tcolorbox-package?style=flat-square&logo=hackthebox&logoColor=white&color=dodgerblue)
 
 ### Ukuran Menjorok Biasa
 
