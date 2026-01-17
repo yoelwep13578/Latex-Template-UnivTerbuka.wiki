@@ -492,12 +492,105 @@ Turunan pertama $f(x) = 3x^2 + 5x − 7$ dapat ditentukan dengan:
 
 
 
-# _Definisi Matematika_
+# Definisi Matematika
 
 ## Teorema (_Theorem_)
 
+Teorema adalah pernyataan matematika atau logika yang telah terbukti kebenarannya berdasarkan aksioma atau pernyataan yang telah terbukti sebelumnya. Ini biasanya merupakan hasil utama dalam sebuah makalah atau laporan.
+
+Untuk menulis teorema, gunakan _environment_ `theorem`.
+
+> **Format**
+> ```tex
+> \begin{theorem}
+>     Isi pernyataan teorema di sini.
+> \end{theorem}
+> ```
+> ```tex
+> \begin{theorem}[Nama Teorema - Opsional]
+>     Isi pernyataan teorema di sini.
+> \end{theorem}
+> ```
+
+```tex
+\begin{theorem}[Pythagoras]
+    Pada sebuah segitiga siku-siku, kuadrat dari sisi miring sama dengan jumlah kuadrat dari sisi-sisi lainnya, yakni:
+    \[ a^2 + b^2 = c^2 \]
+\end{theorem}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/7706e517-6b09-41eb-b77e-52553fba7efe" />
+</p>
+
 ## Lema (_Lemma_)
+
+Lema sering disebut sebagai "teorema pembantu". Ini adalah pernyataan benar yang digunakan sebagai batu loncatan atau alat bantu untuk membuktikan teorema yang lebih besar.
+
+Untuk menulis lema, gunakan _environment_ `lemma`.
+
+> **Format**
+> ```tex
+> \begin{lemma}
+>     Isi pernyataan lema di sini.
+> \end{lemma}
+> ```
+
+```tex
+\begin{lemma}
+    Jika $n$ adalah bilangan bulat genap, maka $n^2$ juga merupakan bilangan bulat genap.
+\end{lemma}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/fbd28ae5-394b-46a1-8b8b-cdaab7b394b3" />
+</p>
 
 ## Pembuktian (_Proof_)
 
+Pembuktian digunakan untuk menguraikan langkah-langkah yang menunjukkan mengapa suatu teorema atau lema bernilai benar. Salah satu ciri khasnya adalah adanya simbol kotak kecil (_QED symbol_) secara otomatis di akhir paragraf.
+
+Untuk menulis pembuktian matematika, gunakan environment `proof`.
+
+> **Format**
+> ```tex
+> \begin{proof}
+>     Isi langkah-langkah pembuktian di sini.
+> \end{proof}
+> ```
+
+```tex
+\begin{proof}
+    Misalkan $n$ adalah bilangan genap, maka dapat ditulis $n = 2k$ untuk suatu bilangan bulat $k$. 
+    Jika kedua ruas dikuadratkan, diperoleh:
+    \[ n^2 = (2k)^2 = 4k^2 = 2(2k^2) \]
+    Karena $2k^2$ adalah bilangan bulat, maka terbukti bahwa $n^2$ adalah bilangan genap.
+\end{proof}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/468085cd-9a2e-48dd-845c-82db13faaad5" />
+</p>
+
 ## Contoh
+
+Contoh matematika dapat digunakan untuk menunjukkan penerapan spesifik dari sebuah teori atau konsep agar pembaca lebih mudah memahami konteksnya. Untuk menulis contoh matematika, gunakan _environment_ `example`.
+
+> **Format**
+> ```tex
+> \begin{example}
+>     Isi contoh atau ilustrasi di sini.
+> \end{example}
+> ```
+
+```tex
+\begin{example}
+    Tentukan panjang sisi miring segitiga siku-siku jika diketahui panjang sisi tegaknya adalah 3 cm dan 4 cm.
+    Menggunakan Teorema Pythagoras:
+    \[ c = \sqrt{3^2 + 4^2} = \sqrt{9 + 16} = 5 \text{ cm} \]
+\end{example}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/9ef95cdc-f57b-4169-ad10-55c728a24824" />
+</p>
