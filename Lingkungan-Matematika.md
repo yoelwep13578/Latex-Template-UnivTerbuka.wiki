@@ -1,4 +1,4 @@
-# Dasar-dasar Penulisan Matamatika
+# Dasar-dasar Penulisan Matematika
 
 ## Perintah Dasar Matematika LaTeX
 
@@ -306,6 +306,8 @@ Ada pula definisi turunan lain yang lebih dikenal. Definisi turunan suatu fungsi
 \begin{equation}
     f'(x) = \lim_{h \to 0} \frac{f(x+h) - f(x)}{h}  \label{eq:derivatif-standar}
 \end{equation}
+
+\autoref{eq:derivatif-leibniz} adalah rumus derivatif berdasarkan definisi, sedangkan \eqref{eq:derivatif-standar} adalah rumus derivatif yang lebih sederhana.
 ```
 
 Contoh perintah LaTeX murni
@@ -319,11 +321,25 @@ Ada pula definisi turunan lain yang lebih dikenal. Definisi turunan suatu fungsi
 \begin{equation}
     f'(x) = \lim_{h \to 0} \frac{f(x+h) - f(x)}{h}  \label{derivatif-standar}
 \end{equation}
+
+\autoref{eq:derivatif-leibniz} adalah rumus derivatif berdasarkan definisi, sedangkan \eqref{eq:derivatif-standar} adalah rumus derivatif yang lebih sederhana.
 ```
 
 <p align="center">
-<img width="70%" src="https://github.com/user-attachments/assets/c1dded10-f0a5-4e3b-8e80-b1d6171ded04" />
+<img width="70%" src="https://github.com/user-attachments/assets/4ed6b35d-401a-4137-a29b-359c27add06a" />
 </p>
+
+> [!IMPORTANT]
+> Ada aturan dalam karya tulis ilmiah saat ingin merujuk/referensi silang matematika.
+> 
+> - Selalu rujuk dengan nomor dalam kurung seperti `(1)`, `(2)`, dan seterusnya
+> - Jangan gunakan kata seperti `Persamaan 1`, `persamaan 1`, `pers. 1`, atau `Pers. 1`
+> - Jika dirujuk di awal kalimat, gunakan kata seperti `Persamaan 1`, `Persamaan 2`, dan seterusnya
+>
+> Untuk memenuhi aturan di atas, silakan gunakan:
+> 
+> - Perintah `\eqref{...}` dalam kalimat untuk memunculkan `(1)`, `(2)`, `(3)`, ..., `(x)`
+> - Perintah `\autoref{...}` hanya di awal kalimat untuk memunculkan `Persamaan 1`, `Persamaan 2`, `Persamaan 3`, ..., `Persamaan x`
 
 #### Tidak Bernomor
 
@@ -373,7 +389,92 @@ Ada pula definisi turunan lain yang lebih dikenal. Definisi turunan suatu fungsi
 
 #### Bernomor
 
+Untuk menulis beberapa baris persamaan yang saling berhubungan (bernomor), gunakan _environment_ `align`.
+
+> **Format**
+> ```tex
+> \begin{align}
+>     ... \label{KATA_TUNJUK} \\
+>     ... \nonumber \\
+>     ... 
+> \end{align}
+> ```
+> 
+> - Isilah `...` dengan perintah matematika LaTeX
+> - Isilah `KATA_TUNJUK` dengan sebutan yang Anda inginkan untuk referensi silang. Umumnya berawalan `eq:` seperti `eq:nama` atau `eq:1`
+> - Gunakan `\nonumber` untuk menghilangkan nomor di barisannya
+> - Gunakan `&` untuk menentukan posisi perataan, biasanya di tanda sama dengan `&=`
+> - Gunakan `\\` untuk membuat baris baru
+
+```tex
+Turunan pertama $f(x) = 3x^2 + 5x − 7$ dapat ditentukan dengan:
+\begin{align}
+    f'(x) &= \lim_{h \to 0} \frac{f(x+h) - f(x)}{h} \nonumber \\
+          &= \lim_{h \to 0} \frac{[3(x+h)^2 + 5(x+h) - 7] - [3x^2 + 5x - 7]}{h} \nonumber \\
+          &= \lim_{h \to 0} \frac{[3(x^2 + 2xh + h^2) + 5x + 5h - 7] - [3x^2 + 5x - 7]}{h} \nonumber \\
+          &= \lim_{h \to 0} \frac{[3x^2 + 6xh + 3h^2 + 5x + 5h - 7] - [3x^2 + 5x - 7]}{h} \nonumber \\
+          &= \lim_{h \to 0} \frac{3x^2 + 6xh + 3h^2 + 5x + 5h - 7 - 3x^2 - 5x + 7}{h} \nonumber \\
+          &= \lim_{h \to 0} \frac{6xh + 3h^2 + 5h}{h} \label{eq:1} \\
+          &= \lim_{h \to 0} \frac{h(6x + 3h + 5)}{h} \nonumber \\
+          &= \lim_{h \to 0} (6x + 3h + 5) \label{eq:2} \\
+          &= 6x + 3(0) + 5 \nonumber \\
+    f'(x) &= 6x + 5 \nonumber
+\end{align}
+
+\autoref{eq:1} diperoleh dengan membuang suku sama yang positif \& negatifnya berlawanan, yaitu $3x^2\; -3x^2$, $5x\; -5x$, $-7\; +7$, kemudian \eqref{eq:2} diperoleh dengan membagi suku pembilang dengan $h$. Mengingat $\frac{h}{h} = 1$, hasilnya menjadi $1(6x + 3h + 5)$
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/f30ffa28-a55b-4a2a-accd-54c09bd793b4" />
+</p>
+
+> [!IMPORTANT]
+> Ada aturan dalam karya tulis ilmiah saat ingin merujuk/referensi silang matematika.
+> 
+> - Selalu rujuk dengan nomor dalam kurung seperti `(1)`, `(2)`, dan seterusnya
+> - Jangan gunakan kata seperti `Persamaan 1`, `persamaan 1`, `pers. 1`, atau `Pers. 1`
+> - Jika dirujuk di awal kalimat, gunakan kata seperti `Persamaan 1`, `Persamaan 2`, dan seterusnya
+>
+> Untuk memenuhi aturan di atas, silakan gunakan:
+> 
+> - Perintah `\eqref{...}` dalam kalimat untuk memunculkan `(1)`, `(2)`, `(3)`, ..., `(x)`
+> - Perintah `\autoref{...}` hanya di awal kalimat untuk memunculkan `Persamaan 1`, `Persamaan 2`, `Persamaan 3`, ..., `Persamaan x`
+
 #### Tidak Bernomor
+
+Untuk menulis beberapa baris persamaan yang saling berhubungan (bernomor), gunakan _environment_ `align*`.
+
+> **Format**
+> ```tex
+> \begin{align*}
+>     ... \\
+>     ... 
+> \end{align*}
+> ```
+> 
+> - Isilah `...` dengan perintah matematika LaTeX
+> - Gunakan `&` untuk menentukan posisi perataan, biasanya di tanda sama dengan `&=`
+> - Gunakan `\\` untuk membuat baris baru
+
+```tex
+Turunan pertama $f(x) = 3x^2 + 5x − 7$ dapat ditentukan dengan:
+\begin{align*}
+    f'(x) &= \lim_{h \to 0} \frac{f(x+h) - f(x)}{h} \\
+          &= \lim_{h \to 0} \frac{[3(x+h)^2 + 5(x+h) - 7] - [3x^2 + 5x - 7]}{h} \\
+          &= \lim_{h \to 0} \frac{[3(x^2 + 2xh + h^2) + 5x + 5h - 7] - [3x^2 + 5x - 7]}{h} \\
+          &= \lim_{h \to 0} \frac{[3x^2 + 6xh + 3h^2 + 5x + 5h - 7] - [3x^2 + 5x - 7]}{h} \\
+          &= \lim_{h \to 0} \frac{3x^2 + 6xh + 3h^2 + 5x + 5h - 7 - 3x^2 - 5x + 7}{h} \\
+          &= \lim_{h \to 0} \frac{6xh + 3h^2 + 5h}{h} \\
+          &= \lim_{h \to 0} \frac{h(6x + 3h + 5)}{h} \\
+          &= \lim_{h \to 0} (6x + 3h + 5) \\
+          &= 6x + 3(0) + 5 \\
+    f'(x) &= 6x + 5
+\end{align*}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/39fa7d0f-bffe-491e-829c-fd383890456d" />
+</p>
 
 
 
