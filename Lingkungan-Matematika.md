@@ -168,11 +168,12 @@ Simbol | Keterangan | Perintah LaTeX Murni | Perintah dari _Template_
 ![](https://latex.codecogs.com/svg.latex?\mathrm{c}) | Kecepatan Cahaya | `\mathrm{c}` | `\upc`
 ![](https://latex.codecogs.com/svg.latex?m_\mathrm{e}) | Massa Elektron | `_\mathrm{e}` | `_\upe`
 
-Untuk huruf lain, Anda dapat memakai:
-
-- Perintah berawalan `up`, seperti `\upalpha`, `\upbeta`, `\upgamma`, `\updelta`, `\uppi`, dan lainnya.
-- Perintah `\mathrm`, misalnya `\mathrm{d}` untuk huruf d.
-- Pada _template_ ini, Anda bisa memakai kumpulan perintah huruf kecil tegak dari `\upa` hingga `\upz` dan perintah huruf besar tegak dari `\upA` hingga `\upZ`
+> [!TIP]
+> Untuk huruf lain, Anda dapat memakai:
+> 
+> - Perintah berawalan `up`, seperti `\upalpha`, `\upbeta`, `\upgamma`, `\updelta`, `\uppi`, dan lainnya.
+> - Perintah `\mathrm`, misalnya `\mathrm{d}` untuk huruf d.
+> - Pada _template_ ini, Anda bisa memakai kumpulan perintah huruf kecil tegak dari `\upa` hingga `\upz` dan perintah huruf besar tegak dari `\upA` hingga `\upZ`
 
 ### Operator Ditulis Tegak
 
@@ -205,9 +206,64 @@ Simbol | Keterangan | Perintah LaTeX Murni | Perintah dari _Template_
 ![](https://latex.codecogs.com/svg.latex?\mathrm{Im}) atau ![](https://latex.codecogs.com/svg.latex?\Im) | Bagian Imajiner | `\mathrm{Im}`/`\Im` |
 ![](https://latex.codecogs.com/svg.latex?\mathrm{Res}) | Residu | `\mathrm{Res}` | 
 
+> [!TIP]
+> Untuk huruf lain, Anda dapat memakai:
+> 
+> - Perintah berawalan `up`, seperti `\upalpha`, `\upbeta`, `\upgamma`, `\updelta`, `\uppi`, dan lainnya.
+> - Perintah `\mathrm`, misalnya `\mathrm{d}` untuk huruf d.
+> - Pada _template_ ini, Anda bisa memakai kumpulan perintah huruf kecil tegak dari `\upa` hingga `\upz` dan perintah huruf besar tegak dari `\upA` hingga `\upZ`
+
+
+
 # _Equation_
 
 ## _Inline Math_
+
+_Inline math_ digunakan untuk memasukkan simbol atau rumus singkat di dalam paragraf agar tidak memutus aliran teks.
+
+### _Inline_ Biasa
+
+_Inline_ biasa umumnya mengubah simbol (seperti integral, sigma penjumlahan, limit, atau pecahan) menjadi lebih kecil agar pas dengan tinggi baris teks. Untuk menulis _inline math_ biasa, gunakan `$ ... $` (isilah `...` dengan perintah matematika LaTeX).
+
+```tex
+Matematika $\int 6x + 2\, \mathrm{d}x$ dalam kalimat sebaris.
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/6e9c50d5-d2b9-4d8a-8dfe-015f3e230f9a" />
+</p>
+
+```tex
+Ini adalah contoh pecahan biasa $\frac{1}{2}$ dalam kalimat. Ini adalah contoh pendekatan limit $\lim_{x \to 2} 3x^2 + 2x + 1$. Ini adalah contoh integral $\int 6x + 2\, \mathrm{d}x$. Ini adalah contoh notasi penjumlahan $\sum^{3}_{i = 1} (2i - 1)$. Ini adalah paragraf biasa yang dapat Anda baca untuk membandingkan perubahan jarak barisannya. Penulisan matematika yang bijak di dalam paragraf adalah menggunakan mode \textit{inline}, sebab simbol-simbol besar akan diperkecil sehingga tidak menggeser jarak baris yang ada.
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/7046e4bb-3346-4958-8895-84a575e49d92" />
+</p>
+
+### _Inline Displaystyle_
+
+_Inline displaystyle_ akan memaksa simbol untuk tampil berukuran penuh seperti pada mode _display_, namun tetap berada di dalam baris teks (_inline_). Untuk menulis _inline math_ dengan _displaystyle_, tambahkan `\displaystyle` di bagian awal sehingga menjadi `$\displaystyle ... $` (isilah `...` dengan perintah matematika LaTeX).
+
+```tex
+Matematika $\displaystyle \int 6x + 2\, \mathrm{d}x$ dalam kalimat sebaris.
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/56a52521-ea5a-46fc-98bf-8d6aa839731b" />
+</p>
+
+> [!NOTE]
+> _Inline math displaystyle_ hanya bagus untuk ditulis di kalimat pendek satu baris.
+
+```tex
+Ini adalah contoh pecahan biasa $\displaystyle \frac{1}{2}$ dalam kalimat. Ini adalah contoh pendekatan limit $\displaystyle \lim_{x \to 2} 3x^2 + 2x + 1$. Ini adalah contoh integral $\displaystyle \int 6x + 2\, \mathrm{d}x$. Ini adalah contoh notasi penjumlahan $\displaystyle \sum^{3}_{i = 1} (2i - 1)$. Ini adalah paragraf biasa yang dapat Anda baca untuk membandingkan perubahan jarak barisannya. Penulisan matematika yang bijak di dalam paragraf adalah menggunakan mode \textit{inline}, sebab simbol-simbol besar akan diperkecil sehingga tidak menggeser jarak baris yang ada.
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/d1018f78-f69f-406a-bc87-71c4ea85af8b" />
+</p>
+
 
 ## _Display Math_
 
