@@ -201,7 +201,7 @@ Simbol | Keterangan | Perintah LaTeX Murni | Perintah dari _Template_
 
 Simbol | Keterangan | Perintah LaTeX Murni | Perintah dari _Template_
 -------|------------|----------------------|-------------------------
-![](https://latex.codecogs.com/svg.latex?\mathrm{d}) | Diferensial | `\mathrm{d}` | `\upd`
+![](https://latex.codecogs.com/svg.latex?\mathrm{d}) | Diferensial | `\mathrm{d}` | `\upd`/`\deriv`
 ![](https://latex.codecogs.com/svg.latex?\mathrm{Re}) atau ![](https://latex.codecogs.com/svg.latex?\Re) | Bagian _Real_ | `\mathrm{Re}`/`\Re` |
 ![](https://latex.codecogs.com/svg.latex?\mathrm{Im}) atau ![](https://latex.codecogs.com/svg.latex?\Im) | Bagian Imajiner | `\mathrm{Im}`/`\Im` |
 ![](https://latex.codecogs.com/svg.latex?\mathrm{Res}) | Residu | `\mathrm{Res}` | 
@@ -267,11 +267,107 @@ Ini adalah contoh pecahan biasa $\displaystyle \frac{1}{2}$ dalam kalimat. Ini a
 
 ## _Display Math_
 
+_Display math_ akan meletakkan tulisan matematika di baris tersendiri dan berada di tengah halaman (_centered_).
+
 ### Satu Baris
 
 #### Bernomor
 
+Untuk menulis _display math_ satu baris bernomor, gunakan _environment_ ```equation```. LaTeX akan memberikan nomor urut secara otomatis di sisi kanan. Nomor ini sangat berguna untuk melakukan referensi silang (_cross-reference_).
+
+> **Format**
+> ```tex
+> \begin{equation}
+>     ... \label{KATA_TUNJUK}
+> \end{equation}
+> ```
+> 
+> - Isilah `...` dengan perintah matematika LaTeX
+> - Isilah `KATA_TUNJUK` dengan sebutan yang Anda inginkan untuk referensi silang. Umumnya berawalan `eq:` seperti `eq:nama` atau `eq:1`
+
+```tex
+\begin{equation}
+    f'(x) = \lim_{h \to 0} \frac{f(x+h) - f(x)}{h}  \label{eq:derivatif}
+\end{equation}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/4c1f2c9e-ab6a-4f44-8040-d6d36025780d" />
+</p>
+
+Contoh perintah dalam _template_
+```tex
+Definisi turunan suatu fungsi $y = f(x)$ dengan notasi Leibniz (yang mengindikasikan perubahan infinitesimal) dirumuskan sebagai:
+\begin{equation}
+    \frac{\deriv y}{\deriv x} = \lim_{\Delta x \to 0} \frac{\Delta y}{\Delta x} = \lim_{\Delta x \to 0} \frac{f(x + \Delta x) - f(x)}{\Delta x}  \label{eq:derivatif-leibniz}
+\end{equation}
+
+Ada pula definisi turunan lain yang lebih dikenal. Definisi turunan suatu fungsi $f(x)$ di titik $x$ adalah:
+\begin{equation}
+    f'(x) = \lim_{h \to 0} \frac{f(x+h) - f(x)}{h}  \label{eq:derivatif-standar}
+\end{equation}
+```
+
+Contoh perintah LaTeX murni
+```tex
+Definisi turunan suatu fungsi $y = f(x)$ dengan notasi Leibniz (yang mengindikasikan perubahan infinitesimal) dirumuskan sebagai:
+\begin{equation}
+    \frac{\mathrm{d} y}{\mathrm{d} x} = \lim_{\Delta x \to 0} \frac{\Delta y}{\Delta x} = \lim_{\Delta x \to 0} \frac{f(x + \Delta x) - f(x)}{\Delta x}  \label{eq:derivatif-leibniz}
+\end{equation}
+
+Ada pula definisi turunan lain yang lebih dikenal. Definisi turunan suatu fungsi $f(x)$ di titik $x$ adalah:
+\begin{equation}
+    f'(x) = \lim_{h \to 0} \frac{f(x+h) - f(x)}{h}  \label{derivatif-standar}
+\end{equation}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/c1dded10-f0a5-4e3b-8e80-b1d6171ded04" />
+</p>
+
 #### Tidak Bernomor
+
+Untuk menulis _display math_ satu baris tanpa nomor, gunakan `\[ ... \]` (isilah `...` dengan perintah matematika LaTeX). Ini adalah cara paling standar untuk menampilkan rumus yang tidak perlu dirujuk di bagian lain.
+
+```tex
+\[
+    f'(x) = \lim_{h \to 0} \frac{f(x+h) - f(x)}{h}
+\]
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/eee96be1-09d4-4d54-9aef-bb5b0e11bdf1" />
+</p>
+
+Contoh perintah dalam _template_
+```tex
+Definisi turunan suatu fungsi $y = f(x)$ dengan notasi Leibniz (yang mengindikasikan perubahan infinitesimal) dirumuskan sebagai:
+\[
+    \frac{\deriv y}{\deriv x} = \lim_{\Delta x \to 0} \frac{\Delta y}{\Delta x} = \lim_{\Delta x \to 0} \frac{f(x + \Delta x) - f(x)}{\Delta x}
+\]
+
+Ada pula definisi turunan lain yang lebih dikenal. Definisi turunan suatu fungsi $f(x)$ di titik $x$ adalah:
+\[
+    f'(x) = \lim_{h \to 0} \frac{f(x+h) - f(x)}{h}
+\]
+```
+
+Contoh perintah LaTeX murni
+```tex
+Definisi turunan suatu fungsi $y = f(x)$ dengan notasi Leibniz (yang mengindikasikan perubahan infinitesimal) dirumuskan sebagai:
+\[
+    \frac{\mathrm{d} y}{\mathrm{d} x} = \lim_{\Delta x \to 0} \frac{\Delta y}{\Delta x} = \lim_{\Delta x \to 0} \frac{f(x + \Delta x) - f(x)}{\Delta x}
+\]
+
+Ada pula definisi turunan lain yang lebih dikenal. Definisi turunan suatu fungsi $f(x)$ di titik $x$ adalah:
+\[
+    f'(x) = \lim_{h \to 0} \frac{f(x+h) - f(x)}{h}
+\]
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/eae11306-8b0c-4d85-b561-b681e6331ba0" />
+</p>
 
 ### Lebih dari Satu Baris
 
