@@ -174,7 +174,7 @@ Isian _folder template_ yang telah Anda siapkan sebelumnya akan terlihat seperti
 
 _Template_ ini memiliki beberapa fitur yang dapat Anda setel sesuai keperluan.
 
-## _Typeface/Font_
+## _Typeface/Font_ ![fontspec](https://img.shields.io/badge/fontspec-package?style=flat-square&logo=hackthebox&logoColor=white&color=midnightblue)
 
 > Setelan bawaan yang digunakan adalah:
 > 
@@ -542,7 +542,7 @@ Untuk memilih XITS Math, buatlah kodenya menjadi seperti ini.
   \setmathfont{XITS Math}          % Samaan dgn Times/TNR
   ```
 
-## Penomoran _Heading_
+## Penomoran _Heading_ ![titlesec](https://img.shields.io/badge/titlesec-package?style=flat-square&logo=hackthebox&logoColor=white&color=darkslateblue)
 
 > Setelan bawaan yang digunakan adalah:
 > 
@@ -756,7 +756,7 @@ Anda dapat memilih penomoran _low level_ dengan membuang tanda `%` pada `\input{
 
 
 
-## Bahasa Sitasi APA
+## Bahasa Sitasi APA ![apacite](https://img.shields.io/badge/apacite-package?style=flat-square&logo=hackthebox&logoColor=white&color=olive)
 
 > Setelan bahasa APA bawaan yang digunakan adalah **Bahasa Campuran**.
 
@@ -978,7 +978,7 @@ Sedangkan pada _template_ **Artikel Ilmiah**, bagian `variable.tex` yang perlu d
 Gantilah isian variabelnya sesuai dengan data Anda dan keperluan Anda, dimulai dari judul karya tulis, mata kuliah, sesi, tugas, tutor, hingga informasi mahasiswa (Anda) sendiri.
 
 > [!TIP]
-> Pada _template_ Artikel Ilmiah, ada salah satu variabel yang memuat email mahasiswa seperti ini
+> Pada _template_ Artikel Ilmiah, ada salah satu variabel yang memuat _email_ mahasiswa seperti ini
 > 
 > ```tex
 > \newcommand{\emailMahasiswa}{\niMahasiswa @ecampus.ut.ac.id} % Email E-Campus sesuai NIM
@@ -1031,6 +1031,10 @@ Bagian Abstrak berada di `section/abstrak.tex` dengan isi seperti ini.
 
 #### Satu Abstrak: Bahasa Indonesia
 
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/6a977461-2311-4cd5-87a5-4985e7c186ff" />
+</p>
+
 Untuk menulis satu abstrak saja, cukup tulis saja mengikuti format ini.
 
 ```tex
@@ -1046,6 +1050,10 @@ Untuk menulis satu abstrak saja, cukup tulis saja mengikuti format ini.
 ```
 
 #### Dua Abstrak: Bahasa Indonesia dan Bahasa Inggris
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/ebeb4079-ceb2-4ed2-a265-0db4159d5301" />
+</p>
 
 Untuk memakai dua abstrak (Bahasa Indonesia dan Bahasa Inggris), buanglah tanda `%` pada bagian yang memuat abstrak Bahasa Inggris sehingga kodenya menjadi seperti ini.
 
@@ -1199,3 +1207,13 @@ Tulis di sini.
 > ```
 > 
 > Anda dapat mengganti `Metode` dengan nama lain sesuai keperluan.
+
+---
+
+Sampai sini, Anda bisa lanjutkan membaca ke halaman Wiki berikutnya.
+
+<p align="center">
+<a href="https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/wiki/Karakter,-Format-Teks,-dan-Paragraf">
+<img alt="Static Badge" src="https://img.shields.io/badge/Karakter%2C%20Format%20Teks%2C%20dan%20Paragraf-package?style=for-the-badge&label=Selanjutnya&color=white">
+</a>
+</p>
