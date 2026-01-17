@@ -213,7 +213,21 @@ Simbol | Keterangan | Perintah LaTeX Murni | Perintah dari _Template_
 > - Perintah `\mathrm`, misalnya `\mathrm{d}` untuk huruf d.
 > - Pada _template_ ini, Anda bisa memakai kumpulan perintah huruf kecil tegak dari `\upa` hingga `\upz` dan perintah huruf besar tegak dari `\upA` hingga `\upZ`
 
+### Unit Satuan Ditulis Tegak
 
+Satuan harus ditulis tegak karena bukan variabel. Cara yang paling mudah adalah dengan menulis satuannya di dalam perintah `\text`.
+
+- ![](https://latex.codecogs.com/svg.latex?\100\text{m}) ditulis dengan `10 \text{m}`
+- ![](https://latex.codecogs.com/svg.latex?9{,}8\text{m/s}) ditulis dengan `9{,}8 \text{m/s}`
+- Rp43 500 ditulis dengan `\text{Rp} 43\,500`
+- ![](https://latex.codecogs.com/svg.latex?76^\circ\text{C}) ditulis dengan `76^\circ \text{C}`
+
+### Keterangan atau Teks Ditulis Tegak
+
+Keterangan juga harus ditulis tegak karena bukan variabel. Cara yang paling mudah adalah dengan menulis satuannya di dalam perintah `\text`.
+
+- ![](https://latex.codecogs.com/svg.latex?E_\text{kin}) ditulis dengan `E_\text{kin}`
+- ![](https://latex.codecogs.com/svg.latex?\text{Jarak}\times\text{Kecepatan}) ditulis dengan `\text{Jarak} \times \text{Kecepatan}`
 
 # _Equation_
 
@@ -389,7 +403,7 @@ Ada pula definisi turunan lain yang lebih dikenal. Definisi turunan suatu fungsi
 
 #### Bernomor
 
-Untuk menulis beberapa baris persamaan yang saling berhubungan (bernomor), gunakan _environment_ `align`.
+Untuk menulis beberapa baris persamaan yang saling berhubungan (bernomor), gunakan _environment_ `align`. LaTeX akan memberikan nomor urut secara otomatis di sisi kanan. Nomor ini sangat berguna untuk melakukan referensi silang (cross-reference).
 
 > **Format**
 > ```tex
