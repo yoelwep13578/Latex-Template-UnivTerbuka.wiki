@@ -3,17 +3,23 @@
 
 # Mengelola Daftar Pustaka dengan BibTeX
 
-## Artikel Ilmiah (dalam Jurnal)
+## Memperoleh Kode dari _Reference Manager_
 
-## Situs Berita _Online_
+## Memperoleh Kode dari Sumber Publikasi
 
-## Situs Web _Online_
+## Menulis Secara Manual
 
-## Disertasi Doktor
+### Artikel Ilmiah (dalam Jurnal)
 
-## Tesis Magister
+### Situs Berita _Online_
 
-## Skripsi, Makalah, atau Tugas Akhir Sarjana
+### Situs Web _Online_
+
+### Disertasi Doktor
+
+### Tesis Magister
+
+### Skripsi, Makalah, atau Tugas Akhir Sarjana
 
 
 
