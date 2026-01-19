@@ -17,7 +17,7 @@ Halaman ini hanya digunakan untuk menyimpan daftar _badge_ dari _package-package
 ![unicode-math](https://img.shields.io/badge/unicode--math-package?style=flat-square&logo=hackthebox&logoColor=white&color=steelblue)
 
 ### Tabel & Gambar
-![tabularray](https://img.shields.io/badge/tabularray-package?style=flat-square&logo=hackthebox&logoColor=white&color=gold)
+![tabularray](https://img.shields.io/badge/tabularray-package?style=flat-square&logo=hackthebox&logoColor=black&color=gold)
 ![float](https://img.shields.io/badge/float-package?style=flat-square&logo=hackthebox&logoColor=white&color=chocolate)
 ![graphicx](https://img.shields.io/badge/graphicx-package?style=flat-square&logo=hackthebox&logoColor=white&color=forestgreen)
 ![caption](https://img.shields.io/badge/caption-package?style=flat-square&logo=hackthebox&logoColor=white&color=peru)
