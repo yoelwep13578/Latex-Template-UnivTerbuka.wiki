@@ -676,23 +676,533 @@ Lihatlah \autoref{table:BPS-jemaah-haji}.
 
 ## Tabel Tabularray ![tabularray](https://img.shields.io/badge/tabularray-package?style=flat-square&logo=hackthebox&logoColor=black&color=gold)
 
+Tabel `tabularray` adalah revolusi dalam pembuatan tabel di LaTeX yang dapat memisahkan pemformatan dan isi tabel. Tabel ini dapat dikustomisasi dengan mudah, serta mendukung pembungkusan teks otomatis dan penggabungan sel (_merge_) yang jauh lebih manusiawi.
+
 ### Tabel Semi-Konvensional `tblr`
 
-#### Sebaris dengan Teks (_Inline_)
+`tblr` dapat dikatakan sebagai tabel semi-konvensional karena memiliki dukungan kustomisasi yang lebih manusiawi, tapi masih perlu diperlakukan seperti tabel konvensional `tabular`.
+
+> **Format**
+> ```tex
+> \begin{tblr}{colspec={FORMAT_KOLOM}, SETELAN_LAINNYA}
+>     Kolom 1 Baris 1 & Kolom 2 Baris 1 & Kolom 3 Baris 1 & Kolom 4 Baris 1 & ... \\
+>     Kolom 1 Baris 2 & Kolom 2 Baris 2 & Kolom 3 Baris 2 & Kolom 4 Baris 2 & ... \\
+>     Kolom 1 Baris 3 & Kolom 2 Baris 3 & Kolom 3 Baris 3 & Kolom 4 Baris 3 & ... \\
+>     Kolom 1 Baris 4 & Kolom 2 Baris 4 & Kolom 3 Baris 4 & Kolom 4 Baris 4 & ... \\
+>     ... \\
+> \end{tblr}
+> ```
+> 
+> - `FORMAT_KOLOM` adalah format kolom tabelnya
+>   - `l` _Left aligned_
+>   - `c` _Center_
+>   - `r` _Right aligned_
+>   - `X` _Expandable_. Dapat melebar sendiri, _word-wrap_, serta memiliki argumen tambahan dengan `X[..., ..., ...]`, seperti:
+>     - `X[l]` _Expandable, left aligned_
+>     - `X[c]` _Expandable, center_
+>     - `X[r]` _Expandable, right aligned_
+>     - `X[j]` _Expandable, justified_
+>     - `X[5cm]` _Berlebar 5cm_
+> - `SETELAN_LAIN` dapat diisi dengan beberapa setelan tabel tabularray
+> - Gunakan `&` untuk membuat kolom baru
+> - Gunakan `\\` untuk membuat baris baru
+> - Gunakan `\hline` di dalam isian untuk membuat garis horizontal di tabel
+> - Gunakan `|` di dalam `FORMAT_KOLOM` untuk membuat garis vertikal di tabel
+
+> **Format Tabel Umum Karya Tulis Ilmiah**
+> ```tex
+> \begin{tblr}{
+>         colspec={FORMAT_KOLOM},
+>         hline{1,2,Z}={solid}
+>     }
+>     Kolom 1 Baris 1 & Kolom 2 Baris 1 & Kolom 3 Baris 1 & Kolom 4 Baris 1 & ... \\
+>     Kolom 1 Baris 2 & Kolom 2 Baris 2 & Kolom 3 Baris 2 & Kolom 4 Baris 2 & ... \\
+>     Kolom 1 Baris 3 & Kolom 2 Baris 3 & Kolom 3 Baris 3 & Kolom 4 Baris 3 & ... \\
+>     Kolom 1 Baris 4 & Kolom 2 Baris 4 & Kolom 3 Baris 4 & Kolom 4 Baris 4 & ... \\
+>     ... \\
+> \end{tblr}
+> ```
+> 
+> - `FORMAT_KOLOM` adalah format kolom tabelnya
+>   - `l` _Left aligned_
+>   - `c` _Center_
+>   - `r` _Right aligned_
+>   - `X` _Expandable_. Dapat melebar sendiri, _word-wrap_, serta memiliki argumen tambahan dengan `X[..., ..., ...]`, seperti:
+>     - `X[l]` _Expandable, left aligned_
+>     - `X[c]` _Expandable, center_
+>     - `X[r]` _Expandable, right aligned_
+>     - `X[j]` _Expandable, justified_
+>     - `X[5cm]` _Berlebar 5cm_
+> - `SETELAN_LAIN` dapat diisi dengan beberapa setelan tabel tabularray
+> - Gunakan `&` untuk membuat kolom baru
+> - Gunakan `\\` untuk membuat baris baru
+> - Gunakan `\hline` di dalam isian untuk membuat garis horizontal di tabel
+> - Gunakan `|` di dalam `FORMAT_KOLOM` untuk membuat garis vertikal di tabel
+
 
 #### Di Tengah Tanpa Keterangan
 
+Untuk membuat dan menyisipkan tabel di tengah tanpa keterangan, bungkuslah _environment_ `tblr` di dalam _environment_ `center`.
+
+> **Format Umum untuk Karya Tulis Ilmiah**
+> ```tex
+> \begin{center}
+>     \begin{tblr}{
+>             colspec={FORMAT_KOLOM},
+>             hline{1,2,Z}={solid}
+>         }
+>         ... & ... \\
+>         ... & ... \\
+>         ... \\
+>     \end{tblr}
+> \end{center}
+> ```
+> 
+> - `FORMAT_KOLOM` adalah format kolom tabelnya
+>   - `l` _Left aligned_
+>   - `c` _Center_
+>   - `r` _Right aligned_
+>   - `X` _Expandable_. Dapat melebar sendiri, _word-wrap_, serta memiliki argumen tambahan dengan `X[..., ..., ...]`, seperti:
+>     - `X[l]` _Expandable, left aligned_
+>     - `X[c]` _Expandable, center_
+>     - `X[r]` _Expandable, right aligned_
+>     - `X[j]` _Expandable, justified_
+>     - `X[5cm]` _Berlebar 5cm_
+> - `SETELAN_LAIN` dapat diisi dengan beberapa setelan tabel tabularray
+> - Gunakan `&` untuk membuat kolom baru
+> - Gunakan `\\` untuk membuat baris baru
+> - Gunakan `\hline` di dalam isian untuk membuat garis horizontal di tabel
+> - Gunakan `|` di dalam `FORMAT_KOLOM` untuk membuat garis vertikal di tabel
+
+```tex
+Lihatlah tabel di bawah ini.
+
+\begin{center}
+    \begin{tblr}{colspec={c l r}, hline{1,2,Z}={solid}}
+        No. & Provinsi & Jemaah Haji \\
+        1 & Jawa Barat & 39753 \\
+        2 & Jawa Timur & 36980 \\
+        3 & Jawa Tengah & 31757 \\
+        4 & Banten & 10244 \\
+        5 & Sumatera Utara & 8516 \\
+    \end{tblr}
+\end{center}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/d7aa262b-0bc5-4cb3-a40e-e96a96d1eb20" />
+</p>
+
 #### Di Tengah dengan Keterangan ![float](https://img.shields.io/badge/float-package?style=flat-square&logo=hackthebox&logoColor=white&color=chocolate) ![caption](https://img.shields.io/badge/caption-package?style=flat-square&logo=hackthebox&logoColor=white&color=peru)
+
+Untuk membuat dan menyisipkan tabel di tengah dengan keterangan, gunakan perintah `\centering`, `\caption`, `\label`, dan _environment_ `tblr` di dalam _environment_ `table`.
+
+> **Format Umum untuk Karya Tulis Ilmiah: Keterangan Singkat**
+> ```tex
+> \begin{table}[H]
+>     \centering
+>     \caption{ISI_KETERANGAN}
+>     \label{KATA_TUNJUK}
+>     \begin{tblr}{
+>             colspec={FORMAT_KOLOM},
+>             hline{1,2,Z}={solid}
+>         }
+>         ... & ... \\
+>         ... & ... \\
+>         ... \\
+>     \end{tblr}
+> \end{table}
+> ```
+> 
+> Dalam `table`:
+> - Isilah `ISI_KETERANGAN` dengan keterangan yang sesuai dengan tabel sisipan Anda.
+> - Isilah `KATA_TUNJUK` dengan nama sebutan untuk referensi silang, biasanya diawali dengan `table:` seperti `table:nama`.
+> 
+> Dalam `tblr`:
+> - `FORMAT_KOLOM` adalah format kolom tabelnya
+>   - `l` _Left aligned_
+>   - `c` _Center_
+>   - `r` _Right aligned_
+>   - `X` _Expandable_. Dapat melebar sendiri, _word-wrap_, serta memiliki argumen tambahan dengan `X[..., ..., ...]`, seperti:
+>     - `X[l]` _Expandable, left aligned_
+>     - `X[c]` _Expandable, center_
+>     - `X[r]` _Expandable, right aligned_
+>     - `X[j]` _Expandable, justified_
+>     - `X[5cm]` _Berlebar 5cm_
+> - `SETELAN_LAIN` dapat diisi dengan beberapa setelan tabel tabularray
+> - Gunakan `&` untuk membuat kolom baru
+> - Gunakan `\\` untuk membuat baris baru
+> - Gunakan `\hline` di dalam isian untuk membuat garis horizontal di tabel
+> - Gunakan `|` di dalam `FORMAT_KOLOM` untuk membuat garis vertikal di tabel
+
+> **Format Umum untuk Karya Tulis Ilmiah: Keterangan Panjang**
+> ```tex
+> \begin{table}[H]
+>     \centering
+>     \longcaption{ISI_KETERANGAN \\ ISI_KETERANGAN_LANJUTAN \\ ...}
+>     \label{KATA_TUNJUK}
+>     \begin{tblr}{
+>             colspec={FORMAT_KOLOM},
+>             hline{1,2,Z}={solid}
+>         }
+>         ... & ... \\
+>         ... & ... \\
+>         ... \\
+>     \end{tblr}
+> \end{table}
+> ```
+> 
+> Dalam `table`:
+> - Isilah `ISI_KETERANGAN` dengan keterangan yang sesuai dengan tabel sisipan Anda.
+> - Isilah `KATA_TUNJUK` dengan nama sebutan untuk referensi silang, biasanya diawali dengan `table:` seperti `table:nama`.
+> 
+> Dalam `tblr`:
+> - `FORMAT_KOLOM` adalah format kolom tabelnya
+>   - `l` _Left aligned_
+>   - `c` _Center_
+>   - `r` _Right aligned_
+>   - `X` _Expandable_. Dapat melebar sendiri, _word-wrap_, serta memiliki argumen tambahan dengan `X[..., ..., ...]`, seperti:
+>     - `X[l]` _Expandable, left aligned_
+>     - `X[c]` _Expandable, center_
+>     - `X[r]` _Expandable, right aligned_
+>     - `X[j]` _Expandable, justified_
+>     - `X[5cm]` _Berlebar 5cm_
+> - `SETELAN_LAIN` dapat diisi dengan beberapa setelan tabel tabularray
+> - Gunakan `&` untuk membuat kolom baru
+> - Gunakan `\\` untuk membuat baris baru
+> - Gunakan `\hline` di dalam isian untuk membuat garis horizontal di tabel
+> - Gunakan `|` di dalam `FORMAT_KOLOM` untuk membuat garis vertikal di tabel
+
+```tex
+Lihatlah \autoref{table:BPS-jemaah-haji}.
+
+\begin{table}[H]
+    \centering
+    \caption{Jemaah Haji Berdasarkan Provinsi}
+    \label{table:BPS-jemaah-haji}
+    \begin{tblr}{colspec={c l r}, hline{1,2,Z}={solid}}
+        No. & Provinsi & Jemaah Haji \\
+        1 & Jawa Barat & 39753 \\
+        2 & Jawa Timur & 36980 \\
+        3 & Jawa Tengah & 31757 \\
+        4 & Banten & 10244 \\
+        5 & Sumatera Utara & 8516 \\
+    \end{tblr}
+\end{table}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/f54bdf42-55b3-4bf2-b341-4928255b8637" />
+</p>
+
+```tex
+Lihatlah \autoref{table:BPS-jemaah-haji}.
+
+\begin{table}[H]
+    \centering
+    \longcaption{Lima Provinsi dengan Jumlah \\ Jemaah Haji Terbanyak yang \\ Diberangkatkan ke Tanah Suci \\ Mekah (2024)}
+    \label{table:BPS-jemaah-haji}
+    \begin{tblr}{colspec={c l r}, hline{1,2,Z}={solid}}
+        No. & Provinsi & Jemaah Haji \\
+        1 & Jawa Barat & 39753 \\
+        2 & Jawa Timur & 36980 \\
+        3 & Jawa Tengah & 31757 \\
+        4 & Banten & 10244 \\
+        5 & Sumatera Utara & 8516 \\
+    \end{tblr}
+\end{table}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/c456c685-6276-4abd-bb19-488969c8d94c" />
+</p>
+
 
 #### Di Tengah dengan Keterangan dan Sumber ![float](https://img.shields.io/badge/float-package?style=flat-square&logo=hackthebox&logoColor=white&color=chocolate) ![caption](https://img.shields.io/badge/caption-package?style=flat-square&logo=hackthebox&logoColor=white&color=peru)
 
+Untuk membuat dan menyisipkan tabel di tengah dengan keterangan dan sumber, gunakan perintah `\centering`, `\caption`, `\label`, _environment_ `tblr`, dan perintah `\tablesource` di dalam _environment_ `table`.
+
+> **Format Umum untuk Karya Tulis Ilmiah: Keterangan Singkat**
+> ```tex
+> \begin{table}[H]
+>     \centering
+>     \caption{ISI_KETERANGAN}
+>     \label{KATA_TUNJUK}
+>     \begin{tblr}{
+>             colspec={FORMAT_KOLOM},
+>             hline{1,2,Z}={solid}
+>         }
+>         ... & ... \\
+>         ... & ... \\
+>         ... \\
+>     \end{tblr}
+>     \tablesource{SUMBER}
+> \end{table}
+> ```
+> 
+> Dalam `table`:
+> - Isilah `ISI_KETERANGAN` dengan keterangan yang sesuai dengan tabel sisipan Anda.
+> - Isilah `KATA_TUNJUK` dengan nama sebutan untuk referensi silang, biasanya diawali dengan `table:` seperti `table:nama`.
+> - Isilah `SUMBER` dengan sumber perolehan tabel.
+> 
+> Dalam `tblr`:
+> - `FORMAT_KOLOM` adalah format kolom tabelnya
+>   - `l` _Left aligned_
+>   - `c` _Center_
+>   - `r` _Right aligned_
+>   - `X` _Expandable_. Dapat melebar sendiri, _word-wrap_, serta memiliki argumen tambahan dengan `X[..., ..., ...]`, seperti:
+>     - `X[l]` _Expandable, left aligned_
+>     - `X[c]` _Expandable, center_
+>     - `X[r]` _Expandable, right aligned_
+>     - `X[j]` _Expandable, justified_
+>     - `X[5cm]` _Berlebar 5cm_
+> - `SETELAN_LAIN` dapat diisi dengan beberapa setelan tabel tabularray
+> - Gunakan `&` untuk membuat kolom baru
+> - Gunakan `\\` untuk membuat baris baru
+> - Gunakan `\hline` di dalam isian untuk membuat garis horizontal di tabel
+> - Gunakan `|` di dalam `FORMAT_KOLOM` untuk membuat garis vertikal di tabel
+
+> **Format Umum untuk Karya Tulis Ilmiah: Keterangan Panjang**
+> ```tex
+> \begin{table}[H]
+>     \centering
+>     \longcaption{ISI_KETERANGAN \\ ISI_KETERANGAN_LANJUTAN \\ ...}
+>     \label{KATA_TUNJUK}
+>     \begin{tblr}{
+>             colspec={FORMAT_KOLOM},
+>             hline{1,2,Z}={solid}
+>         }
+>         ... & ... \\
+>         ... & ... \\
+>         ... \\
+>     \end{tblr}
+>     \tablesource{SUMBER}
+> \end{table}
+> ```
+> 
+> Dalam `table`:
+> - Isilah `ISI_KETERANGAN` dengan keterangan yang sesuai dengan tabel sisipan Anda.
+> - Isilah `KATA_TUNJUK` dengan nama sebutan untuk referensi silang, biasanya diawali dengan `table:` seperti `table:nama`.
+> - Isilah `SUMBER` dengan sumber perolehan tabel.
+> 
+> Dalam `tblr`:
+> - `FORMAT_KOLOM` adalah format kolom tabelnya
+>   - `l` _Left aligned_
+>   - `c` _Center_
+>   - `r` _Right aligned_
+>   - `X` _Expandable_. Dapat melebar sendiri, _word-wrap_, serta memiliki argumen tambahan dengan `X[..., ..., ...]`, seperti:
+>     - `X[l]` _Expandable, left aligned_
+>     - `X[c]` _Expandable, center_
+>     - `X[r]` _Expandable, right aligned_
+>     - `X[j]` _Expandable, justified_
+>     - `X[5cm]` _Berlebar 5cm_
+> - `SETELAN_LAIN` dapat diisi dengan beberapa setelan tabel tabularray
+> - Gunakan `&` untuk membuat kolom baru
+> - Gunakan `\\` untuk membuat baris baru
+> - Gunakan `\hline` di dalam isian untuk membuat garis horizontal di tabel
+> - Gunakan `|` di dalam `FORMAT_KOLOM` untuk membuat garis vertikal di tabel
+
+```tex
+Lihatlah \autoref{table:BPS-jemaah-haji}.
+
+\begin{table}[H]
+    \centering
+    \caption{Jemaah Haji Berdasarkan Provinsi}
+    \label{table:BPS-jemaah-haji}
+    \begin{tblr}{colspec={c l r}, hline{1,2,Z}={solid}}
+        No. & Provinsi & Jemaah Haji \\
+        1 & Jawa Barat & 39753 \\
+        2 & Jawa Timur & 36980 \\
+        3 & Jawa Tengah & 31757 \\
+        4 & Banten & 10244 \\
+        5 & Sumatera Utara & 8516 \\
+    \end{tblr}
+    \tablesource{\url{https://www.bps.go.id}}
+\end{table}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/7b21b38c-2486-42a4-ae48-1b847168afd3" />
+</p>
+
+```tex
+Lihatlah \autoref{table:BPS-jemaah-haji}.
+
+\begin{table}[H]
+    \centering
+    \longcaption{Lima Provinsi dengan Jumlah \\ Jemaah Haji Terbanyak yang \\ Diberangkatkan ke Tanah Suci \\ Mekah (2024)}
+    \label{table:BPS-jemaah-haji}
+    \begin{tblr}{colspec={c l r}, hline{1,2,Z}={solid}}
+        No. & Provinsi & Jemaah Haji \\
+        1 & Jawa Barat & 39753 \\
+        2 & Jawa Timur & 36980 \\
+        3 & Jawa Tengah & 31757 \\
+        4 & Banten & 10244 \\
+        5 & Sumatera Utara & 8516 \\
+    \end{tblr}
+    \tablesource{\url{https://www.bps.go.id}}
+\end{table}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/8a25d0cf-bbe5-44a5-8bc2-5dcc8205a399" />
+</p>
+
+> [!CAUTION]
+> Dalam aturan penulisan karya tulis ilmiah, sumber tabel harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia data tabelnya di dalam daftar pustaka, kemudian referensikan silang di dalam `\tablesource` dengan perintah:
+> 
+> - `\citeA` untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
+> - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
+> - `\citeNP` untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024
+> 
+> **Contoh di `reference.bib`: Sumber Tabel dari Badan Pusat Statistik**
+> ```tex
+> @online{BPS-2025:jumlah-jemaah-24,
+>     author = {{Badan Pusat Statistik Indonesia}},
+>     year = 2025,
+>     month = {Januari},
+>     day = 14,
+>     title = {Jumlah Jemaah Haji yang Diberangkatkan ke Tanah Suci {M}ekah Menurut Provinsi, 2024},
+>     urldate = {Juli 31, 2025},
+>     url = {https://www.bps.go.id/id/statistics-table/3/ZVZwMGQySkRRbWx6WnpSVmMyRkVTa052WlRoUGR6MDkjMyMwMDAw/jumlah-jemaah-haji-yang-diberangkatkan-ke-tanah-suci-mekah-menurut-provinsi.html?year=2024}
+> } 
+> ```
+> 
+> **Contoh di Isian Dokumen**
+> ```tex
+> Lihatlah \autoref{table:BPS-jemaah-haji}.
+> 
+> \begin{table}[H]
+>     \centering
+>     \caption{Jemaah Haji Berdasarkan Provinsi}
+>     \label{table:BPS-jemaah-haji}
+>     \begin{tblr}{colspec={c l r}, hline{1,2,Z}={solid}}
+>         No. & Provinsi & Jemaah Haji \\
+>         1 & Jawa Barat & 39753 \\
+>         2 & Jawa Timur & 36980 \\
+>         3 & Jawa Tengah & 31757 \\
+>         4 & Banten & 10244 \\
+>         5 & Sumatera Utara & 8516 \\
+>     \end{tblr}
+>     \tablesource{\citeNP{BPS-2025:jumlah-jemaah-24}}
+> \end{table}
+> ```
+> 
+> <p align="center">
+> <img width="70%" src="https://github.com/user-attachments/assets/363f0dbe-b4b4-4bc7-87d2-9b7c89569b68" />
+> </p>
+
+
 ### Tabel Standar `talltblr`
 
+`talltblr` merupakan tabel yang memiliki keterangan, label, dan _footnote_ secara tersendiri. Pada tabel jenis ini, Anda tidak perlu menggunakan `\caption`, `\label`, dan `\tablesource`.
+
 #### Di Tengah dengan Keterangan ![float](https://img.shields.io/badge/float-package?style=flat-square&logo=hackthebox&logoColor=white&color=chocolate) ![caption](https://img.shields.io/badge/caption-package?style=flat-square&logo=hackthebox&logoColor=white&color=peru)
+
+> **Format Umum untuk Karya Tulis Ilmiah**
+> ```tex
+> \begin{table}[H]
+>     \centering
+>     \begin{talltblr}[
+>             caption={ISI_KETERANGAN},
+>             label={KATA_TUNJUK},
+>             ...
+>         ]{
+>             colspec={FORMAT_KOLOM},
+>             hline{1,2,Z}={solid},
+>             ...
+>         }
+>         ... & ... \\
+>         ... & ... \\
+>         ... \\
+>     \end{talltblr}
+> \end{table}
+> ```
+> 
+> Dalam `table`:
+> - Isilah `ISI_KETERANGAN` dengan keterangan yang sesuai dengan tabel sisipan Anda.
+> - Isilah `KATA_TUNJUK` dengan nama sebutan untuk referensi silang, biasanya diawali dengan `table:` seperti `table:nama`.
+> 
+> Dalam `tblr`:
+> - `FORMAT_KOLOM` adalah format kolom tabelnya
+>   - `l` _Left aligned_
+>   - `c` _Center_
+>   - `r` _Right aligned_
+>   - `X` _Expandable_. Dapat melebar sendiri, _word-wrap_, serta memiliki argumen tambahan dengan `X[..., ..., ...]`, seperti:
+>     - `X[l]` _Expandable, left aligned_
+>     - `X[c]` _Expandable, center_
+>     - `X[r]` _Expandable, right aligned_
+>     - `X[j]` _Expandable, justified_
+>     - `X[5cm]` _Berlebar 5cm_
+> - `SETELAN_LAIN` dapat diisi dengan beberapa setelan tabel tabularray
+> - Gunakan `&` untuk membuat kolom baru
+> - Gunakan `\\` untuk membuat baris baru
+> - Gunakan `\hline` di dalam isian untuk membuat garis horizontal di tabel
+> - Gunakan `|` di dalam `FORMAT_KOLOM` untuk membuat garis vertikal di tabel
+
+```tex
+Lihatlah \autoref{table:BPS-jemaah-haji}.
+
+\begin{table}[H]
+    \centering
+    \begin{talltblr}[
+        caption={Sepuluh Provinsi dengan Jumlah Jemaah Haji Terbanyak yang Diberangkatkan ke Tanah Suci Mekah (2024)},
+        label={table:BPS-jemaah-haji}
+    ]{colspec={c l l}, hline{1-2,Z}={solid}}
+        No. & Provinsi & Jemaah Haji \\
+        1 & Aceh & 4593 \\
+        2 & Bali & 725 \\
+        3 & Banten & 10244 \\
+        4 & Bengkulu & 1685 \\
+        5 & DI Yogyakarta & 3306 \\
+        6 & DKI Jakarta & 7885 \\
+        7 & Gorontalo & 999 \\
+        8 & Jambi & 3051 \\
+        9 & Jawa Barat & 39753 \\
+        10 & Jawa Tengah & 31757 \\
+    \end{talltblr}
+\end{table}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/6146f940-dcd8-48ad-ad60-19b04ee9fe43" />
+</p>
+
+```tex
+Lihatlah \autoref{table:BPS-jemaah-haji}.
+
+\begin{table}[H]
+    \centering
+    \begin{talltblr}[
+        caption={Sepuluh Provinsi dengan Jumlah Jemaah Haji Terbanyak yang Diberangkatkan ke Tanah Suci Mekah (2024)},
+        label={table:BPS-jemaah-haji},
+        note{b}={Jumlah jemaah haji terbanyak}
+    ]{colspec={c l l}, hline{1-2,Z}={solid}}
+        No. & Provinsi & Jemaah Haji \\
+        1 & Aceh & 4593 \\
+        2 & Bali & 725 \\
+        3 & Banten & 10244 \\
+        4 & Bengkulu & 1685 \\
+        5 & DI Yogyakarta & 3306 \\
+        6 & DKI Jakarta & 7885 \\
+        7 & Gorontalo & 999 \\
+        8 & Jambi & 3051 \\
+        9 & Jawa Barat & 39753\TblrNote{b} \\
+        10 & Jawa Tengah & 31757 \\
+    \end{talltblr}
+\end{table}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/cc4b1bff-4923-437f-b383-6eabf2e82d17" />
+</p>
+
 
 #### Di Tengah dengan Keterangan dan Sumber ![float](https://img.shields.io/badge/float-package?style=flat-square&logo=hackthebox&logoColor=white&color=chocolate) ![caption](https://img.shields.io/badge/caption-package?style=flat-square&logo=hackthebox&logoColor=white&color=peru)
 
 ### Tabel Panjang `longtblr`
+
+`longtblr` merupakan tabel yang memiliki keterangan, label, dan _footnote_ secara mandiri. Umumnya `longtblr` digunakan untuk tabel dengan data yang sangat banyak hingga perlu lebih dari satu halaman. Pada tabel jenis ini, Anda tidak memerlukan perintah `\caption`, `\label`, `\tablesource`, dan _environment_ `table`.
 
 #### Dengan Keterangan
 
