@@ -117,13 +117,13 @@ Lihatlah \autoref{fig:rel-kereta}.
 \begin{figure}[H]
     \centering
     \includegraphics[width=.7\linewidth]{image/Rail Track.jpeg}
-    \caption{Rel Kereta Api}
+    \longcaption{Rel Kereta Api yang Diberi Kerikil sebagai Bantalan \\ untuk Meredam Getaran dari Kereta yang Melitas \\ di Atasnya}
     \label{fig:rel-kereta}
 \end{figure}
 ```
 
-<p algin="center">
-<img width="70%" src="https://github.com/user-attachments/assets/6d18a625-e635-4da9-a2d3-15fce09bbc19" />
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/8c067958-de9f-4e54-94bc-2faaff8d6b12" />
 </p>
 
 ## Di Tengah dengan Keterangan dan Sumber ![float](https://img.shields.io/badge/float-package?style=flat-square&logo=hackthebox&logoColor=white&color=chocolate) ![caption](https://img.shields.io/badge/caption-package?style=flat-square&logo=hackthebox&logoColor=white&color=peru)
