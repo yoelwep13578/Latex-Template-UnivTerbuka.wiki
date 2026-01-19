@@ -60,7 +60,7 @@ Lihatlah gambar di bawah ini.
 <img width="70%" src="https://github.com/user-attachments/assets/ff3f04e6-7c48-44ea-83ee-60e8c7b4fd54" />
 </p>
 
-## Di Tengah dengan Keterangan ![float](https://img.shields.io/badge/float-package?style=flat-square&logo=hackthebox&logoColor=white&color=chocolate)
+## Di Tengah dengan Keterangan ![float](https://img.shields.io/badge/float-package?style=flat-square&logo=hackthebox&logoColor=white&color=chocolate) ![caption](https://img.shields.io/badge/caption-package?style=flat-square&logo=hackthebox&logoColor=white&color=peru)
 
 Untuk menyisipkan gambar di tengah dengan keterangan, gunakan perintah `\centering`, `\includegraphics`, dan `\caption` di dalam _environment_ `figure`.
 
@@ -70,6 +70,22 @@ Untuk menyisipkan gambar di tengah dengan keterangan, gunakan perintah `\centeri
 >     \centering
 >     \includegraphics[width=UKURAN_LEBAR_GAMBAR]{LOKASI_FILE_GAMBAR}
 >     \caption{ISI_KETERANGAN}
+>     \label{KATA_TUNJUK}
+> \end{figure}
+> ```
+> 
+> - Parameter `width` dalam `\includegraphics` dapat diganti dengan `height` jika diperlukan.
+> - Isilah `UKURAN_LEBAR_GAMBAR` dengan ukuran lebar gambar yang Anda inginkan (bisa memakai satuan pt, px, cm). Namun, lebar gambar lebih sering diisi dengan `.7\linewidth` (70%), `.6\linewidth` (60%), atau `.5\linewidth` (50%).
+> - Isilah `LOKASI_FILE_GAMBAR` dengan _path_/jalur lokasi _file_ gambar yang Anda miliki.
+> - Isilah `ISI_KETERANGAN` dengan keterangan yang sesuai dengan gambar sisipan Anda.
+> - Isilah `KATA_TUNJUK` dengan nama sebutan untuk referensi silang, biasanya diawali dengan `fig:` seperti `fig:nama`.
+
+> **Format untuk Keterangan Panjang**
+> ```tex
+> \begin{figure}[H]
+>     \centering
+>     \includegraphics[width=UKURAN_LEBAR_GAMBAR]{LOKASI_FILE_GAMBAR}
+>     \longcaption{ISI_KETERANGAN \\ LANJUTAN_ISI_KETERANGAN \\ ...}
 >     \label{KATA_TUNJUK}
 > \end{figure}
 > ```
@@ -93,6 +109,21 @@ Lihatlah \autoref{fig:rel-kereta}.
 
 <p align="center">
 <img width="70%" src="https://github.com/user-attachments/assets/0468dde2-66b4-4c2f-9330-8538f8d28a0c" />
+</p>
+
+```tex
+Lihatlah \autoref{fig:rel-kereta}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=.7\linewidth]{image/Rail Track.jpeg}
+    \caption{Rel Kereta Api}
+    \label{fig:rel-kereta}
+\end{figure}
+```
+
+<p algin="center">
+<img width="70%" src="https://github.com/user-attachments/assets/6d18a625-e635-4da9-a2d3-15fce09bbc19" />
 </p>
 
 ## Di Tengah dengan Keterangan dan Sumber ![float](https://img.shields.io/badge/float-package?style=flat-square&logo=hackthebox&logoColor=white&color=chocolate) ![caption](https://img.shields.io/badge/caption-package?style=flat-square&logo=hackthebox&logoColor=white&color=peru)
@@ -168,9 +199,13 @@ Lihatlah \autoref{fig:rel-kereta}.
 </p>
 
 > [!CAUTION]
-> Dalam aturan penulisan karya tulis ilmiah, sumber gambar harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia gambar di dalam daftar pustaka, kemudian referensikan silang di dalam `\figuresource` dengan perintah `\citeA` (dengan tahun) atau `\citeauthor` (tanpa tahun).
+> Dalam aturan penulisan karya tulis ilmiah, sumber gambar harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia gambar di dalam daftar pustaka, kemudian referensikan silang di dalam `\figuresource` dengan perintah:
 > 
-> **Contoh di `reference.bib`**
+> - `\citeA` untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
+> - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
+> - `\citeNP` untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024
+> 
+> **Contoh di `reference.bib`: Sumber Gambar dari Lembaga Transportasi Negara**
 > ```tex
 > @online{US-departement-transportation,
 >     author = {{U.S. Departement of Transportation}},
@@ -198,6 +233,7 @@ Lihatlah \autoref{fig:rel-kereta}.
 
 
 
+
 # Membuat Tabel
 
 ## Tabel Konvensional `tabular`
@@ -210,7 +246,7 @@ Lihatlah \autoref{fig:rel-kereta}.
 
 ### Di Tengah dengan Keterangan dan Sumber ![float](https://img.shields.io/badge/float-package?style=flat-square&logo=hackthebox&logoColor=white&color=chocolate) ![caption](https://img.shields.io/badge/caption-package?style=flat-square&logo=hackthebox&logoColor=white&color=peru)
 
-## Tabel Tabularray
+## Tabel Tabularray ![tabularray](https://img.shields.io/badge/tabularray-package?style=flat-square&logo=hackthebox&logoColor=black&color=gold)
 
 ### Tabel Semi-Konvensional `tblr`
 
