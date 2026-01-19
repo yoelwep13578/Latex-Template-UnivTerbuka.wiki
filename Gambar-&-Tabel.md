@@ -7,7 +7,7 @@ Dalam _template_ ini, semua gambar diletakkan di dalam _folder_ `images`. Selain
 > \includegraphics[width=UKURAN_LEBAR_GAMBAR]{LOKASI_FILE_GAMBAR}
 > ```
 > 
-> - Parameter `width` dapat diganti dengan `height` jika diperlukan.
+> - Setelan `width` dapat diganti dengan `height` jika diperlukan.
 > - Isilah `UKURAN_LEBAR_GAMBAR` dengan ukuran lebar gambar yang Anda inginkan (bisa memakai satuan pt, px, cm). Namun, lebar gambar lebih sering diisi dengan `.7\linewidth` (70%), `.6\linewidth` (60%), atau `.5\linewidth` (50%).
 > - Isilah `LOKASI_FILE_GAMBAR` dengan _path_/jalur lokasi _file_ gambar yang Anda miliki.
 
@@ -21,7 +21,7 @@ Untuk menyisipkan gambar sebaris (seolah-olah gambarnya adalah bagian dari teks)
 > \includegraphics[width=UKURAN_LEBAR_GAMBAR]{LOKASI_FILE_GAMBAR}
 > ```
 > 
-> - Parameter `width` dapat diganti dengan `height` jika diperlukan.
+> - Setelan `width` dapat diganti dengan `height` jika diperlukan.
 > - Isilah `UKURAN_LEBAR_GAMBAR` dengan ukuran lebar gambar yang Anda inginkan (bisa memakai satuan pt, px, cm). Namun, lebar gambar lebih sering diisi dengan `.7\linewidth` (70%), `.6\linewidth` (60%), atau `.5\linewidth` (50%).
 > - Isilah `LOKASI_FILE_GAMBAR` dengan _path_/jalur lokasi _file_ gambar yang Anda miliki.
 
@@ -44,7 +44,7 @@ Untuk menyisipkan gambar di tengah tanpa keterangan, bungkuslah perintah `\inclu
 > \end{center}
 > ```
 > 
-> - Parameter `width` dapat diganti dengan `height` jika diperlukan.
+> - Setelan `width` dapat diganti dengan `height` jika diperlukan.
 > - Isilah `UKURAN_LEBAR_GAMBAR` dengan ukuran lebar gambar yang Anda inginkan (bisa memakai satuan pt, px, cm). Namun, lebar gambar lebih sering diisi dengan `.7\linewidth` (70%), `.6\linewidth` (60%), atau `.5\linewidth` (50%).
 > - Isilah `LOKASI_FILE_GAMBAR` dengan _path_/jalur lokasi _file_ gambar yang Anda miliki.
 
@@ -74,7 +74,7 @@ Untuk menyisipkan gambar di tengah dengan keterangan, gunakan perintah `\centeri
 > \end{figure}
 > ```
 > 
-> - Parameter `width` dalam `\includegraphics` dapat diganti dengan `height` jika diperlukan.
+> - Setelan `width` dalam `\includegraphics` dapat diganti dengan `height` jika diperlukan.
 > - Isilah `UKURAN_LEBAR_GAMBAR` dengan ukuran lebar gambar yang Anda inginkan (bisa memakai satuan pt, px, cm). Namun, lebar gambar lebih sering diisi dengan `.7\linewidth` (70%), `.6\linewidth` (60%), atau `.5\linewidth` (50%).
 > - Isilah `LOKASI_FILE_GAMBAR` dengan _path_/jalur lokasi _file_ gambar yang Anda miliki.
 > - Isilah `ISI_KETERANGAN` dengan keterangan yang sesuai dengan gambar sisipan Anda.
@@ -90,7 +90,7 @@ Untuk menyisipkan gambar di tengah dengan keterangan, gunakan perintah `\centeri
 > \end{figure}
 > ```
 > 
-> - Parameter `width` dalam `\includegraphics` dapat diganti dengan `height` jika diperlukan.
+> - Setelan `width` dalam `\includegraphics` dapat diganti dengan `height` jika diperlukan.
 > - Isilah `UKURAN_LEBAR_GAMBAR` dengan ukuran lebar gambar yang Anda inginkan (bisa memakai satuan pt, px, cm). Namun, lebar gambar lebih sering diisi dengan `.7\linewidth` (70%), `.6\linewidth` (60%), atau `.5\linewidth` (50%).
 > - Isilah `LOKASI_FILE_GAMBAR` dengan _path_/jalur lokasi _file_ gambar yang Anda miliki.
 > - Isilah `ISI_KETERANGAN` dengan keterangan yang sesuai dengan gambar sisipan Anda.
@@ -128,7 +128,7 @@ Lihatlah \autoref{fig:rel-kereta}.
 
 ## Di Tengah dengan Keterangan dan Sumber ![float](https://img.shields.io/badge/float-package?style=flat-square&logo=hackthebox&logoColor=white&color=chocolate) ![caption](https://img.shields.io/badge/caption-package?style=flat-square&logo=hackthebox&logoColor=white&color=peru)
 
-Untuk menyisipkan gambar di tengah dengan keterangan, gunakan perintah `\centering`, `\includegraphics`, dan `\caption` di dalam _environment_ `figure`.
+Untuk menyisipkan gambar di tengah dengan keterangan dan sumber, gunakan perintah `\centering`, `\includegraphics`, dan `\caption` di dalam _environment_ `figure`.
 
 > **Format**
 > ```tex
@@ -141,7 +141,7 @@ Untuk menyisipkan gambar di tengah dengan keterangan, gunakan perintah `\centeri
 > \end{figure}
 > ```
 > 
-> - Parameter `width` dalam `\includegraphics` dapat diganti dengan `height` jika diperlukan.
+> - Setelan `width` dalam `\includegraphics` dapat diganti dengan `height` jika diperlukan.
 > - Isilah `UKURAN_LEBAR_GAMBAR` dengan ukuran lebar gambar yang Anda inginkan (bisa memakai satuan pt, px, cm). Namun, lebar gambar lebih sering diisi dengan `.7\linewidth` (70%), `.6\linewidth` (60%), atau `.5\linewidth` (50%).
 > - Isilah `LOKASI_FILE_GAMBAR` dengan _path_/jalur lokasi _file_ gambar yang Anda miliki.
 > - Isilah `ISI_KETERANGAN` dengan keterangan yang sesuai dengan gambar sisipan Anda.
@@ -159,7 +159,7 @@ Untuk menyisipkan gambar di tengah dengan keterangan, gunakan perintah `\centeri
 > \end{figure}
 > ```
 > 
-> - Parameter `width` dalam `\includegraphics` dapat diganti dengan `height` jika diperlukan.
+> - Setelan `width` dalam `\includegraphics` dapat diganti dengan `height` jika diperlukan.
 > - Isilah `UKURAN_LEBAR_GAMBAR` dengan ukuran lebar gambar yang Anda inginkan (bisa memakai satuan pt, px, cm). Namun, lebar gambar lebih sering diisi dengan `.7\linewidth` (70%), `.6\linewidth` (60%), atau `.5\linewidth` (50%).
 > - Isilah `LOKASI_FILE_GAMBAR` dengan _path_/jalur lokasi _file_ gambar yang Anda miliki.
 > - Isilah `ISI_KETERANGAN` dengan keterangan yang sesuai dengan gambar sisipan Anda.
@@ -234,17 +234,445 @@ Lihatlah \autoref{fig:rel-kereta}.
 
 
 
+
 # Membuat Tabel
+
+Pembuatan tabel di _LaTeX_ umumnya menggunakan format seperti ini.
+
+> **Perintah yang Mendasari Pembuatan Tabel**
+> ```tex
+> \begin{ENVIRONMENT_TABEL}{SETELAN}
+>     Kolom 1 Baris 1 & Kolom 2 Baris 1 & Kolom 3 Baris 1 & Kolom 4 Baris 1 & ... \\
+>     Kolom 1 Baris 2 & Kolom 2 Baris 2 & Kolom 3 Baris 2 & Kolom 4 Baris 2 & ... \\
+>     Kolom 1 Baris 3 & Kolom 2 Baris 3 & Kolom 3 Baris 3 & Kolom 4 Baris 3 & ... \\
+>     Kolom 1 Baris 4 & Kolom 2 Baris 4 & Kolom 3 Baris 4 & Kolom 4 Baris 4 & ... \\
+>     ... \\
+> \end{ENVIRONMENT_TABEL}
+> ```
+> 
+> - `ENVIRONMENT_TABEL` adalah nama _environment_ tabelnya, misalnya `tabular`
+> - `SETELAN` adalah properti setelan untuk menyetel tabelnya
+> - Gunakan `&` untuk membuat kolom baru
+> - Gunakan `\\` untuk membuat baris baru
+
+Format di atas mungkin terlihat sulit bagi Anda yang baru memulai menulis dokumen LaTeX. Anda dapat menggunakan alat bantu [TablesGenerator](https://www.tablesgenerator.com/) untuk memudahkan proses pembuatan tabelnya.
+
+> [!CAUTION]
+> Dalam aturan penulisan karya tulis ilmiah, jangan pernah mengubah/mengonversi tabel menjadi bentuk gambar!
+
 
 ## Tabel Konvensional `tabular`
 
-### Sebaris dengan Teks (_Inline_)
+`tabular` adalah tabel standar bawaan LaTeX, yang perlu ditangani dengan cara manual.
+
+> **Format**
+> ```tex
+> \begin{tabular}{FORMAT_KOLOM}
+>     Kolom 1 Baris 1 & Kolom 2 Baris 1 & Kolom 3 Baris 1 & Kolom 4 Baris 1 & ... \\
+>     Kolom 1 Baris 2 & Kolom 2 Baris 2 & Kolom 3 Baris 2 & Kolom 4 Baris 2 & ... \\
+>     Kolom 1 Baris 3 & Kolom 2 Baris 3 & Kolom 3 Baris 3 & Kolom 4 Baris 3 & ... \\
+>     Kolom 1 Baris 4 & Kolom 2 Baris 4 & Kolom 3 Baris 4 & Kolom 4 Baris 4 & ... \\
+>     ... \\
+> \end{tabular}
+> ```
+> 
+> - `FORMAT_KOLOM` adalah format kolom tabelnya
+>   - `l` _Left aligned_
+>   - `c` _Center_
+>   - `r` _Right aligned_
+> - Gunakan `&` untuk membuat kolom baru
+> - Gunakan `\\` untuk membuat baris baru
+> - Gunakan `\hline` di dalam isian untuk membuat garis horizontal di tabel
+> - Gunakan `|` di dalam `FORMAT_KOLOM` untuk membuat garis vertikal di tabel
+
+> **Format Tabel Umum Karya Tulis Ilmiah**
+> 
+> Hanya memiliki garis horizontal di bagian atas, bawah _header_, dan bagian terbawah.
+> 
+> ```tex
+> \begin{tabular}{FORMAT_KOLOM}
+>     \hline
+>     Kolom 1 Baris 1 & Kolom 2 Baris 1 & Kolom 3 Baris 1 & Kolom 4 Baris 1 & ... \\
+>     \hline
+>     Kolom 1 Baris 2 & Kolom 2 Baris 2 & Kolom 3 Baris 2 & Kolom 4 Baris 2 & ... \\
+>     Kolom 1 Baris 3 & Kolom 2 Baris 3 & Kolom 3 Baris 3 & Kolom 4 Baris 3 & ... \\
+>     Kolom 1 Baris 4 & Kolom 2 Baris 4 & Kolom 3 Baris 4 & Kolom 4 Baris 4 & ... \\
+>     ... \\
+>     \hline
+> \end{tabular}
+> ```
+> 
+> - `FORMAT_KOLOM` adalah format kolom tabelnya
+>   - `l` _Left aligned_
+>   - `c` _Center_
+>   - `r` _Right aligned_
+> - Gunakan `&` untuk membuat kolom baru
+> - Gunakan `\\` untuk membuat baris baru
+> - Gunakan `\hline` di dalam isian untuk membuat garis horizontal di tabel
+> - Gunakan `|` di dalam `FORMAT_KOLOM` untuk membuat garis vertikal di tabel
+
+**Contoh Tabel**
+
+```tex
+\begin{tabular}{c l r}
+    \hline
+    No. & Provinsi & Jemaah Haji \\
+    \hline
+    1 & Jawa Barat & 39753 \\
+    2 & Jawa Timur & 36980 \\
+    3 & Jawa Tengah & 31757 \\
+    4 & Banten & 10244 \\
+    5 & Sumatera Utara & 8516 \\
+    \hline
+\end{tabular}
+```
+
+### Sebaris sebagai Pelurus Keterangan dan Isi Data
+
+Tabel konvensional dapat digunakan untuk membuat daftar keterangan. 
+
+**Format**
+
+```tex
+\begin{tabular}{@{}l@{\;}c@{\;}l@{}}
+    ... &:& ... \\
+    ...
+\end{tabular}
+```
+
+```tex
+Lihatlah keterangan di bawah ini.
+
+\noindent \begin{tabular}{@{}l@{\;}c@{\;}l@{}}
+     Nama Tempat &:& Gedung Serba Guna Tua \\
+     Waktu &:& 15:00 -- Selesai \\
+     Acara &:& Persekutuan Peneliti Muda
+\end{tabular}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/5db2500b-87a8-4f63-9b0a-8a1f2dae9e14" />
+</p>
 
 ### Di Tengah Tanpa Keterangan
 
+Untuk membuat dan menyisipkan tabel di tengah tanpa keterangan, bungkuslah _environment_ `tabular` di dalam _environment_ `center`.
+
+> **Format Tabel Umum Karya Ilmiah**
+> ```tex
+> \begin{center}
+>     \begin{tabular}{FORMAT_KOLOM}
+>         \hline
+>         ... & ... \\
+>         \hline
+>         ... & ... \\
+>         ... & ... \\
+>         ... \\
+>         \hline
+>     \end{tabular}
+> \end{center}
+> ```
+> 
+> - Gunakan `&` untuk membuat kolom baru
+> - Gunakan `\\` untuk membuat baris baru
+> - Gunakan `\hline` di dalam isian untuk membuat garis horizontal di tabel
+> - Gunakan `|` di dalam `FORMAT_KOLOM` untuk membuat garis vertikal di tabel
+
+```tex
+Lihatlah tabel di bawah ini.
+
+\begin{center}
+    \begin{tabular}{c l r}
+        \hline
+        No. & Provinsi & Jemaah Haji \\
+        \hline
+        1 & Jawa Barat & 39753 \\
+        2 & Jawa Timur & 36980 \\
+        3 & Jawa Tengah & 31757 \\
+        4 & Banten & 10244 \\
+        5 & Sumatera Utara & 8516 \\
+        \hline
+    \end{tabular}
+\end{center}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/11f4ed1d-0e0f-4426-98b6-75c16a3e45d1" />
+</p>
+
+
 ### Di Tengah dengan Keterangan ![float](https://img.shields.io/badge/float-package?style=flat-square&logo=hackthebox&logoColor=white&color=chocolate) ![caption](https://img.shields.io/badge/caption-package?style=flat-square&logo=hackthebox&logoColor=white&color=peru)
 
+Untuk membuat dan menyisipkan tabel di tengah dengan keterangan, gunakan perintah `\centering`, `\caption`, `\label`, dan _environment_ `tabular` di dalam _environment_ `table`.
+
+> **Format Umum untuk Karya Ilmiah: Keterangan Pendek**
+> ```tex
+> \begin{table}[H]
+>     \centering
+>     \caption{ISI_KETERANGAN}
+>     \label{KATA_TUNJUK}
+>     \begin{tabular}{FORMAT_KOLOM}
+>         \hline
+>         ... & ... \\
+>         \hline
+>         ... & ... \\
+>         ... & ... \\
+>         ... \\
+>         \hline
+>     \end{tabular}
+> \end{table}
+> ```
+> 
+> Dalam `table`:
+> - Isilah `ISI_KETERANGAN` dengan keterangan yang sesuai dengan tabel sisipan Anda.
+> - Isilah `KATA_TUNJUK` dengan nama sebutan untuk referensi silang, biasanya diawali dengan `table:` seperti `table:nama`.
+> 
+> Dalam `tabular`:
+> - Gunakan `&` untuk membuat kolom baru
+> - Gunakan `\\` untuk membuat baris baru
+> - Gunakan `\hline` di dalam isian untuk membuat garis horizontal di tabel
+> - Gunakan `|` di dalam `FORMAT_KOLOM` untuk membuat garis vertikal di tabel
+
+> **Format Umum untuk Karya Ilmiah: Keterangan Panjang**
+> ```tex
+> \begin{table}[H]
+>     \centering
+>     \longcaption{ISI_KETERANGAN \\ ISI_KETERANGAN_LANJUTAN \\ ...}
+>     \label{KATA_TUNJUK}
+>     \begin{tabular}{FORMAT_KOLOM}
+>         \hline
+>         ... & ... \\
+>         \hline
+>         ... & ... \\
+>         ... & ... \\
+>         ... \\
+>         \hline
+>     \end{tabular}
+> \end{table}
+> ```
+> 
+> Dalam `table`:
+> - Isilah `ISI_KETERANGAN` dengan keterangan yang sesuai dengan tabel sisipan Anda.
+> - Isilah `KATA_TUNJUK` dengan nama sebutan untuk referensi silang, biasanya diawali dengan `table:` seperti `table:nama`.
+> 
+> Dalam `tabular`:
+> - Gunakan `&` untuk membuat kolom baru
+> - Gunakan `\\` untuk membuat baris baru
+> - Gunakan `\hline` di dalam isian untuk membuat garis horizontal di tabel
+> - Gunakan `|` di dalam `FORMAT_KOLOM` untuk membuat garis vertikal di tabel
+
+```tex
+Lihatlah \autoref{table:BPS-jemaah-haji} ini.
+
+\begin{table}[H]
+    \centering
+    \caption{Jemaah Haji Berdasarkan Provinsi}
+    \label{table:BPS-jemaah-haji}
+    \begin{tabular}{c l r}
+        \hline
+        No. & Provinsi & Jemaah Haji \\
+        \hline
+        1 & Jawa Barat & 39753 \\
+        2 & Jawa Timur & 36980 \\
+        3 & Jawa Tengah & 31757 \\
+        4 & Banten & 10244 \\
+        5 & Sumatera Utara & 8516 \\
+        \hline
+    \end{tabular}
+\end{table}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/79f93c53-157c-422c-b122-c428638cf12d" />
+</p>
+
+```tex
+Lihatlah \autoref{table:BPS-jemaah-haji}.
+
+\begin{table}[H]
+    \centering
+    \longcaption{Lima Provinsi dengan Jumlah \\ Jemaah Haji Terbanyak yang \\ Diberangkatkan ke Tanah Suci \\ Mekah (2024)}
+    \label{table:BPS-jemaah-haji}
+    \begin{tabular}{c l r}
+        \hline
+        No. & Provinsi & Jemaah Haji \\
+        \hline
+        1 & Jawa Barat & 39753 \\
+        2 & Jawa Timur & 36980 \\
+        3 & Jawa Tengah & 31757 \\
+        4 & Banten & 10244 \\
+        5 & Sumatera Utara & 8516 \\
+        \hline
+    \end{tabular}
+\end{table}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/245956b8-8b83-42af-8201-2cddd87d5102" />
+</p>
+
+
 ### Di Tengah dengan Keterangan dan Sumber ![float](https://img.shields.io/badge/float-package?style=flat-square&logo=hackthebox&logoColor=white&color=chocolate) ![caption](https://img.shields.io/badge/caption-package?style=flat-square&logo=hackthebox&logoColor=white&color=peru)
+
+Untuk menyisipkan tabel di tengah dengan keterangan dan sumber, gunakan perintah `\centering`, `\caption`, `\label`, _environment_ `tabular`, dan perintah `\tablesource` di dalam _environment_ `table`.
+
+> **Format Umum untuk Karya Ilmiah: Keterangan Singkat**
+> ```tex
+> \begin{table}[H]
+>     \centering
+>     \caption{ISI_KETERANGAN}
+>     \label{KATA_TUNJUK}
+>     \begin{tabular}{FORMAT_KOLOM}
+>         \hline
+>         ... & ... \\
+>         \hline
+>         ... & ... \\
+>         ... & ... \\
+>         ... \\
+>         \hline
+>     \end{tabular}
+>     \tablesource{SUMBER}
+> \end{table}
+> ```
+> 
+> Dalam `table`:
+> - Isilah `ISI_KETERANGAN` dengan keterangan yang sesuai dengan tabel sisipan Anda.
+> - Isilah `KATA_TUNJUK` dengan nama sebutan untuk referensi silang, biasanya diawali dengan `table:` seperti `table:nama`.
+> 
+> Dalam `tabular`:
+> - Gunakan `&` untuk membuat kolom baru
+> - Gunakan `\\` untuk membuat baris baru
+> - Gunakan `\hline` di dalam isian untuk membuat garis horizontal di tabel
+> - Isilah `SUMBER` dengan sumber perolehan tabel.
+
+> **Format Umum untuk Karya Ilmiah: Keterangan Panjang**
+> ```tex
+> \begin{table}[H]
+>     \centering
+>     \longcaption{ISI_KETERANGAN \\ ISI_KETERANGAN_LANJUTAN \\ ...}
+>     \label{KATA_TUNJUK}
+>     \begin{tabular}{FORMAT_KOLOM}
+>         \hline
+>         ... & ... \\
+>         \hline
+>         ... & ... \\
+>         ... & ... \\
+>         ... \\
+>         \hline
+>     \end{tabular}
+>     \tablesource{SUMBER}
+> \end{table}
+> ```
+> 
+> Dalam `table`:
+> - Isilah `ISI_KETERANGAN` dengan keterangan yang sesuai dengan tabel sisipan Anda.
+> - Isilah `KATA_TUNJUK` dengan nama sebutan untuk referensi silang, biasanya diawali dengan `table:` seperti `table:nama`.
+> 
+> Dalam `tabular`:
+> - Gunakan `&` untuk membuat kolom baru
+> - Gunakan `\\` untuk membuat baris baru
+> - Gunakan `\hline` di dalam isian untuk membuat garis horizontal di tabel
+> - Isilah `SUMBER` dengan sumber perolehan tabel
+
+```tex
+Lihatlah \autoref{table:BPS-jemaah-haji}.
+
+\begin{table}[H]
+    \centering
+    \caption{Jemaah Haji Berdasarkan Provinsi}
+    \label{table:BPS-jemaah-haji}
+    \begin{tabular}{c l r}
+        \hline
+        No. & Provinsi & Jemaah Haji \\
+        \hline
+        1 & Jawa Barat & 39753 \\
+        2 & Jawa Timur & 36980 \\
+        3 & Jawa Tengah & 31757 \\
+        4 & Banten & 10244 \\
+        5 & Sumatera Utara & 8516 \\
+        \hline
+    \end{tabular}
+    \tablesource{\url{https://www.bps.go.id}}
+\end{table}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/dd11e771-2056-44f8-88a4-9d342249b8e2" />
+</p>
+
+```tex
+Lihatlah \autoref{table:BPS-jemaah-haji}.
+
+\begin{table}[H]
+    \centering
+    \longcaption{Lima Provinsi dengan Jumlah \\ Jemaah Haji Terbanyak yang \\ Diberangkatkan ke Tanah Suci \\ Mekah (2024)}
+    \label{table:BPS-jemaah-haji}
+    \begin{tabular}{c l r}
+        \hline
+        No. & Provinsi & Jemaah Haji \\
+        \hline
+        1 & Jawa Barat & 39753 \\
+        2 & Jawa Timur & 36980 \\
+        3 & Jawa Tengah & 31757 \\
+        4 & Banten & 10244 \\
+        5 & Sumatera Utara & 8516 \\
+        \hline
+    \end{tabular}
+    \tablesource{\url{https://www.bps.go.id}}
+\end{table}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/fade5252-57bc-43da-8533-eb8b42de051b" />
+</p>
+
+> [!CAUTION]
+> Dalam aturan penulisan karya tulis ilmiah, sumber tabel harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia data tabelnya di dalam daftar pustaka, kemudian referensikan silang di dalam `\tablesource` dengan perintah:
+> 
+> - `\citeA` untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
+> - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
+> - `\citeNP` untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024
+> 
+> **Contoh di `reference.bib`: Sumber Tabel dari Badan Pusat Statistik**
+> ```tex
+> @online{BPS-2025:jumlah-jemaah-24,
+>     author = {{Badan Pusat Statistik Indonesia}},
+>     year = 2025,
+>     month = {Januari},
+>     day = 14,
+>     title = {Jumlah Jemaah Haji yang Diberangkatkan ke Tanah Suci {M}ekah Menurut Provinsi, 2024},
+>     urldate = {Juli 31, 2025},
+>     url = {https://www.bps.go.id/id/statistics-table/3/ZVZwMGQySkRRbWx6WnpSVmMyRkVTa052WlRoUGR6MDkjMyMwMDAw/jumlah-jemaah-haji-yang-diberangkatkan-ke-tanah-suci-mekah-menurut-provinsi.html?year=2024}
+> } 
+> ```
+> 
+> **Contoh di Isian Dokumen**
+> ```tex
+> Lihatlah \autoref{table:BPS-jemaah-haji}.
+> 
+> \begin{table}[H]
+>     \centering
+>     \caption{Jemaah Haji Berdasarkan Provinsi}
+>     \label{table:BPS-jemaah-haji}
+>     \begin{tabular}{c l r}
+>         \hline
+>         No. & Provinsi & Jemaah Haji \\
+>         \hline
+>         1 & Jawa Barat & 39753 \\
+>         2 & Jawa Timur & 36980 \\
+>         3 & Jawa Tengah & 31757 \\
+>         4 & Banten & 10244 \\
+>         5 & Sumatera Utara & 8516 \\
+>         \hline
+>     \end{tabular}
+>     \tablesource{\citeA{BPS-2025:jumlah-jemaah-24}}
+> \end{table}
+> ```
+> 
+> <p align="center">
+> <img width="70%" src="https://github.com/user-attachments/assets/ce9e5e4c-830f-49d5-a560-c6b1f7469830" />
+> </p>
+
 
 ## Tabel Tabularray ![tabularray](https://img.shields.io/badge/tabularray-package?style=flat-square&logo=hackthebox&logoColor=black&color=gold)
 
