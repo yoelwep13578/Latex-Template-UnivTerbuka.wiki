@@ -1200,10 +1200,422 @@ Lihatlah \autoref{table:BPS-jemaah-haji}.
 
 #### Di Tengah dengan Keterangan dan Sumber ![float](https://img.shields.io/badge/float-package?style=flat-square&logo=hackthebox&logoColor=white&color=chocolate) ![caption](https://img.shields.io/badge/caption-package?style=flat-square&logo=hackthebox&logoColor=white&color=peru)
 
+> **Format Umum untuk Karya Tulis Ilmiah**
+> ```tex
+> \begin{table}[H]
+>     \centering
+>     \begin{talltblr}[
+>             caption={ISI_KETERANGAN},
+>             label={KATA_TUNJUK},
+>             remark{Sumber}={SUMBER},
+>             ...
+>         ]{
+>             colspec={FORMAT_KOLOM},
+>             hline{1,2,Z}={solid},
+>             ...
+>         }
+>         ... & ... \\
+>         ... & ... \\
+>         ... \\
+>     \end{talltblr}
+> \end{table}
+> ```
+> 
+> Dalam `table`:
+> - Isilah `ISI_KETERANGAN` dengan keterangan yang sesuai dengan tabel sisipan Anda.
+> - Isilah `KATA_TUNJUK` dengan nama sebutan untuk referensi silang, biasanya diawali dengan `table:` seperti `table:nama`.
+> - Isilah `SUMBER` dengan sumber perolehan tabel.
+> 
+> Dalam `tblr`:
+> - `FORMAT_KOLOM` adalah format kolom tabelnya
+>   - `l` _Left aligned_
+>   - `c` _Center_
+>   - `r` _Right aligned_
+>   - `X` _Expandable_. Dapat melebar sendiri, _word-wrap_, serta memiliki argumen tambahan dengan `X[..., ..., ...]`, seperti:
+>     - `X[l]` _Expandable, left aligned_
+>     - `X[c]` _Expandable, center_
+>     - `X[r]` _Expandable, right aligned_
+>     - `X[j]` _Expandable, justified_
+>     - `X[5cm]` _Berlebar 5cm_
+> - `SETELAN_LAIN` dapat diisi dengan beberapa setelan tabel tabularray
+> - Gunakan `&` untuk membuat kolom baru
+> - Gunakan `\\` untuk membuat baris baru
+> - Gunakan `\hline` di dalam isian untuk membuat garis horizontal di tabel
+> - Gunakan `|` di dalam `FORMAT_KOLOM` untuk membuat garis vertikal di tabel
+
+```tex
+Lihatlah \autoref{table:BPS-jemaah-haji}.
+
+\begin{table}[H]
+    \centering
+    \begin{talltblr}[
+        caption={Sepuluh Provinsi dengan Jumlah Jemaah Haji Terbanyak yang Diberangkatkan ke Tanah Suci Mekah (2024)},
+        label={table:BPS-jemaah-haji},
+        remark{Sumber}={\url{https://www.bps.go.id}}
+    ]{colspec={c l l}, hline{1-2,Z}={solid}}
+        No. & Provinsi & Jemaah Haji \\
+        1 & Aceh & 4593 \\
+        2 & Bali & 725 \\
+        3 & Banten & 10244 \\
+        4 & Bengkulu & 1685 \\
+        5 & DI Yogyakarta & 3306 \\
+        6 & DKI Jakarta & 7885 \\
+        7 & Gorontalo & 999 \\
+        8 & Jambi & 3051 \\
+        9 & Jawa Barat & 39753 \\
+        10 & Jawa Tengah & 31757 \\
+    \end{talltblr}
+\end{table}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/ea6c74ca-e8c0-4cba-82ce-c51df61bddaa" />
+</p>
+
+```tex
+Lihatlah \autoref{table:BPS-jemaah-haji}.
+
+\begin{table}[H]
+    \centering
+    \begin{talltblr}[
+        caption={Sepuluh Provinsi dengan Jumlah Jemaah Haji Terbanyak yang Diberangkatkan ke Tanah Suci Mekah (2024)},
+        label={table:BPS-jemaah-haji},
+        remark{Sumber}={\url{https://www.bps.go.id}},
+        note{b}={Jumlah jemaah haji terbanyak}
+    ]{colspec={c l l}, hline{1-2,Z}={solid}}
+        No. & Provinsi & Jemaah Haji \\
+        1 & Aceh & 4593 \\
+        2 & Bali & 725 \\
+        3 & Banten & 10244 \\
+        4 & Bengkulu & 1685 \\
+        5 & DI Yogyakarta & 3306 \\
+        6 & DKI Jakarta & 7885 \\
+        7 & Gorontalo & 999 \\
+        8 & Jambi & 3051 \\
+        9 & Jawa Barat & 39753\TblrNote{b} \\
+        10 & Jawa Tengah & 31757 \\
+    \end{talltblr}
+\end{table}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/2896bc60-a2a5-45aa-9fdb-d667dbe0ecca" />
+</p>
+
+> [!CAUTION]
+> Dalam aturan penulisan karya tulis ilmiah, sumber tabel harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia data tabelnya di dalam daftar pustaka, kemudian referensikan silang di dalam `\tablesource` dengan perintah:
+> 
+> - `\citeA` untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
+> - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
+> - `\citeNP` untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024
+> 
+> **Contoh di `reference.bib`: Sumber Tabel dari Badan Pusat Statistik**
+> ```tex
+> @online{BPS-2025:jumlah-jemaah-24,
+>     author = {{Badan Pusat Statistik Indonesia}},
+>     year = 2025,
+>     month = {Januari},
+>     day = 14,
+>     title = {Jumlah Jemaah Haji yang Diberangkatkan ke Tanah Suci {M}ekah Menurut Provinsi, 2024},
+>     urldate = {Juli 31, 2025},
+>     url = {https://www.bps.go.id/id/statistics-table/3/ZVZwMGQySkRRbWx6WnpSVmMyRkVTa052WlRoUGR6MDkjMyMwMDAw/jumlah-jemaah-haji-yang-diberangkatkan-ke-tanah-suci-mekah-menurut-provinsi.html?year=2024}
+> } 
+> ```
+> 
+> **Contoh di Isian Dokumen**
+> ```tex
+> Lihatlah \autoref{table:BPS-jemaah-haji}.
+> 
+> \begin{table}[H]
+>     \centering
+>     \begin{talltblr}[
+>         caption={Sepuluh Provinsi dengan Jumlah Jemaah Haji Terbanyak yang Diberangkatkan ke Tanah Suci Mekah (2024)},
+>         label={table:BPS-jemaah-haji},
+>         remark{Sumber}={\citeNP{BPS-2025:jumlah-jemaah-24}}
+>     ]{colspec={c l l}, hline{1-2,Z}={solid}}
+>         No. & Provinsi & Jemaah Haji \\
+>         1 & Aceh & 4593 \\
+>         2 & Bali & 725 \\
+>         3 & Banten & 10244 \\
+>         4 & Bengkulu & 1685 \\
+>         5 & DI Yogyakarta & 3306 \\
+>         6 & DKI Jakarta & 7885 \\
+>         7 & Gorontalo & 999 \\
+>         8 & Jambi & 3051 \\
+>         9 & Jawa Barat & 39753 \\
+>         10 & Jawa Tengah & 31757 \\
+>     \end{talltblr}
+> \end{table}
+> ```
+> 
+> <p align="center">
+> <img width="70%" src="https://github.com/user-attachments/assets/45773a62-2a31-4407-a5e2-22aa7059d150" />
+> </p>
+
 ### Tabel Panjang `longtblr`
 
 `longtblr` merupakan tabel yang memiliki keterangan, label, dan _footnote_ secara mandiri. Umumnya `longtblr` digunakan untuk tabel dengan data yang sangat banyak hingga perlu lebih dari satu halaman. Pada tabel jenis ini, Anda tidak memerlukan perintah `\caption`, `\label`, `\tablesource`, dan _environment_ `table`.
 
 #### Dengan Keterangan
 
+> **Format Umum untuk Karya Tulis Ilmiah**
+> ```tex
+> \begin{longtblr}[
+>         caption={ISI_KETERANGAN},
+>         label={KATA_TUNJUK},
+>         ...
+>     ]{
+>         colspec={FORMAT_KOLOM},
+>         hline{1,2,Z}={solid},
+>         rowhead=1,
+>         ...
+>     }
+>     ... & ... \\
+>     ... & ... \\
+>     ... \\
+> \end{longtblr}
+> ```
+> 
+> Dalam `table`:
+> - Isilah `ISI_KETERANGAN` dengan keterangan yang sesuai dengan tabel sisipan Anda.
+> - Isilah `KATA_TUNJUK` dengan nama sebutan untuk referensi silang, biasanya diawali dengan `table:` seperti `table:nama`.
+> 
+> Dalam `tblr`:
+> - `FORMAT_KOLOM` adalah format kolom tabelnya
+>   - `l` _Left aligned_
+>   - `c` _Center_
+>   - `r` _Right aligned_
+>   - `X` _Expandable_. Dapat melebar sendiri, _word-wrap_, serta memiliki argumen tambahan dengan `X[..., ..., ...]`, seperti:
+>     - `X[l]` _Expandable, left aligned_
+>     - `X[c]` _Expandable, center_
+>     - `X[r]` _Expandable, right aligned_
+>     - `X[j]` _Expandable, justified_
+>     - `X[5cm]` _Berlebar 5cm_
+> - `rowhead` adalah baris _header_. Pada contoh `rowhead=1`, ini artinya baris 1 akan menjadi _header_ yang muncul berulang-ulang setiap pemotongan tabel ke halaman baru.
+> - `SETELAN_LAIN` dapat diisi dengan beberapa setelan tabel tabularray
+> - Gunakan `&` untuk membuat kolom baru
+> - Gunakan `\\` untuk membuat baris baru
+> - Gunakan `\hline` di dalam isian untuk membuat garis horizontal di tabel
+> - Gunakan `|` di dalam `FORMAT_KOLOM` untuk membuat garis vertikal di tabel
+
+```tex
+Lihatlah \autoref{table:BPS-jemaah-haji}.
+
+\begin{longtblr}[
+    caption={Sepuluh Provinsi dengan Jumlah Jemaah Haji Terbanyak yang Diberangkatkan ke Tanah Suci Mekah (2024)},
+    label={table:BPS-jemaah-haji},
+    note{b}={Jumlah jemaah haji terbanyak}
+]{colspec={c l l}, hline{1-2,Z}={solid}, rowhead=1}
+    No. & Provinsi & Jemaah Haji \\
+    1 & Aceh & 4593 \\
+    2 & Bali & 725 \\
+    3 & Banten & 10244 \\
+    4 & Bengkulu & 1685 \\
+    5 & DI Yogyakarta & 3306 \\
+    6 & DKI Jakarta & 7885 \\
+    7 & Gorontalo & 999 \\
+    8 & Jambi & 3051 \\
+    9 & Jawa Barat & 39753\TblrNote{b} \\
+    10 & Jawa Tengah & 31757 \\
+    11 & Jawa Timur & 36980 \\
+    12 & Kalimantan Barat & 2588 \\
+    13 & Kalimantan Selatan & 4040 \\
+    14 & Kalimantan Tengah & 1672 \\
+    15 & Kalimantan Timur & 2716 \\
+    16 & Kalimantan Utara & 436 \\
+    17 & Kepulauan Bangka Belitung & 1098 \\
+    18 & Kepulauan Riau & 1305 \\
+    19 & Lampung & 7152 \\
+    20 & Maluku & 1080 \\
+    21 & Maluku Utara & 1102 \\
+    22 & Nusa Tenggara Barat & 4750 \\
+    23 & Nusa Tenggara Timur & 689 \\
+    24 & Papua & 1070 \\
+    25 & Papua Barat & 739 \\
+    26 & Riau & 5252 \\
+    27 & Sulawesi Barat & 1508 \\
+    28 & Sulawesi Selatan & 7758 \\
+    29 & Sulawesi Tengah & 2055 \\
+    30 & Sulawesi Tenggara & 2098 \\
+    31 & Sulawesi Utara & 711 \\
+    32 & Sumatera Barat & 4780 \\
+    33 & Sumatera Selatan & 7205 \\
+    34 & Sumatera Utara & 8516 \\
+       & Indonesia & 211298 
+\end{longtblr}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/ee8e3a63-d9a0-4029-b404-4b72a2bd9207" />
+<img width="70%" src="https://github.com/user-attachments/assets/7ef93104-de6e-4c26-9a89-1d59f96fbe3e" />
+</p>
+
 #### Dengan Keterangan dan Sumber
+
+> **Format Umum untuk Karya Tulis Ilmiah**
+> ```tex
+> \begin{longtblr}[
+>         caption={ISI_KETERANGAN},
+>         label={KATA_TUNJUK},
+>         remark{Sumber}={SUMBER},
+>         ...
+>     ]{
+>         colspec={FORMAT_KOLOM},
+>         hline{1,2,Z}={solid},
+>         rowhead=1,
+>         ...
+>     }
+>     ... & ... \\
+>     ... & ... \\
+>     ... \\
+> \end{longtblr}
+> ```
+> 
+> Dalam `table`:
+> - Isilah `ISI_KETERANGAN` dengan keterangan yang sesuai dengan tabel sisipan Anda.
+> - Isilah `KATA_TUNJUK` dengan nama sebutan untuk referensi silang, biasanya diawali dengan `table:` seperti `table:nama`.
+> - Isilah `SUMBER` dengan sumber perolehan tabel.
+> 
+> Dalam `tblr`:
+> - `FORMAT_KOLOM` adalah format kolom tabelnya
+>   - `l` _Left aligned_
+>   - `c` _Center_
+>   - `r` _Right aligned_
+>   - `X` _Expandable_. Dapat melebar sendiri, _word-wrap_, serta memiliki argumen tambahan dengan `X[..., ..., ...]`, seperti:
+>     - `X[l]` _Expandable, left aligned_
+>     - `X[c]` _Expandable, center_
+>     - `X[r]` _Expandable, right aligned_
+>     - `X[j]` _Expandable, justified_
+>     - `X[5cm]` _Berlebar 5cm_
+> - `rowhead` adalah baris _header_. Pada contoh `rowhead=1`, ini artinya baris 1 akan menjadi _header_ yang muncul berulang-ulang setiap pemotongan tabel ke halaman baru.
+> - `SETELAN_LAIN` dapat diisi dengan beberapa setelan tabel tabularray
+> - Gunakan `&` untuk membuat kolom baru
+> - Gunakan `\\` untuk membuat baris baru
+> - Gunakan `\hline` di dalam isian untuk membuat garis horizontal di tabel
+> - Gunakan `|` di dalam `FORMAT_KOLOM` untuk membuat garis vertikal di tabel
+
+```tex
+Lihatlah \autoref{table:BPS-jemaah-haji}.
+
+\begin{longtblr}[
+    caption={Sepuluh Provinsi dengan Jumlah Jemaah Haji Terbanyak yang Diberangkatkan ke Tanah Suci Mekah (2024)},
+    label={table:BPS-jemaah-haji},
+    remark{Sumber}={\url{https://www.bps.go.id}},
+    note{b}={Jumlah jemaah haji terbanyak}
+]{colspec={c l l}, hline{1-2,Z}={solid}, rowhead=1}
+    No. & Provinsi & Jemaah Haji \\
+    1 & Aceh & 4593 \\
+    2 & Bali & 725 \\
+    3 & Banten & 10244 \\
+    4 & Bengkulu & 1685 \\
+    5 & DI Yogyakarta & 3306 \\
+    6 & DKI Jakarta & 7885 \\
+    7 & Gorontalo & 999 \\
+    8 & Jambi & 3051 \\
+    9 & Jawa Barat & 39753\TblrNote{b} \\
+    10 & Jawa Tengah & 31757 \\
+    11 & Jawa Timur & 36980 \\
+    12 & Kalimantan Barat & 2588 \\
+    13 & Kalimantan Selatan & 4040 \\
+    14 & Kalimantan Tengah & 1672 \\
+    15 & Kalimantan Timur & 2716 \\
+    16 & Kalimantan Utara & 436 \\
+    17 & Kepulauan Bangka Belitung & 1098 \\
+    18 & Kepulauan Riau & 1305 \\
+    19 & Lampung & 7152 \\
+    20 & Maluku & 1080 \\
+    21 & Maluku Utara & 1102 \\
+    22 & Nusa Tenggara Barat & 4750 \\
+    23 & Nusa Tenggara Timur & 689 \\
+    24 & Papua & 1070 \\
+    25 & Papua Barat & 739 \\
+    26 & Riau & 5252 \\
+    27 & Sulawesi Barat & 1508 \\
+    28 & Sulawesi Selatan & 7758 \\
+    29 & Sulawesi Tengah & 2055 \\
+    30 & Sulawesi Tenggara & 2098 \\
+    31 & Sulawesi Utara & 711 \\
+    32 & Sumatera Barat & 4780 \\
+    33 & Sumatera Selatan & 7205 \\
+    34 & Sumatera Utara & 8516 \\
+       & Indonesia & 211298 
+\end{longtblr}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/b318a83f-662f-40fc-801b-7792ab278715" />
+<img width="70%" src="https://github.com/user-attachments/assets/1bc31096-e196-4557-9d6d-14c26acf97f5" />
+</p>
+
+> [!CAUTION]
+> Dalam aturan penulisan karya tulis ilmiah, sumber tabel harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia data tabelnya di dalam daftar pustaka, kemudian referensikan silang di dalam `\tablesource` dengan perintah:
+> 
+> - `\citeA` untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
+> - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
+> - `\citeNP` untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024
+> 
+> **Contoh di `reference.bib`: Sumber Tabel dari Badan Pusat Statistik**
+> ```tex
+> @online{BPS-2025:jumlah-jemaah-24,
+>     author = {{Badan Pusat Statistik Indonesia}},
+>     year = 2025,
+>     month = {Januari},
+>     day = 14,
+>     title = {Jumlah Jemaah Haji yang Diberangkatkan ke Tanah Suci {M}ekah Menurut Provinsi, 2024},
+>     urldate = {Juli 31, 2025},
+>     url = {https://www.bps.go.id/id/statistics-table/3/ZVZwMGQySkRRbWx6WnpSVmMyRkVTa052WlRoUGR6MDkjMyMwMDAw/jumlah-jemaah-haji-yang-diberangkatkan-ke-tanah-suci-mekah-menurut-provinsi.html?year=2024}
+> } 
+> ```
+> 
+> **Contoh di Isian Dokumen**
+> ```tex
+> Lihatlah \autoref{table:BPS-jemaah-haji}.
+> 
+> \begin{longtblr}[
+>     caption={Sepuluh Provinsi dengan Jumlah Jemaah Haji Terbanyak yang Diberangkatkan ke Tanah Suci Mekah (2024)},
+>     label={table:BPS-jemaah-haji},
+>     remark{Sumber}={\citeNP{BPS-2025:jumlah-jemaah-24}}
+> ]{colspec={c l l}, hline{1-2,Z}={solid}, rowhead=1}
+>     No. & Provinsi & Jemaah Haji \\
+>     1 & Aceh & 4593 \\
+>     2 & Bali & 725 \\
+>     3 & Banten & 10244 \\
+>     4 & Bengkulu & 1685 \\
+>     5 & DI Yogyakarta & 3306 \\
+>     6 & DKI Jakarta & 7885 \\
+>     7 & Gorontalo & 999 \\
+>     8 & Jambi & 3051 \\
+>     9 & Jawa Barat & 39753 \\
+>     10 & Jawa Tengah & 31757 \\
+>     11 & Jawa Timur & 36980 \\
+>     12 & Kalimantan Barat & 2588 \\
+>     13 & Kalimantan Selatan & 4040 \\
+>     14 & Kalimantan Tengah & 1672 \\
+>     15 & Kalimantan Timur & 2716 \\
+>     16 & Kalimantan Utara & 436 \\
+>     17 & Kepulauan Bangka Belitung & 1098 \\
+>     18 & Kepulauan Riau & 1305 \\
+>     19 & Lampung & 7152 \\
+>     20 & Maluku & 1080 \\
+>     21 & Maluku Utara & 1102 \\
+>     22 & Nusa Tenggara Barat & 4750 \\
+>     23 & Nusa Tenggara Timur & 689 \\
+>     24 & Papua & 1070 \\
+>     25 & Papua Barat & 739 \\
+>     26 & Riau & 5252 \\
+>     27 & Sulawesi Barat & 1508 \\
+>     28 & Sulawesi Selatan & 7758 \\
+>     29 & Sulawesi Tengah & 2055 \\
+>     30 & Sulawesi Tenggara & 2098 \\
+>     31 & Sulawesi Utara & 711 \\
+>     32 & Sumatera Barat & 4780 \\
+>     33 & Sumatera Selatan & 7205 \\
+>     34 & Sumatera Utara & 8516 \\
+>     & Indonesia & 211298 
+> \end{longtblr}
+> ```
+> 
+> <p align="center">
+> <img width="70%" src="https://github.com/user-attachments/assets/3301c41c-ba30-45e2-ac90-16c0d35c9517" />
+> <img width="70%" src="https://github.com/user-attachments/assets/32e7515d-5a92-4a17-a5b8-6fc57a60ffbc" />
+> </p>
