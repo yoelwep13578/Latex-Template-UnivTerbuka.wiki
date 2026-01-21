@@ -218,7 +218,7 @@ data:    Mon, 27 Aug 2012 00:33:00 GMT two
 </p>
 
 > [!CAUTION]
-> Dalam aturan penulisan karya tulis ilmiah, sumber kode harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia gambar di dalam daftar pustaka, kemudian referensikan silang di dalam `\lstsource` dengan perintah:
+> Dalam aturan penulisan karya tulis ilmiah, sumber kode harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia kode di dalam daftar pustaka, kemudian referensikan silang di dalam `\lstsource` dengan perintah:
 > 
 > - `\citeA` untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
 > - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
@@ -260,9 +260,172 @@ data:    Mon, 27 Aug 2012 00:33:00 GMT two
 > <img width="70%" src="https://github.com/user-attachments/assets/2f511b1f-29fa-44d8-9ff9-a166381dd238" />
 > </p>
 
-
 ### _Syntax-Highlighted_ Berdasarkan Bahasa Kode: Tanpa Keterangan
+
+> **Format**
+> ```tex
+> \begin{lstlisting}[language=BAHASA_PROGRAM]
+> ...
+> \end{lstlisting}
+> ```
+> 
+> - Isilah `BAHASA_PROGRAM` dengan bahasa program yang sesuai dengan kode Anda.
+> 
+> `TAB` atau `SPACE` akan ikut terbaca sebagai bagian dari kode. Anda perlu menggeser kodenya ke paling kiri, bahkan jika _environment_ `lstlisting` sedang ber-_indent_ jauh.
+> 
+> ```tex
+>         \begin{lstlisting}
+> ...
+>         \end{lstlisting}
+> ```
+
+```tex
+Lihatlah kode di bawah ini.
+
+\begin{lstlisting}[language=Python]
+import pandas as pd
+
+def hitung_rata_rata(file_csv):
+    df = pd.read_csv(file_csv)
+    rata_rata = df['nilai'].mean()
+    if rata_rata > 75:
+        return f"Lulus dengan nilai {rata_rata}"
+    else:
+        return "Remedial"
+
+print(hitung_rata_rata('data_mahasiswa.csv'))
+\end{lstlisting}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/20e20601-7041-406d-9eb7-95d7c0ad7044" />
+</p>
 
 ### _Syntax-Highlighted_ Berdasarkan Bahasa Kode: Dengan Keterangan
 
+> **Format**
+> ```tex
+> \begin{lstlisting}[language=BAHASA_PROGRAM, caption={ISI_KETERANGAN}, label={KATA_TUNJUK}]
+> ...
+> \end{lstlisting}
+> ```
+> - Isilah `BAHASA_PROGRAM` dengan bahasa program yang sesuai dengan kode Anda.
+> - Isilah `ISI_KETERANGAN` dengan keterangan kode.
+> - Isilah `KATA_TUNJUK` dengan nama untuk direferensikan silang. Biasanya diawali dengan `code:` seperti `code:nama`
+> 
+> `TAB` atau `SPACE` akan ikut terbaca sebagai bagian dari kode. Anda perlu menggeser kodenya ke paling kiri, bahkan jika _environment_ `lstlisting` sedang ber-_indent_ jauh.
+> ```tex
+>         \begin{lstlisting}
+> ...
+>         \end{lstlisting}
+> ```
+
+```tex
+Lihatlah \autoref{code:struktur-percabangan}.
+
+\begin{lstlisting}[language=C++, caption={Implementasi Struktur Percabangan C++}, label={code:struktur-percabangan}]
+#include <iostream>
+using namespace std;
+
+int main() {
+    int angka;
+    cout << "Masukkan angka: ";
+    cin >> angka;
+
+    if (angka % 2 == 0) {
+        cout << "Angka genap" << endl;
+    } else {
+        cout << "Angka ganjil" << endl;
+    }
+    return 0;
+}
+\end{lstlisting}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/7c5d3454-318b-4a7c-8c5c-00c39db9de28" />
+</p>
+
 ### _Syntax-Highlighted_ Berdasarkan Bahasa Kode: Dengan Keterangan dan Sumber
+
+> **Format**
+> ```tex
+> \begin{lstlisting}[language=BAHASA_PROGRAM, caption={ISI_KETERANGAN}, label={KATA_TUNJUK}]
+> ...
+> \end{lstlisting}
+> \lstsource{SUMBER}
+> ```
+> - Isilah `BAHASA_PROGRAM` dengan bahasa program yang sesuai dengan kode Anda.
+> - Isilah `ISI_KETERANGAN` dengan keterangan kode.
+> - Isilah `KATA_TUNJUK` dengan nama untuk direferensikan silang. Biasanya diawali dengan `code:` seperti `code:nama`
+> - Isilah `SUMBER` dengan sumber perolehan kodenya.
+> 
+> `TAB` atau `SPACE` akan ikut terbaca sebagai bagian dari kode. Anda perlu menggeser kodenya ke paling kiri, bahkan jika _environment_ `lstlisting` sedang ber-_indent_ jauh.
+> ```tex
+>         \begin{lstlisting}
+> ...
+>         \end{lstlisting}
+> ```
+
+```tex
+Lihatlah \autoref{code:baca-temperatur}.
+
+\begin{lstlisting}[language=sh, caption={Pembacaan Data Temperatur CPU}, label={code:baca-temperatur}]
+# Function to get temperature for target
+get_temp() {
+  if [[ "$target" == "allCPU" ]]; then
+    sensors | grep -i 'Package id 0' | awk '{gsub(/\+/, "", $4); printf "%d", $4}'
+  elif [[ "$target" == "overall" ]]; then
+    sensors acpitz-acpi-0 | awk -F'[+:]' '/temp1/ {print $3}' | awk '{printf "%d", $1}'
+  else
+    sensors | grep -i "Core $target" | awk '{gsub(/\+/, "", $3); printf "%d", $3}'
+  fi
+}
+\end{lstlisting}
+\lstsource{\url{https://github.com/yoelwep13578/Resource-Viewer-Plasma-Widget}}
+```
+
+<p align="center">
+<img width="70%" src="https://github.com/user-attachments/assets/69166f1c-8663-4d71-9b33-f5c6789b92de" />
+</p>
+
+> [!CAUTION]
+> Dalam aturan penulisan karya tulis ilmiah, sumber kode harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia kode di dalam daftar pustaka, kemudian referensikan silang di dalam `\lstsource` dengan perintah:
+> 
+> - `\citeA` untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
+> - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
+> - `\citeNP` untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024
+> 
+> **Contoh di `reference.bib`: Sumber Kode dari GitHub**
+> ```tex
+> @online{yoeru-2024:resource-viewer,
+>     author = {Yoeru},
+>     year = 2024,
+>     title = {{Resource-Viewer-Plasma-Widget}},
+>     publisher = {GitHub},
+>     url = {https://github.com/yoelwep13578/Resource-Viewer-Plasma-Widget}
+> }
+> ```
+> 
+> **Contoh di Isian Dokumen**
+> ```tex
+> Lihatlah \autoref{code:baca-temperatur}.
+> 
+> \begin{lstlisting}[language=sh, caption={Pembacaan Data Temperatur CPU}, label={code:baca-temperatur}]
+> # Function to get temperature for target
+> get_temp() {
+>   if [[ "$target" == "allCPU" ]]; then
+>     sensors | grep -i 'Package id 0' | awk '{gsub(/\+/, "", $4); printf "%d", $4}'
+>   elif [[ "$target" == "overall" ]]; then
+>     sensors acpitz-acpi-0 | awk -F'[+:]' '/temp1/ {print $3}' | awk '{printf "%d", $1}'
+>   else
+>     sensors | grep -i "Core $target" | awk '{gsub(/\+/, "", $3); printf "%d", $3}'
+>   fi
+> }
+> \end{lstlisting}
+> \lstsource{\citeNP{yoeru-2024:resource-viewer}}
+> ```
+> 
+> <p align="center">
+> <img width="70%" src="https://github.com/user-attachments/assets/653985b2-93d5-4baa-9d7b-b2a7703b78a3" />
+> </p>
