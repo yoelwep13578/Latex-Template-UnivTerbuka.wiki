@@ -49,7 +49,7 @@ Dalam pengelolaan Docker, terkadang kita perlu membersihkan semua sumber daya ya
 ## _Inline_: _Markdown's Style_
 
 > [!CAUTION]
-> `\verbinlinesnippet` dan `\lstinlinesnippet` tidak mendukung _word-wrap_. Jadi, perhatikan panjang baris perintah yang Anda masukkan dengan hasil yang tampil di PDF kompilasi LaTeX supaya baris perintah tidak menembus margin kertas.
+> `\verbinlinesnippet` dan `\inlinesnippet` tidak mendukung _word-wrap_. Jadi, perhatikan panjang baris perintah yang Anda masukkan dengan hasil yang tampil di PDF kompilasi LaTeX supaya baris perintah tidak menembus margin kertas.
 
 Istilah sistem dan baris perintah yang ditampilkan akan di-_highlight_ sehingga tampilannya seolah-olah mirip _markdown_ `seperti teks ini`. Untuk memakainya, gunakan perintah `\verbinlinesnippet` atau `\inlinesnippet`.
 
@@ -103,7 +103,7 @@ total 8.0K
 <img width="70%" src="https://github.com/user-attachments/assets/a22c3dab-edfb-4bba-9f74-2d74c6885b32" />
 </p>
 
-## _Code Block Listings_
+## _Code Block Listings_ ![listings](https://img.shields.io/badge/listings-package?style=flat-square&logo=hackthebox&logoColor=white&color=darkslatewhite)
 
 _Listings_ memiliki fitur yang lebih profesional seperti bingkai, nomor baris, dan pewarnaan sintaks kode.
 
