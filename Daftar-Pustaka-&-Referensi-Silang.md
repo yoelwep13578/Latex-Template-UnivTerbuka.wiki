@@ -590,14 +590,14 @@ Artikel ilmiah yang telah terbit di dalam jurnal menggunakan _entry_ `@article`.
 
 ```bibtex
 @article{fitriani-2024:pelatihan-latex,
-    author = {Fitriani and Ahmad Faisol and Aang Nuryaman and Dian Kurniasari and Bernadhita Herindri Samodera Utami},
-    year = 2024,
-    title = {Pelatihan {LaTeX} Menggunakan {O}verleaf untuk Meningkatkan Kemampuan Penulisan Karya Ilmiah bagi Dosen di {P}ringsewu},
+    author  = {Fitriani and Ahmad Faisol and Aang Nuryaman and Dian Kurniasari and Bernadhita Herindri Samodera Utami},
+    year    = 2024,
+    title   = {Pelatihan {LaTeX} Menggunakan {O}verleaf untuk Meningkatkan Kemampuan Penulisan Karya Ilmiah bagi Dosen di {P}ringsewu},
     journal = {Jurnal Pengabdian Kepada Masyarakat TABIKPUN},
-    volume = 5,
-    number = 3,
-    pages = {251--258},
-    doi = {10.23960/jpkmt.v5i3.184}
+    volume  = 5,
+    number  = 3,
+    pages   = {251--258},
+    doi     = {10.23960/jpkmt.v5i3.184}
 }
 ```
 
@@ -607,16 +607,155 @@ Artikel ilmiah yang telah terbit di dalam jurnal menggunakan _entry_ `@article`.
 
 Format pedoman UT tidak bertentangan dengan format LaTeX/BibTeX di atas. Anda dapat menggunakannya sesuai dengan inforamsi yang perlu saja, misalnya `author`, `year`, `title`, `journal`, `volume`, `number`, `pages`, dan `doi`.
 
+### Majalah
 
-### Situs Berita _Online_
+Majalah masih termasuk dalam kategori artikel. Anda dapat menggunakan _entry_ `@article` dengan format yang masih sama seperti sebelumnya, dengan tambahan informasi `month` dan `day` sebagai pelengkap. Format penulisan daftar pustaka dari pedoman UT tidak bertentangan dengan format LaTeX/BibTeX.
+
+```bibtex
+@article{risalah2025:pajak-sengsara,
+    author  = {Jeje Zaenudin},
+    year    = 2025,
+    month   = {September},
+    day     = 1,
+    title   = {{Pajak Negara Bikin Rakyat Sengsara}},
+    journal = {Risalah},
+    volume  = {63},
+    pages   = {45--61}
+}
+```
+
+> Zaenudin, J. (2025, September 1). Pajak Negara Bikin Rakyat Sengsara. _Risalah, 63_, 45–61.
+
+### Berita atau Koran
+
+Berita atau koran masih termasuk dalam kategori artikel. Anda dapat menggunakan _entry_ `@article` dengan format yang masih sama seperti sebelumnya, dengan tambahan informasi `month`, `day`, `urldate`, dan `url` sebagai pelengkap. Format penulisan daftar pustaka dari pedoman UT tidak bertentangan dengan format LaTeX/BibTeX.
+
+```bibtex
+@article{stevanus2005:pemulihan-pendidikan,
+    author  = {S. Stevanus},
+    year    = 2005,
+    month   = {January},
+    day     = 8,
+    title   = {Pemulihan Pendidikan Mulai dengan Penanganan Psikologis},
+    journal = {Kompas}
+}
+```
+
+> Stevanus, S. (2005, January 8). Pemulihan pendidikan mulai dengan penanganan psikologis. _Kompas_.
+
+```bibtex
+@article{stevanus2005:pemulihan-pendidikan,
+    author  = {S. Stevanus},
+    year    = 2005,
+    month   = {Januari},
+    day     = 8,
+    title   = {Pemulihan Pendidikan Mulai dengan Penanganan Psikologis},
+    journal = {Kompas}
+}
+```
+
+> Stevanus, S. (2005, Januari 8). Pemulihan pendidikan mulai dengan penanganan psikologis. _Kompas_.
+
+### Tesis Magister yang Tidak Dipublikasikan
+
+Tesis magister menggunakan _entry_ `@mastersthesis`.
+
+> [!NOTE]
+> Sebuah tesis, disertasi, atau skripsi dianggap tidak diterbitkan jika karya tersebut hanya tersedia di perpustakaan universitas atau repositori institusi tanpa melalui proses publikasi oleh penerbit komersial atau pers universitas formal.
+> 
+> **Ciri Utama**: Tersedia di repositori kampus (seperti e-prints), namun tidak memiliki nomor ISBN atau tidak dipasarkan secara luas oleh penerbit buku. Meskipun PDF-nya bisa diakses secara _online_, statusnya tetap _unpublished_ karena akses tersebut hanyalah bentuk arsip digital internal kampus.
+> 
+> Sedangkan tesis yang diterbitkan telah melalui proses penyuntingan dan diterbitkan sebagai buku oleh penerbit resmi (_publisher_) atau diterbitkan dalam seri monograf ilmiah yang memiliki jangkauan distribusi luas.
+> 
+> **Ciri Utama**: Memiliki ISBN, diterbitkan oleh perusahaan seperti Springer, Elsevier, atau Press Universitas tertentu, dan biasanya tersedia di toko buku atau pangkalan data. Bentuknya mungkin telah berubah menjadi artikel atau buku.
+
+Format dari pedoman UT tidak bertentangan dengan format LaTeX/BibTeX.
+
+```bibtex
+@mastersthesis{sitinjak2006:analisis-saham,
+    author = {Mula Pandapotan Sitinjak},
+    year   = 2006,
+    title  = {Analisis Faktor yang Memengaruhi Harga Saham Industri Perbankan di {B}ursa {E}fek {J}akarta},
+    school = {Universitas Terbuka}
+}
+```
+
+> Sitinjak, M. P. (2006). _Analisis faktor yang memengaruhi harga saham industri perbankan
+di Bursa Efek Jakarta_ (Tesis magister tidak diterbitkan). Universitas Terbuka.
+
+> Sitinjak, M. P. (2006). _Analisis faktor yang memengaruhi harga saham industri perbankan
+di Bursa Efek Jakarta_ (Unpublished master's thesis). Universitas Terbuka.
+
+
+### Disertasi Doktor yang Tidak Dipublikasikan
+
+Disertasi doktor menggunakan _entry_ `@phdthesis`.
+
+> [!NOTE]
+> Sebuah tesis, disertasi, atau skripsi dianggap tidak diterbitkan jika karya tersebut hanya tersedia di perpustakaan universitas atau repositori institusi tanpa melalui proses publikasi oleh penerbit komersial atau pers universitas formal.
+> 
+> **Ciri Utama**: Tersedia di repositori kampus (seperti e-prints), namun tidak memiliki nomor ISBN atau tidak dipasarkan secara luas oleh penerbit buku. Meskipun PDF-nya bisa diakses secara _online_, statusnya tetap _unpublished_ karena akses tersebut hanyalah bentuk arsip digital internal kampus.
+> 
+> Sedangkan tesis yang diterbitkan telah melalui proses penyuntingan dan diterbitkan sebagai buku oleh penerbit resmi (_publisher_) atau diterbitkan dalam seri monograf ilmiah yang memiliki jangkauan distribusi luas.
+> 
+> **Ciri Utama**: Memiliki ISBN, diterbitkan oleh perusahaan seperti Springer, Elsevier, atau Press Universitas tertentu, dan biasanya tersedia di toko buku atau pangkalan data. Bentuknya mungkin telah berubah menjadi artikel atau buku.
+
+Format dari pedoman UT tidak bertentangan dengan format LaTeX/BibTeX.
+
+```bibtex
+@phdthesis{rosana-2025:restorasi-lahan-gambut,
+    author = {Elly Rosana and Pudji Muljono and Djuara P. Lubis and Anna Fatchiya},
+    year   = 2025,
+    title  = {Proses Dialog dan Aksi Kolektif dalam Kegiatan Restorasi Lahan Gambut di {S}umatera {S}elatan},
+    school = {Institut Pertanian Bogor}
+}
+```
+
+> Rosana, E., Muljono, P., Lubis, D. P., & Fatchiya, A. (2025). _Proses dialog dan aksi kolektif dalam kegiatan restorasi lahan gambut di Sumatera Selatan_ (Unpublished doctoral dissertation). Institut Pertanian Bogor.
+
+> Rosana, E., Muljono, P., Lubis, D. P., & Fatchiya, A. (2025). P_roses dialog dan aksi kolektif dalam kegiatan restorasi lahan gambut di Sumatera Selatan_ (Disertasi doktor tidak diterbitkan). Institut Pertanian Bogor.
+
+
+### Skripsi, Makalah, atau Tugas Akhir Sarjana yang Tidak Dipublikasikan
+
+Skripsi, makalah, atau tugas akhir sarjana umumnya tetap disebut sebagai _bachelor's thesis_ dalam bahasa Inggris. _Entry_ yang digunakan adalah `@mastersthesis`, namun harus menambahkan _field_ `type`.
+
+- Dalam bahasa Inggris, keterangan yang ditulis adalah `type={Unpublished bachelor's thesis}` untuk sarjana, `type={Unpublished diploma thesis}` untuk diploma.
+
+- Dalam bahasa Indonesia:
+
+  - Skripsi dapat diberi keterangan seperti `type={Skripsi tidak diterbitkan}`, `type={Skripsi sarjana tidak diterbitkan}`, `type={Skripsi diploma tidak diterbitkan}`, `type={Skripsi sarjana terapan tidak diterbitkan}`, atau lainnya.
+  - Tugas Akhir dapat diberi keterangan seperti `type={Tugas akhir tidak diterbitkan}`, `type={Tugas akhir sarjana tidak diterbitkan}`, `type={Tugas akhir diploma tidak diterbitkan}`, `type={Tugas akhir sarjana terapan tidak diterbitkan}`, atau lainnya.
+  - Nama penugasan akhir lainnya cukup disesuaikan seperti contoh sebelumnya.
+
+```bibtex
+@mastersthesis{dwipayana2017:parkir,
+    author = {I Made Murti Wangsa Dwipayana},
+    type = {Unpublished bachelor's thesis},
+    year = 2017,
+    title = {Analisis Karakteristik dan Kebutuhan Parkir di Kawasan Pariwisata {ITDC} {N}usa {D}ua},
+    school = {Universitas Udayana}
+}
+```
+
+> Dwipayana, I. M. M. W. (2017). _Analisis karakteristik dan kebutuhan parkir di kawasan pari-
+wisata ITDC Nusa Dua_ (Unpublished bachelor’s thesis). Universitas Udayana.
+
+```bibtex
+@mastersthesis{dwipayana2017:parkir,
+    author = {I Made Murti Wangsa Dwipayana},
+    type = {Skripsi sarjana tidak diterbitkan},
+    year = 2017,
+    title = {Analisis Karakteristik dan Kebutuhan Parkir di Kawasan Pariwisata {ITDC} {N}usa {D}ua},
+    school = {Universitas Udayana}
+}
+```
+
+> Dwipayana, I. M. M. W. (2017). _Analisis karakteristik dan kebutuhan parkir di kawasan pari-
+wisata ITDC Nusa Dua_ (Skripsi sarjana tidak diterbitkan). Universitas Udayana.
+
 
 ### Situs Web _Online_
-
-### Disertasi Doktor
-
-### Tesis Magister
-
-### Skripsi, Makalah, atau Tugas Akhir Sarjana
 
 
 
