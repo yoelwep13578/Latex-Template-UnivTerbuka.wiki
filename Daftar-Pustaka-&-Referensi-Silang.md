@@ -23,13 +23,321 @@ Atau
 - `FIELD` umumnya diisi dengan `author`, `year`, `title`, dll.
 - `ISIAN_FIELD` diisi sesuai _field_ yang berkenaan. Tanda pembatasnya dapat menggunakan `{}` atau `""`.
 
+## _Entry_
+
+Diperoleh dari https://www.bibtex.com/e/entry-types/, _entry_ jenis pustaka BibTeX yang tersedia di antaranya:
+
+### `@article`
+  
+Sebuah artikel dari jurnal, majalah, koran, atau terbitan berkala.
+
+**Wajib Ada**: `author`, `title`, `journal`, `year`
+
+**Opsional**: `volume`, `number`, `pages`, `month`, `doi`, `url`, `urldate`
+
+```bibtex
+@article{CitekeyArticle,
+  author   = "P. J. Cohen",
+  title    = "The independence of the continuum hypothesis",
+  journal  = "Proceedings of the National Academy of Sciences",
+  year     = 1963,
+  volume   = "50",
+  number   = "6",
+  pages    = "1143--1148",
+}
+```
+
+> Cohen, P. J. (1963). The independence of the continuum hypothesis. _Proceedings of the National Academy of Sciences, 50_(6), 1143–1148.
+
+### `@book`
+  
+Sebuah buku yang penerbitnya dapat diidentifikasi.
+
+**Wajib ada**: `author`/`editor`, `title`, `publisher`, `year`
+
+**Opsional**: `volume`, `series`, `address`, `edition`, `isbn`, `urldate`, `url`
+
+```bibtex
+@book{CitekeyBook,
+  author    = "Leonard Susskind and George Hrabovsky",
+  title     = "Classical mechanics: the theoretical minimum",
+  publisher = "Penguin Random House",
+  address   = "New York, NY",
+  year      = 2014
+}
+```
+
+> Susskind, L., & Hrabovsky, G. (2014). _Classical mechanics: the theoretical minimum_. New York, NY: Penguin Random House.
+
+### `@booklet`
+
+Sebuah karya cetak yang dijilid, tetapi tidak memiliki penerbit atau lembaga pendukung yang dapat diidentifikasi.
+
+**Wajib Ada**: `title`
+
+**Opsional**: `author`, `howpublished`, `address`, `month`, `year`, `note`
+
+```bibtex
+@booklet{CitekeyBooklet,
+  title        = "Canoe tours in {S}weden",
+  author       = "Maria Swetla", 
+  howpublished = "Distributed at the Stockholm Tourist Office",
+  month        = jul,
+  year         = 2015
+}
+```
+
+> Swetla, M. (2015). _Canoe tours in Sweden_.
+
+### `@inbook`
+  
+Sebuah bagian, seperti bab, atau rentang halaman dalam buku.
+
+**Wajib Ada**: `author`/`editor`, `title`, `chapter`/`pages`, `publisher`, `year`
+
+**Opsional**: `volume`, `series`, `address`, `edition`, `month`
+
+```bibtex
+@inbook{CitekeyInbook,
+  author    = "Lisa A. Urry and Michael L. Cain and Steven A. Wasserman and Peter V. Minorsky and Jane B. Reece",
+  title     = "Photosynthesis",
+  booktitle = "Campbell Biology",
+  year      = "2016",
+  publisher = "Pearson",
+  address   = "New York, NY",
+  pages     = "187--221"
+}
+```
+
+> Urry, L. A., Cain, M. L., Wasserman, S. A., Minorsky, P. V., & Reece, J. B. (2016). Photosynthesis. In _Campbell Biology_ (pp. 187–221). New York, NY: Pearson.
+
+### `@incollection`
+
+Bagian berjudul dalam sebuah buku. Misalnya, cerita pendek dalam kumpulan cerita pendek yang membentuk buku tersebut.
+
+**Wajib Ada**: `author`, `title`, `booktitle`, `publisher`, `year`
+
+**Opsional**: `editor`, `volume`, `series`, `type`, `chapter`, `pages`, `address`, `edition`
+
+```bibtex
+@incollection{CitekeyIncollection,
+  author    = "Shapiro, Howard M.",
+  editor    = "Hawley, Teresa S. and Hawley, Robert G.",
+  title     = "Flow Cytometry: The Glass Is Half Full",
+  booktitle = "Flow Cytometry Protocols",
+  year      = 2018,
+  publisher = "Springer",
+  address   = "New York, NY",
+  pages     = "1--10"
+}
+```
+
+> Shapiro, H. M. (2018). Flow Cytometry: The Glass Is Half Full. In T. S. Hawley & R. G. Hawley (Eds), _Flow Cytometry Protocols_ (pp. 1–10). New York, NY: Springer.
+
+### `@proceedings`
+
+Prosiding konferensi.
+
+**Wajib Ada**: `title`, `year`
+
+**Opsional**: `editor`, `volume`, `series`, `address`, `month`, `publisher`, `organization`
+
+```bibtex
+@proceedings{CitekeyProceedings,
+  editor    = "Susan Stepney and Sergey Verlan",
+  title     = "Proceedings of the 17th International Conference on Computation and Natural Computation, Fontainebleau, France",
+  series    = "Lecture Notes in Computer Science",
+  volume    = "10867",
+  publisher = "Springer",
+  address   = "Cham, Switzerland",
+  year      = 2018
+}
+```
+
+> Stepney, S., & Verlan, S. (Eds). (2018). _Proceedings of the 17th International Conference on Computation and Natural Computation, Fontainebleau, France_. Cham, Switzerland: Springer.
+
+### `@conference` / `@inproceedings`
+
+  Artikel yang telah dimasukkan ke dalam prosiding konferensi dan diterbitkan dalam prosiding konferensi. Istilah “konferensi” dan “inproceedings” sama. `@conference` bisa dipakai agar tetap kompatibel dengan Scribe.
+
+**Wajib Ada**: `author`, `title`, `booktitle`, `year`
+
+**Opsional**: `editor`, `volume`, `series`, `pages`, `address`, `month`, `organization`, `publisher`
+
+```bibtex
+@inproceedings{CitekeyInproceedings,
+  author    = "Holleis, Paul and Wagner, Matthias and Koolwaaij, Johan",
+  title     = "Studying mobile context-aware social services in the wild",
+  booktitle = "Proc. of the 6th Nordic Conf. on Human-Computer Interaction",
+  series    = "NordiCHI",
+  year      = 2010,
+  pages     = "207--216",
+  publisher = "ACM",
+  address   = "New York, NY"
+}
+```
+
+> Holleis, P., Wagner, M., & Koolwaaij, J. (2010). Studying mobile context-aware social services in the wild. _Proc. of the 6th Nordic Conf. on Human-Computer Interaction_, 207–216. New York, NY: ACM.
+
+### `@manual`
+
+Panduan untuk mesin atau perangkat lunak, seperti yang disertakan saat pembelian untuk menjelaskan cara pengoperasian kepada pemilik baru.
+
+**Wajib Ada``: `title`
+
+**Opsional**: `author`, `organization`, `address`, `edition`, `month`, `year`, `note`
+
+```bibtex
+@manual{CitekeyManual,
+  title        = "{R}: A Language and Environment for Statistical Computing",
+  author       = "{R Core Team}",
+  organization = "R Foundation for Statistical Computing",
+  address      = "Vienna, Austria",
+  year         = 2018
+}
+```
+
+> R Core Team. (2018). _R: A Language and Environment for Statistical Computing_. Vienna, Austria: R Foundation for Statistical Computing.
+
+### `@techreport`
+
+Laporan yang diterbitkan oleh institusi, seperti laporan dari sekolah, organisasi pemerintah, organisasi, atau perusahaan. _Tech report_ juga sering digunakan untuk _white paper_ dan _working paper_.
+
+**Wajib Ada**: `author`, `title`, `institution`, `year`
+
+**Opsional**: `type` (misal: “Skripsi”, “Tugas Akhir”, “Laporan Praktik”), `number`, `address`, `month`, `note`
+
+```bibtex
+@techreport{CitekeyTechreport,
+  title       = "{W}asatch {S}olar {P}roject Final Report",
+  author      = "Bennett, Vicki and Bowman, Kate and Wright, Sarah",
+  institution = "Salt Lake City Corporation",
+  address     = "Salt Lake City, UT",
+  number      = "DOE-SLC-6903-1",
+  year        = 2018,
+  month       = sep
+}
+```
+
+> Bennett, V., Bowman, K., & Wright, S. (2018). _Wasatch Solar Project Final Report_. Salt Lake City, UT: Salt Lake City Corporation.
+
+### `@mastersthesis`
+
+Tesis atau karya tulis yang ditulis untuk gelar Magister (_Master_).
+
+**Wajib Ada**: `author`, `title`, `school`, `year`
+
+**Opsional**: `type`, `address`, `month`, `note`
+
+```bibtex
+@mastersthesis{CitekeyMastersthesis,
+  author  = "Jian Tang",
+  title   = "Spin structure of the nucleon in the asymptotic limit",
+  school  = "Massachusetts Institute of Technology",
+  year    = 1996,
+  address = "Cambridge, MA",
+  month   = sep
+}
+```
+
+> Tang, J. (1996). _Spin structure of the nucleon in the asymptotic limit_ (Master’s thesis). Massachusetts Institute of Technology, Cambridge, MA.
+
+### `@phdthesis`
+
+Tesis atau karya tulis yang ditulis untuk gelar PhD maupun Doktor.
+
+**Wajib Ada**: `author`, `title`, `school`, `year`
+
+**Opsional**: `type`, `address`, `month`, `note`
+
+```bibtex
+@phdthesis{CitekeyPhdthesis,
+  author  = "Rempel, Robert Charles",
+  title   = "Relaxation Effects for Coupled Nuclear Spins",
+  school  = "Stanford University",
+  address = "Stanford, CA",
+  year    = 1956,
+  month   = jun
+}
+```
+
+> Rempel, R. C. (1956). _Relaxation Effects for Coupled Nuclear Spins_ (Doctoral dissertation). Stanford University, Stanford, CA.
+
+### `@misc`
+
+Digunakan jika _entry_ lain tidak sesuai dengan sumber. Biasanya digunakan untuk mengutip halaman _web_, tetapi bisa dipakai untuk apa saja, mulai dari _slide_ presentasi hingga catatan pribadi.
+
+```bibtex
+@misc{CitekeyMisc,
+  title        = "Pluto: The 'Other' Red Planet",
+  author       = "{NASA}",
+  url          = "https://www.nasa.gov/nh/pluto-the-other-red-planet",
+  year         = 2015,
+  urldate      = "December 6, 2018"
+}
+```
+
+> NASA. (2015). _Pluto: The ‘Other’ Red Planet_. Retrieved December 6, 2018, from https://www.nasa.gov/nh/pluto-the-other-red-planet
+
+### `@unpublished`
+
+Dokumen yang belum diterbitkan secara resmi, seperti draf makalah atau naskah yang sedang disiapkan.
+
+**Wajib Ada**: `author`, `title`, `note`
+
+**Opsional**: `month`, `year`
+
+```bibtex
+@unpublished{CitekeyUnpublished,
+  author = "Mohinder Suresh",
+  title  = "Evolution: a revised theory",
+  year   = 2006
+}
+```
+
+> Suresh, M. (2006). _Evolution: a revised theory_.
+
+## _Field_
+
+| Field          | Kewajiban   | Keterangan                                     |
+| -------------- | ----------- | ---------------------------------------------- |
+| `author`       | Wajib Ada   | Orang/pihak yang menulis karya.                |
+| `editor`       | Wajib Ada   | Orang/pihak yang menyunting (edit) karya.      |
+| `title`        | Wajib Ada   | Nama/judul karya tulisan.                      |
+| `year`         | Wajib Ada   | Tahun terbit.                                  |
+| `booktitle`    | Opsional    | Nama/judul buku yang menyimpan karya tulis ini |
+| `type`         | Opsional    | Jenis karya (untuk pilihan jenis tesis).       |
+| `publisher`    | Opsional    | Penerbit.                                      |
+| `address`      | Opsional    | Alamat penerbit.                               |
+| `organization` | Opsional    | Organisasi.                                    |
+| `school`       | Opsional    | Sekolah/kampus.                                |
+| `volume`       | Opsional    | Volume/seri/jilid.                             |
+| `number`       | Opsional    | Nomor setelah keterangan volume/seri/jilid.    |
+| `pages`        | Opsional    | Nomor halaman/rentang halaman.                 |
+| `series`       | Opsional    | Nama seri/kumpulan karya tulis                 |
+| `edition`      | Opsional    | Edisi karya tulis                              |
+| `month`        | Opsional    | Bulan terbit.                                  |
+| `day`          | Opsional    | Hari (tanggal) terbit.                         |
+| `note`         | Opsional    | Informasi tambahan.                            |
+| `howpublished` | Opsional    | Cara karya tulis dipublikasikan                |
+| `doi`          | Non-standar | _Digital Object Identifier_ (DOI).             |
+| `issn`         | Non-standar | _International Standard Serial Number_ (ISSN). |
+| `isbn`         | Non-standar | _International Standard Book Number_ (ISBN).   |
+| `urldate`      | Non-standar | Tanggal akses.                                 |
+| `url`          | Non-standar | _Link_ URL.                                    |
+
 ## Contoh Isian _Field_
 
-Sebagian besar _field_ dapat diisi dengan teks biasa. Contoh yang dibahas di bawah ini hanyalah _field_ yang dapat mengubah tampilan teks, seperti penukaran posisi nama lengkap atau standar APA otomatis yang membuat judulnya menjadi _sentence case_.
+Sebagian besar _field_ dapat diisi dengan teks biasa. Contoh yang dibahas di bawah ini hanyalah _field_ yang:
+- dapat mengubah tampilan teks, seperti penukaran posisi nama lengkap atau standar APA otomatis yang membuat judulnya menjadi _sentence case_.
+- perlu ditulis dengan format yang sesuai.
 
 ### _Author_
 
 Nama lengkap penulis dalam APA biasanya diawali dengan nama belakang, lalu singkatan dari bagian nama depan ke bagian nama belakang.
+
+> [!CAUTION]
+> Jangan masukkan gelar (S.Pd., M.Sc., dsb.) ke dalam field `author`. Cukup nama asli saja.
 
 Untuk penulis satu orang, Anda cukup tuliskan nama lengkapnya seperti biasa.
 
@@ -86,7 +394,7 @@ month={Februari}
 
 Hari (tanggal) terbit dapat ditulis seperti `day={12}`, namum lebih disarankan untuk ditulis seperti `day=12`.
 
-### _Title_
+### _Title_ dan _BookTitle_
 
 Judul dalam APA biasanya akan tampil dengan _sentence case_ (huruf kapital hanya di awal kalimat).
 
@@ -208,34 +516,15 @@ Buku menggunakan _entry_ `@book`. Anda dapat menggunakan `@book` untuk setiap ka
 
 #### Format Sesuai LaTeX/BibTeX: _Field_ yang Tersedia
 
-| Field       | Kewajiban   | Keterangan                                   |
-| ----------- | ----------- | -------------------------------------------- |
-| `author`    | Wajib Ada   | Orang/pihak yang menulis buku.               |
-| `editor`    | Wajib Ada   | Orang/pihak yang menyunting (edit) buku.     |
-| `title`     | Wajib Ada   | Nama/judul buku.                             |
-| `publisher` | Wajib Ada   | Penerbit buku.                               |
-| `year`      | Wajib Ada   | Tahun terbit.                                |
-| `volume`    | Opsional    | Volume/seri/jilid.                           |
-| `number`    | Opsional    | Nomor setelah keterangan volume/seri/jilid.  |
-| `pages`     | Opsional    | Nomor halaman/rentang halaman.               |
-| `month`     | Opsional    | Bulan terbit.                                |
-| `day`       | Opsional    | Hari (tanggal) terbit.                       |
-| `note`      | Opsional    | Informasi tambahan.                          |
-| `doi`       | Non-standar | Digital Object Identifier (DOI).             |
-| `issn`      | Non-standar | International Standard Serial Number (ISSN). |
-| `isbn`      | Non-standar | International Standard Book Number (ISBN).   |
-| `urldate`   | Non-standar | Tanggal akses.                               |
-| `url`       | Non-standar | Link URL.                                    |
-
 **Contoh:**
 
 ```bibtex
 @book{yunus-2022:panduan-matkul-karil,
-    author={Mohamad Yunus and Kartono and Tuti Purwaningsih and Siti Aisyah and Dewi Juliah Ratnaningsih and Pepi Rospina and Inggit Winarni and Nang Budianto},
-    year={2022},
-    title={Panduan Mata Kuliah Karya Ilmiah Program Sarjana dan Diploma {IV} {U}niversitas {T}erbuka},
-    address={Tangerang Selatan},
-    publisher={Universitas Terbuka}
+    author    = {Mohamad Yunus and Kartono and Tuti Purwaningsih and Siti Aisyah and Dewi Juliah Ratnaningsih and Pepi Rospina and Inggit Winarni and Nang Budianto},
+    year      = {2022},
+    title     = {Panduan Mata Kuliah Karya Ilmiah Program Sarjana dan Diploma {IV} {U}niversitas {T}erbuka},
+    address   = {Tangerang Selatan},
+    publisher = {Universitas Terbuka}
 }
 ```
 
@@ -243,33 +532,59 @@ Buku menggunakan _entry_ `@book`. Anda dapat menggunakan `@book` untuk setiap ka
 
 #### Format yang Menyesuaikan Pedoman Karya Tulis Universitas Terbuka ![MKWI4560](https://img.shields.io/badge/MKWI4560-p?style=flat-square&logo=bookstack&logoColor=white&color=blue)
 
-Format pedoman UT tidak bertentangan dengan format LaTeX/BibTeX di atas. Anda dapat menggunakannya sesuai dengan inforamsi yang perlu diisi saja, misalnya `author`, `year`, `title`, `edition`, `address`, dan `publisher`.
+Format pedoman UT tidak bertentangan dengan format LaTeX/BibTeX di atas. Anda dapat menggunakannya sesuai dengan inforamsi yang perlu diisi saja, misalnya `author`, `year`, `title`, `edition`, `address`, dan `publisher`. Beberapa contohnya dapat dilihat di bawah ini.
 
+##### Satu Buku Utuh: Orang sebagai Penulis (`@book`)
+
+```bibtex
+@book{arikunto20:prosedur-penelitian,
+    author    = {Arikunto, S},
+    year      = 2010,
+    title     = {Prosedur Penelitian: Suatu Pendekatan Praktik},
+    publisher = {Rineke Cipta}
+}
+```
+
+> Arikunto, S. (2010). _Prosedur peenlitian: Suatu pendekatan praktik_. Rineke Cipta.
+
+##### Satu Buku Utuh: Lembaga sebagai Penulis (`@book`)
+
+```bibtex
+@book{jendral-pendidikan-tinggi1999,
+    author    = {{Direktorat Jenderal Pendidikan Tinggi}},
+    year      = 1999,
+    title     = {Program Pengembangan Pendidikan di Perguruan Tinggi: Kerangka Acuan Kerja},
+    publisher = {{Direktorat Jenderal Pendidikan Tinggi, Departemen Pendidikan Nasional}}
+}
+```
+
+> Direktorat Jenderal Pendidikan Tinggi. (1999). _Program pengembangan pendidikan di perguruan tinggi: Kerangka acuan kerja_. Direktorat Jenderal Pendidikan Tinggi, Departemen Pendidikan Nasional.
+
+##### Satu Bab/Bagian dalam Buku (`@inbook`)
+
+```bibtex
+@inbook{nizam2020:potret,
+    author    = {Nizam},
+    editor    = {Belawati and Nizam},
+    year      = 2020,
+    title     = {Potret Transformasi Digital: Mendadak Daring},
+    booktitle = {Potret Pendidikan Tinggi di Masa Covid-19},
+    pages     = {15--30},
+    publisher = {Direktorat Jenderal Pendidikan Tinggi, Kementerian Pendidikan dan Kebudayaan Republik Indonesia}
+}
+```
+
+> Nizam. (2020). Potret transformasi digital: Mendadak daring. In Belawati & Nizam (Eds.), _Potret pendidikan tinggi di masa covid-19_ (pp. 15–30). Direktorat Jenderal Pendidikan Tinggi, Kementerian Pendidikan dan Kebudayaan Republik Indonesia.
+
+> Nizam. (2020). Potret transformasi digital: Mendadak daring. Dalam Belawati & Nizam (Eds.), _Potret pendidikan tinggi di masa covid-19_ (pp. 15–30). Direktorat Jenderal Pendidikan Tinggi, Kementerian Pendidikan dan Kebudayaan Republik Indonesia.
+
+> Nizam. (2020). Potret transformasi digital: Mendadak daring. Dalam Belawati & Nizam (Penyunt.), _Potret pendidikan tinggi di masa covid-19_ (hlm. 15–30). Direktorat Jenderal Pendidikan Tinggi, Kementerian Pendidikan dan Kebudayaan Republik Indonesia.
 
 ### Artikel Ilmiah (dalam Jurnal)
 
-Artikel ilmiah yang telah terbit di dalam jurnal menggunakan _entry_ `@article`.
+Artikel ilmiah yang telah terbit di dalam jurnal menggunakan _entry_ `@article`. Anda dapat memakai `@article` untuk artikel dari jurnal, majalah, koran, atau terbitan berkala.
 
-#### Format Sesuai LaTeX/BibTeX: _Field_ yang Tersedia
-
-| _Field_     | Kewajiban   | Keterangan                                               |
-| ----------- | ----------- | -------------------------------------------------------- |
-| `author`    | Wajib Ada   | Orang/pihak yang menulis artikel                         |
-| `title`     | Wajib Ada   | Nama/judul artikel.                                      |
-| `journal`   | Wajib Ada   | Nama jurnal.                                             |
-| `year`      | Wajib Ada   | Tahun terbit.                                            |
-| `volume`    | Opsional    | Volume/seri/jilid.                                       |
-| `number`    | Opsional    | Nomor setelah keterangan volume/seri/jilid.              |
-| `pages`     | Opsional    | Nomor halaman/rentang halaman.                           |
-| `month`     | Opsional    | Bulan terbit.                                            |
-| `day`       | Opsional    | Hari terbit.                                             |
-| `note`      | Opsional    | Informasi tambahan.                                      |
-| `doi`       | Non-standar | Digital Object Identifier (DOI).                         |
-| `issn`      | Non-standar | International Standard Serial Number (ISSN).             |
-| `zblnumber` | Non-standar | Nomor Zentralblatt Math Database.                        |
-| `eprint`    | Non-standar | Informasi spesifik mengenai terbitan/cetakan elektronik. |
-| `urldate`   | Non-standar | Tanggal akses.                                           |
-| `url`       | Non-standar | Link URL.                                                |
+#### Format Sesuai LaTeX/BibTeX
   
 **Contoh:**
 
@@ -290,7 +605,7 @@ Artikel ilmiah yang telah terbit di dalam jurnal menggunakan _entry_ `@article`.
 
 #### Format yang Menyesuaikan Pedoman Karya Tulis Universitas Terbuka ![MKWI4560](https://img.shields.io/badge/MKWI4560-p?style=flat-square&logo=bookstack&logoColor=white&color=blue)
 
-Format pedoman UT tidak bertentangan dengan format LaTeX/BibTeX di atas. Anda dapat menggunakannya sesuai dengan inforamsi yang prtlu saja, misalnya `author`, `year`, `title`, `journal`, `volume`, `number`, `pages`, dan `doi`.
+Format pedoman UT tidak bertentangan dengan format LaTeX/BibTeX di atas. Anda dapat menggunakannya sesuai dengan inforamsi yang perlu saja, misalnya `author`, `year`, `title`, `journal`, `volume`, `number`, `pages`, dan `doi`.
 
 
 ### Situs Berita _Online_
