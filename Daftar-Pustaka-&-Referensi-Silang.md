@@ -667,7 +667,7 @@ Tesis magister menggunakan _entry_ `@mastersthesis`.
 > 
 > Sedangkan tesis yang diterbitkan telah melalui proses penyuntingan dan diterbitkan sebagai buku oleh penerbit resmi (_publisher_) atau diterbitkan dalam seri monograf ilmiah yang memiliki jangkauan distribusi luas.
 > 
-> **Ciri Utama**: Memiliki ISBN, diterbitkan oleh perusahaan seperti Springer, Elsevier, atau Press Universitas tertentu, dan biasanya tersedia di toko buku atau pangkalan data. Bentuknya mungkin telah berubah menjadi artikel atau buku.
+> **Ciri Utama**: Memiliki ISBN, diterbitkan oleh perusahaan atau _Press_ Universitas tertentu, dan biasanya tersedia di toko buku atau pangkalan data. Bentuknya mungkin telah berubah menjadi artikel atau buku.
 
 Format dari pedoman UT tidak bertentangan dengan format LaTeX/BibTeX.
 
@@ -716,9 +716,9 @@ Format dari pedoman UT tidak bertentangan dengan format LaTeX/BibTeX.
 > Rosana, E., Muljono, P., Lubis, D. P., & Fatchiya, A. (2025). P_roses dialog dan aksi kolektif dalam kegiatan restorasi lahan gambut di Sumatera Selatan_ (Disertasi doktor tidak diterbitkan). Institut Pertanian Bogor.
 
 
-### Skripsi, Makalah, atau Tugas Akhir Sarjana yang Tidak Dipublikasikan
+### Skripsi, Makalah, atau Tugas Akhir yang Tidak Dipublikasikan
 
-Skripsi, makalah, atau tugas akhir sarjana umumnya tetap disebut sebagai _bachelor's thesis_ dalam bahasa Inggris. _Entry_ yang digunakan adalah `@mastersthesis`, namun harus menambahkan _field_ `type`.
+Skripsi, makalah, atau tugas akhir umumnya tetap disebut sebagai _thesis_ dalam bahasa Inggris. _Entry_ yang digunakan adalah `@mastersthesis`, namun harus menambahkan _field_ `type`.
 
 - Dalam bahasa Inggris, keterangan yang ditulis adalah `type={Unpublished bachelor's thesis}` untuk sarjana, `type={Unpublished diploma thesis}` untuk diploma.
 
@@ -738,8 +738,7 @@ Skripsi, makalah, atau tugas akhir sarjana umumnya tetap disebut sebagai _bachel
 }
 ```
 
-> Dwipayana, I. M. M. W. (2017). _Analisis karakteristik dan kebutuhan parkir di kawasan pari-
-wisata ITDC Nusa Dua_ (Unpublished bachelor’s thesis). Universitas Udayana.
+> Dwipayana, I. M. M. W. (2017). _Analisis karakteristik dan kebutuhan parkir di kawasan pariwisata ITDC Nusa Dua_ (Unpublished bachelor’s thesis). Universitas Udayana.
 
 ```bibtex
 @mastersthesis{dwipayana2017:parkir,
@@ -751,8 +750,161 @@ wisata ITDC Nusa Dua_ (Unpublished bachelor’s thesis). Universitas Udayana.
 }
 ```
 
-> Dwipayana, I. M. M. W. (2017). _Analisis karakteristik dan kebutuhan parkir di kawasan pari-
-wisata ITDC Nusa Dua_ (Skripsi sarjana tidak diterbitkan). Universitas Udayana.
+> Dwipayana, I. M. M. W. (2017). _Analisis karakteristik dan kebutuhan parkir di kawasan pariwisata ITDC Nusa Dua_ (Skripsi sarjana tidak diterbitkan). Universitas Udayana.
+
+### Makalah yang Dipresentasikan
+
+#### Format Sesuai LaTeX/BibTeX
+
+Makalah yang dipresentasikan di dalam seminar/prosiding termasuk ke dalam kategori _in-proceeding_ dengan _entry_ `@inproceedings`.
+
+```bibtex
+@inproceedings{mariam-2019:saintek-kebencanaan:pangan-darurat,
+    author = {Siti Mariam},
+    year = 2019,
+    month = {October},
+    day = 3,
+    title = {Pengembangan Pangan Darurat untuk Memenuhi Kebutuhan Gizi Masyarakat di Daerah Terdampak Bencana},
+    booktitle = {Seminar Nasional Matematika, Sains, dan Teknologi},
+    address = {Bandung}
+}
+```
+
+> Mariam, S. (2019, October 3). Pengembangan pangan darurat untuk memenuhi kebutuhan gizi
+masyarakat di daerah terdampak bencana. In _Seminar nasional matematika, sains, dan teknologi_. Bandung.
+
+```bibtex
+@inproceedings{mariam-2019:saintek-kebencanaan:pangan-darurat,
+    author = {Siti Mariam},
+    year = 2019,
+    month = {Oktober},
+    day = 3,
+    title = {Pengembangan Pangan Darurat untuk Memenuhi Kebutuhan Gizi Masyarakat di Daerah Terdampak Bencana},
+    booktitle = {Seminar Nasional Matematika, Sains, dan Teknologi},
+    address = {Bandung}
+}
+```
+
+> Mariam, S. (2019, Oktober 3). Pengembangan pangan darurat untuk memenuhi kebutuhan gizi
+masyarakat di daerah terdampak bencana. Dalam _Seminar nasional matematika, sains, dan teknologi_. Bandung.
+
+#### Format yang Menyesuaikan Pedoman Karya Tulis Universitas Terbuka ![MKWI4560](https://img.shields.io/badge/MKWI4560-p?style=flat-square&logo=bookstack&logoColor=white&color=blue)
+
+Format pedoman UT agak berbeda dengan format LaTeX/BibTeX. Contoh yang diberikan adalah format seperti ini:
+
+> `Nama penulis/penyaji`. (`Tanggal Tahun, Bulan Hari`). _`Judul makalah`_ [Paper presentation]. `Nama seminar`, `Alamat penyelenggaraan`.
+
+Cara penulisannya dalam BibTeX harus sedikit kreatif, yaitu dengan memakai `@misc` seperti berikut:
+
+**Format yang Sedikit Maksa dalam Bahasa Inggris**
+
+```bibtex
+@misc{KATA_TUNJUK,
+    author       = {...},
+    year         = ...,
+    month        = {...},
+    day          = ...,
+    title        = {... \textup{[Paper presentation]}},
+    howpublished = {NAMA_SEMINAR/PROSIDING, ALAMAT}
+}
+```
+
+**Format yang Sedikit Maksa dalam Bahasa Indonesia**
+
+```bibtex
+@misc{KATA_TUNJUK,
+    author       = {...},
+    year         = ...,
+    month        = {...},
+    day          = ...,
+    title        = {... \textup{[Presentasi makalah]}},
+    howpublished = {NAMA_SEMINAR/PROSIDING, ALAMAT}
+}
+```
+
+**Contoh**:
+
+```bibtex
+@misc{mariam-2019:pangan-darurat,
+    author       = {Siti Mariam},
+    year         = 2019,
+    month        = {October},
+    day          = 3,
+    title        = {Pengembangan Pangan Darurat untuk Memenuhi Kebutuhan Gizi Masyarakat di Daerah Terdampak Bencana \textup{[Paper presentation]}},
+    howpublished = {Seminar Nasional Matematika, Sains, dan Teknologi, Bandung}
+}
+```
+
+> Mariam, S. (2019, October 3). _Pengembangan pangan darurat untuk memenuhi kebutuhan gizi masyarakat di daerah terdampak bencana_ [Paper presentation]. Seminar Nasional Matematika, Sains, dan Teknologi, Bandung.
+
+```bibtex
+@misc{mariam-2019:pangan-darurat,
+    author       = {Siti Mariam},
+    year         = 2019,
+    month        = {Oktober},
+    day          = 3,
+    title        = {Pengembangan Pangan Darurat untuk Memenuhi Kebutuhan Gizi Masyarakat di Daerah Terdampak Bencana \textup{[Presentasi makalah]}},
+    howpublished = {Seminar Nasional Matematika, Sains, dan Teknologi, Bandung}
+}
+```
+
+> Mariam, S. (2019, Oktober 3). _Pengembangan pangan darurat untuk memenuhi kebutuhan gizi masyarakat di daerah terdampak bencana_ [Presentasi makalah]. Seminar Nasional Matematika, Sains, dan Teknologi, Bandung.
+
+Cara lain yang lebih luwes untuk ditulis dalam BibTeX meski hasilnya akan berbeda adalah dengan format seperti ini:
+
+**Format Alternatif dalam Bahasa Inggris**
+
+```bibtex
+@misc{KATA_TUNJUK,
+    author       = {...},
+    year         = ...,
+    month        = {...},
+    day          = ...,
+    title        = {...},
+    howpublished = {Paper presentation in NAMA_SEMINAR/PROSIDING, ALAMAT}
+}
+```
+
+**Format Alternatif dalam Bahasa Indonesia**
+
+```bibtex
+@misc{KATA_TUNJUK,
+    author       = {...},
+    year         = ...,
+    month        = {...},
+    day          = ...,
+    title        = {...},
+    howpublished = {Presentasi makalah dalam NAMA_SEMINAR/PROSIDING, ALAMAT}
+}
+```
+
+**Contoh**:
+
+```bibtex
+@misc{mariam-2019:pangan-darurat,
+    author       = {Siti Mariam},
+    year         = 2019,
+    month        = {October},
+    day          = 3,
+    title        = {Pengembangan Pangan Darurat untuk Memenuhi Kebutuhan Gizi Masyarakat di Daerah Terdampak Bencana},
+    howpublished = {Paper presentation in Seminar Nasional Matematika, Sains, dan Teknologi, Bandung}
+}
+```
+
+> Mariam, S. (2019, October 3). _Pengembangan pangan darurat untuk memenuhi kebutuhan gizi masyarakat di daerah terdampak bencana_. Paper presentation in Seminar Nasional Matematika, Sains, dan Teknologi, Bandung.
+
+```bibtex
+@misc{mariam-2019:pangan-darurat,
+    author       = {Siti Mariam},
+    year         = 2019,
+    month        = {Oktober},
+    day          = 3,
+    title        = {Pengembangan Pangan Darurat untuk Memenuhi Kebutuhan Gizi Masyarakat di Daerah Terdampak Bencana},
+    howpublished = {Presentasi makalah dalam Seminar Nasional Matematika, Sains, dan Teknologi, Bandung}
+}
+```
+
+> Mariam, S. (2019, Oktober 3). _Pengembangan pangan darurat untuk memenuhi kebutuhan gizi masyarakat di daerah terdampak bencana_. Presentasi makalah dalam Seminar Nasional Matematika, Sains, dan Teknologi, Bandung.
 
 
 ### Situs Web _Online_
