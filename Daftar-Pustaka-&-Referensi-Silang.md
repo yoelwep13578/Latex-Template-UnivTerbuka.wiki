@@ -907,13 +907,69 @@ Cara lain yang lebih luwes untuk ditulis dalam BibTeX meski hasilnya akan berbed
 > Mariam, S. (2019, Oktober 3). _Pengembangan pangan darurat untuk memenuhi kebutuhan gizi masyarakat di daerah terdampak bencana_. Presentasi makalah dalam Seminar Nasional Matematika, Sains, dan Teknologi, Bandung.
 
 
-### Situs Web _Online_
+### Situs _Web Online_
+
+Situs _web online_ menggunakan _entry_ `@misc` atau bisa juga `@online`.
+
+```bibtex
+@online{soekatno-2021:konjungsi-dimana,
+    author  = {Revi Soekatno},
+    year    = {2021},
+    month   = {May},
+    day     = 11,
+    title   = {Bagaimana penggunaan kata penghubung ``di mana''? Apakah ini baku?},
+    urldate = {September 14, 2025},
+    url     = {https://qr.ae/p2iXdi}
+}
+```
+
+> Soekatno, R. (2021, May 11). _Bagaimana penggunaan kata penghubung ``di mana''? Apakah ini baku?_. Retrieved September 14, 2025, from https://qr.ae/p2iXdi
+
+```bibtex
+@online{soekatno-2021:konjungsi-dimana,
+    author  = {Revi Soekatno},
+    year    = {2021},
+    month   = {Mei},
+    day     = 11,
+    title   = {Bagaimana penggunaan kata penghubung ``di mana''? Apakah ini baku?},
+    urldate = {September 14, 2025},
+    url     = {https://qr.ae/p2iXdi}
+}
+```
+
+> Soekatno, R. (2021, Mei 11). _Bagaimana penggunaan kata penghubung ``di mana''? Apakah ini baku?_. Diakses September 14, 2025, dari https://qr.ae/p2iXdi
 
 
 
 # Referensi Silang ![hyperref](https://img.shields.io/badge/hyperref-package?style=flat-square&logo=hackthebox&logoColor=white&color=indianred)
 
 ## Kutipan: Sitasi Naratif
+
+Pada sitasi naratif, nama penulis maupun judul (jika tanpa penulis) ditulis berbarengan sesuai dengan alur bacaan teksnya. Untuk memunculkan sitasi naratif, gunakan perintah `\citeA{KATA_TUNJUK}` dengan `KATA_TUNJUK` yang sesuai dengan daftar pustaka.
+
+> **Contoh dalam `reference.bib`**
+> 
+> ```bibtex
+> @online{soekatno-2021:konjungsi-dimana,
+>     author  = {Revi Soekatno},
+>     year    = {2021},
+>     month   = {Mei},
+>     day     = 11,
+>     title   = {Bagaimana penggunaan kata penghubung ``di mana''? Apakah ini baku?},
+>     urldate = {September 14, 2025},
+>     url     = {https://qr.ae/p2iXdi}
+> }
+> ```
+> 
+> **Contoh**
+> 
+> ```tex
+> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. Menurut \citeA{soekatno-2021:konjungsi-dimana}, ``Kata penghubung `di mana' itu tidak baku dan bahkan banyak yang mengecamnya.''
+> ```
+> 
+> <p align="center">
+> <img width="70%" src="https://github.com/user-attachments/assets/37af2a3d-77e5-4de3-948c-26665d914439" />
+> </p>
 
 ## Kutipan: Sitasi Dalam Kurung
 
