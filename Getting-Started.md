@@ -567,7 +567,7 @@ Setelah Anda memperoleh _template_ ini dan telah ditempatkan di direktori yang m
 
 ## Metode _Online_
 
-Layanan LaTeX _online_ yang dibahas di sini hanyalah Overleaf, Crixet, dan TeX Paper.
+Layanan LaTeX _online_ yang dibahas di sini hanyalah Overleaf, Crixet, dan TeX Page.
 
 ### Overleaf
 
