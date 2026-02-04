@@ -1167,10 +1167,142 @@ Kutipan tidak langsung biasanya ditulis mengikuti seperti paragraf yang ada, ser
 
 ## _Heading_
 
+_Heading_ dapat ditunjuk dengan mudah menggunakan referensi silang otomatis. Anda dapat menunjuk _heading_ tertentu seperti "Bagian 3", "Sub-bagian 3.4", "Sub-sub-bagian 3.4.2", dengan nomor yang bisa berubah-ubah secara otomatis saat direvisi. Penunjukan tersebut juga bisa dikombinasikan dengan kalimat seperti "lihat Bagian 3", "dalam Sub-bagian 3.4", dan lainnya sesuai kebutuhan.
+
+Syarat utamanya adalah harus ada perintah `\label{KATA_TUNJUK}` (`KATA_TUNJUK` diisi dengan nama yang Anda inginkan) di bagian _heading_ yang ingin dirujuk, misalnya seperti ini.
+
+```tex
+\chapter{Pembahasan} \label{pembahasan}
+
+...
+
+\section{Kebudayaan Bahasa} \label{kebudayaan-bahasa}
+
+...
+
+\subsection{Terbiasanya Menggunakan ``di Mana'' sebagai Konjungsi} \label{terbiasanya-dimana-konjungsi}
+
+...
+```
+
+Kemudian Anda dapat menunjuknya dengan menggunakan: 
+
+- perintah `\autoref{KATA_TUNJUK}` untuk memunculkan bagian dan nomornya, seperti `Bagian 3.1`
+- perintah `\ref{KATA_TUNJUK}` untuk memunculkan nomornya saja, seperti `3.1`
+
+
 ## Gambar
+
+Gambar dapat ditunjuk dengan mudah menggunakan referensi silang otomatis. Anda dapat menunjuk gambar tertentu seperti "Gambar 4" dengan nomor yang bisa berubah-ubah secara otomatis saat direvisi. Penunjukan tersebut juga bisa dikombinasikan dengan kalimat seperti "lihat Gambar 4", "Gambar 4 menunjukkan", dan lainnya sesuai kebutuhan.
+
+Syarat utamanya adalah harus ada perintah `\label{KATA_TUNJUK}` (`KATA_TUNJUK` diisi dengan nama yang Anda inginkan) di dalam _environment_ `figure`, misalnya seperti ini.
+
+```tex
+\begin{figure}[H]
+    ...
+    \label{fig:rel-kereta}
+    ...
+\end{figure}
+```
+
+Kemudian gambar tersebut dapat dirujuk dengan menggunakan:
+
+- perintah `\autoref{KATA_TUNJUK}` untuk memunculkan "Gambar" dan nomor, seperti `Gambar 4`
+- perintah `\ref{KATA_TUNJUK}` untuk memunculkan nomor gambarnya saja, seperti `4`
+
 
 ## Tabel
 
+Tabel dapat ditunjuk dengan mudah menggunakan referensi silang otomatis. Anda dapat menunjuk tabel tertentu seperti "Tabel 4" dengan nomor yang bisa berubah-ubah secara otomatis saat direvisi. Penunjukan tersebut juga bisa dikombinasikan dengan kalimat seperti "lihat Tabel 4", "Tabel 4 menunjukkan", "data dalam Tabel 4", dan lainnya sesuai kebutuhan.
+
+Syarat utamanya adalah harus ada perintah `\label{KATA_TUNJUK}` (`KATA_TUNJUK` diisi dengan nama yang Anda inginkan) di dalam _environment_ `table`, misalnya seperti ini.
+
+```tex
+\begin{table}[H]
+    ...
+    \label{table:BPS-jemaah-haji}
+    ...
+\end{table}
+```
+
+Atau dalam `tabularray` yang lebih mandiri harus ada `label={KATA_TUNJUK}`, misalnya seperti ini.
+
+```tex
+\begin{talltblr}[..., label={BPS-jemaah-haji},...]{
+    ...
+}
+    ...
+\end{talltblr}
+```
+
+```tex
+\begin{longtblr}[..., label={table:BPS-jemaah-haji},...]{
+    ...
+}
+    ...
+\end{longtblr}
+```
+
+Kemudian tabel tersebut dapat dirujuk dengan menggunakan:
+
+- perintah `\autoref{KATA_TUNJUK}` untuk memunculkan "Tabel" dan nomor, seperti `Tabel 4`
+- perintah `\ref{KATA_TUNJUK}` untuk memunculkan nomor tabelnya saja, seperti `4`
+
+
 ## Kode Program
 
+Kode program `lstlisting` dapat ditunjuk dengan mudah menggunakan referensi silang otomatis. Anda dapat menunjuk kode tertentu seperti "Kode 4" dengan nomor yang bisa berubah-ubah secara otomatis saat direvisi. Penunjukan tersebut juga bisa dikombinasikan dengan kalimat seperti "lihat Kode 4", "Kode 4 menunjukkan", "algoritma yang digunakan pada Kode 4 adalah" dan lainnya sesuai kebutuhan.
+
+Syarat utamanya adalah harus ada bagian `label={KATA_TUNJUK}` (`KATA_TUNJUK` diisi dengan nama yang Anda inginkan) pada setelan `lstlisting`, misalnya seperti ini.
+
+```tex
+\begin{lstlisting}{..., label={code:log-journalctl}, ...}
+...
+\end{lstlisting}
+```
+
+Kemudian kode tersebut dapat dirujuk dengan menggunakan:
+
+- perintah `\autoref{KATA_TUNJUK}` untuk memunculkan "Kode" dan nomor, seperti `Kode 4`
+- perintah `\ref{KATA_TUNJUK}` untuk memunculkan nomor kodenya saja, seperti `4`
+
+
 ## Matematika
+
+Teks atau rumus matematika dapat ditunjuk dengan mudah menggunakan referensi silang otomatis. Anda dapat menunjuk bagian tertentu seperti "Persamaan 1" atau "(1)" dengan nomor yang bisa berubah-ubah secara otomatis saat direvisi. Penunjukan tersebut juga bisa dikombinasikan dengan kalimat seperti "lihat (1)", "Persamaan 1 menunjukkan", "rumus yang digunakan untuk menyelesaikan bagian (1) adalah" dan lainnya sesuai kebutuhan.
+
+Syarat utamanya adalah harus ada perintah `\label{KATA_TUNJUK}` (`KATA_TUNJUK` diisi dengan nama yang Anda inginkan) pada bagian matematika, misalnya seperti ini.
+
+```tex
+\begin{equation}
+    ... \label{eq:rumus-derivatif}
+\end{equation}
+```
+
+Untuk tulisan matematika yang lebih dari sebaris, Anda bisa menggunakan `\nonumber` untuk menghilangkan nomor pada bagian yang tidak ingin diberi nomor, misalnya seperti ini.
+
+```tex
+\begin{align}
+    ... \label{eq:rumus-awal} \\
+    ... \nonumber \\
+    ...
+\end{align}
+```
+
+Kemudian bagian tersebut dapat dirujuk dengan menggunakan:
+
+- perintah `\autoref{KATA_TUNJUK}` untuk memunculkan "Persamaan" dan nomor, seperti `Persamaan 1`
+- perintah `\eqref{KATA_TUNJUK}` untuk memunculkan nomornya saja dalam kurung, seperti `(1)`
+- perintah `\ref{KATA_TUNJUK}` untuk memunculkan nomornya saja, seperti `1`
+
+> [!IMPORTANT]
+> Ada aturan dalam karya tulis ilmiah saat ingin merujuk/referensi silang matematika.
+> 
+> - Selalu rujuk dengan nomor dalam kurung seperti `(1)`, `(2)`, dan seterusnya
+> - Jangan gunakan kata seperti `Persamaan 1`, `persamaan 1`, `pers. 1`, atau `Pers. 1`
+> - Jika dirujuk di awal kalimat, gunakan kata seperti `Persamaan 1`, `Persamaan 2`, dan seterusnya
+>
+> Untuk memenuhi aturan di atas, silakan gunakan:
+> 
+> - Perintah `\eqref{...}` dalam kalimat untuk memunculkan `(1)`, `(2)`, `(3)`, ..., `(x)`
+> - Perintah `\autoref{...}` hanya di awal kalimat untuk memunculkan `Persamaan 1`, `Persamaan 2`, `Persamaan 3`, ..., `Persamaan x`
