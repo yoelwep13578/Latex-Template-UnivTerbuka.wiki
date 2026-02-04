@@ -947,6 +947,10 @@ Situs _web online_ menggunakan _entry_ `@misc` atau bisa juga `@online`.
 
 Pada sitasi naratif, nama penulis maupun judul (jika tanpa penulis) ditulis berbarengan sesuai dengan alur bacaan teksnya. Untuk memunculkan sitasi naratif, gunakan perintah `\citeA{KATA_TUNJUK}` dengan `KATA_TUNJUK` yang sesuai dengan daftar pustaka.
 
+### Kutipan Langsung Pendek
+
+Kutipan pendek berisi kurang/sama dengan 40 kata. Kutipan langsung pendek diawali dengan menggunakan tanda petik buka (`` ` ``/``` `` ```/`‘`/`“`) dan diakhiri tanda petik tutup (`'`/`''`/`’`/`”`).
+
 > **Contoh dalam `reference.bib`**
 > 
 > ```bibtex
@@ -971,7 +975,195 @@ Pada sitasi naratif, nama penulis maupun judul (jika tanpa penulis) ditulis berb
 > <img width="70%" src="https://github.com/user-attachments/assets/37af2a3d-77e5-4de3-948c-26665d914439" />
 > </p>
 
+### Kutipan Langsung Panjang
+
+Kutipan panjang berisi lebih dari 40 kata. Kutipan langsung panjang ditulis menggunakan _block quotation_ dengan menggunakan _environment_ `quote`.
+
+#### Contoh dengan `quote`
+
+> **Contoh dalam `reference.bib`**
+> 
+> ```bibtex
+> @online{soekatno-2021:konjungsi-dimana,
+>     author  = {Revi Soekatno},
+>     year    = {2021},
+>     month   = {Mei},
+>     day     = 11,
+>     title   = {Bagaimana penggunaan kata penghubung ``di mana''? Apakah ini baku?},
+>     urldate = {September 14, 2025},
+>     url     = {https://qr.ae/p2iXdi}
+> }
+> ```
+> 
+> **Contoh**
+> 
+> ```tex
+> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. > \citeA{soekatno-2021:konjungsi-dimana} melontarkan pendapatnya sebagai berikut:
+> 
+> \begin{quote}
+>     Kata penghubung ``di mana'' itu tidak baku dan bahkan banyak yang mengecamnya. Di sisi lain, penggunaan ``di mana'' itu sangat praktis, terutama untuk menerjemahkan teks dari bahasa Eropa, seperti bahasa Inggris, Belanda, Prancis, Jerman, dan lainnya. Kalau tanya pendapat saya, jika tidak baku sebaiknya dihindari apabila menulis teks formal. Kecuali sulit untuk tidak menggunakannya.
+> \end{quote}
+> ```
+> 
+> <p align="center">
+> <img width="70%" src="https://github.com/user-attachments/assets/1130d9ed-570f-431a-99d3-c2950cb12f1a" />
+> </p>
+
+#### Contoh dengan `blockquote`
+
+> [!NOTE]
+> Untuk penulisan ilmiah, harap tunjukkan contoh hasil di bawah ini dan tanyakan kepada dosen pembimbing Anda apakah boleh menulis kutipan dengan cara seperti ini.
+
+> **Contoh dalam `reference.bib`**
+> 
+> ```bibtex
+> @online{soekatno-2021:konjungsi-dimana,
+>     author  = {Revi Soekatno},
+>     year    = {2021},
+>     month   = {Mei},
+>     day     = 11,
+>     title   = {Bagaimana penggunaan kata penghubung ``di mana''? Apakah ini baku?},
+>     urldate = {September 14, 2025},
+>     url     = {https://qr.ae/p2iXdi}
+> }
+> ```
+> 
+> **Contoh**
+> 
+> ```tex
+> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. > \citeA{soekatno-2021:konjungsi-dimana} melontarkan pendapatnya sebagai berikut:
+> 
+> \begin{blockquote}
+>     Kata penghubung ``di mana'' itu tidak baku dan bahkan banyak yang mengecamnya. Di sisi lain, penggunaan ``di mana'' itu sangat praktis, terutama untuk menerjemahkan teks dari bahasa Eropa, seperti bahasa Inggris, Belanda, Prancis, Jerman, dan lainnya. Kalau tanya pendapat saya, jika tidak baku sebaiknya dihindari apabila menulis teks formal. Kecuali sulit untuk tidak menggunakannya.
+> \end{blockquote}
+> ```
+> 
+> <p align="center">
+> <img width="70%" src="https://github.com/user-attachments/assets/cab079ee-ed59-4ba9-af2c-1e2621ab7c54" />
+> </p>
+
+#### Contoh dengan `indentbquote`
+
+> [!NOTE]
+> Untuk penulisan ilmiah, harap tunjukkan contoh hasil di bawah ini dan tanyakan kepada dosen pembimbing Anda apakah boleh menulis kutipan dengan cara seperti in.
+
+> **Contoh dalam `reference.bib`**
+> 
+> ```bibtex
+> @online{soekatno-2021:konjungsi-dimana,
+>     author  = {Revi Soekatno},
+>     year    = {2021},
+>     month   = {Mei},
+>     day     = 11,
+>     title   = {Bagaimana penggunaan kata penghubung ``di mana''? Apakah ini baku?},
+>     urldate = {September 14, 2025},
+>     url     = {https://qr.ae/p2iXdi}
+> }
+> ```
+> 
+> **Contoh**
+> 
+> ```tex
+> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. > \citeA{soekatno-2021:konjungsi-dimana} melontarkan pendapatnya sebagai berikut:
+> 
+> \begin{indentbquote}
+>     Kata penghubung ``di mana'' itu tidak baku dan bahkan banyak yang mengecamnya. Di sisi lain, penggunaan ``di mana'' itu sangat praktis, terutama untuk menerjemahkan teks dari bahasa Eropa, seperti bahasa Inggris, Belanda, Prancis, Jerman, dan lainnya. Kalau tanya pendapat saya, jika tidak baku sebaiknya dihindari apabila menulis teks formal. Kecuali sulit untuk tidak menggunakannya.
+> \end{indentbquote}
+> ```
+> 
+> <p align="center">
+> <img width="70%" src="https://github.com/user-attachments/assets/7d3de9bf-857e-4633-956c-4554ae959fe3" />
+> </p>
+
+### Kutipan Tidak Langsung Panjang dan Pendek
+
+Kutipan tidak langsung biasanya ditulis mengikuti seperti paragraf yang ada, serta isinya sedikit dimodifikasi agar tidak sama persis seperti kalimat aslinya.
+
+> **Contoh dalam `reference.bib`**
+> 
+> ```bibtex
+> @online{soekatno-2021:konjungsi-dimana,
+>     author  = {Revi Soekatno},
+>     year    = {2021},
+>     month   = {Mei},
+>     day     = 11,
+>     title   = {Bagaimana penggunaan kata penghubung ``di mana''? Apakah ini baku?},
+>     urldate = {September 14, 2025},
+>     url     = {https://qr.ae/p2iXdi}
+> }
+> ```
+> 
+> **Contoh**
+> 
+> ```tex
+> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. Menurut \citeA{soekatno-2021:konjungsi-dimana}, kata penghubung `di mana' yang biasa mereka gunakan sebenarnya tidak baku dalam bahasa Indonesia, bahkan tidak sedikit juga yang mengecamnya.
+> ```
+> 
+> <p align="center">
+> <img width="70%" src="https://github.com/user-attachments/assets/8bb4a466-fc72-4ecc-9dbe-7e6d9f21e6e1" />
+> </p>
+
+
 ## Kutipan: Sitasi Dalam Kurung
+
+Pada sitasi dalam kurung, nama penulis maupun judul (jika tanpa penulis) ditulis di akhir kutipan. Untuk memunculkan sitasi dalam kurung, gunakan perintah `\cite{KATA_TUNJUK}` dengan `KATA_TUNJUK` yang sesuai dengan daftar pustaka.
+
+### Kutipan Langsung Pendek
+
+Kutipan pendek berisi kurang/sama dengan 40 kata. Kutipan langsung pendek diawali dengan menggunakan tanda petik buka (`` ` ``/``` `` ```/`‘`/`“`) dan diakhiri tanda petik tutup (`'`/`''`/`’`/`”`).
+
+> **Contoh dalam `reference.bib`**
+> 
+> ```bibtex
+> @online{soekatno-2021:konjungsi-dimana,
+>     author  = {Revi Soekatno},
+>     year    = {2021},
+>     month   = {Mei},
+>     day     = 11,
+>     title   = {Bagaimana penggunaan kata penghubung ``di mana''? Apakah ini baku?},
+>     urldate = {September 14, 2025},
+>     url     = {https://qr.ae/p2iXdi}
+> }
+> ```
+> 
+> **Contoh**
+> 
+> ```tex
+> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. Salah satu pecinta wikipedia dan bahasa Indonesia berpendapat, ``Kata penghubung `di mana' itu tidak baku dan bahkan banyak yang mengecamnya'' \cite{soekatno-2021:konjungsi-dimana}.
+> ```
+> 
+> <p align="center">
+> <img width="70%" src="https://github.com/user-attachments/assets/45d6d7ce-f194-4722-b0b7-ca2a80bc0c54" />
+> </p>
+
+### Kutipan Tidak Langsung Pendek dan Panjang
+
+Kutipan tidak langsung biasanya ditulis mengikuti seperti paragraf yang ada, serta isinya sedikit dimodifikasi agar tidak sama persis seperti kalimat aslinya.
+
+> **Contoh dalam `reference.bib`**
+> 
+> ```bibtex
+> @online{soekatno-2021:konjungsi-dimana,
+>     author  = {Revi Soekatno},
+>     year    = {2021},
+>     month   = {Mei},
+>     day     = 11,
+>     title   = {Bagaimana penggunaan kata penghubung ``di mana''? Apakah ini baku?},
+>     urldate = {September 14, 2025},
+>     url     = {https://qr.ae/p2iXdi}
+> }
+> ```
+> 
+> **Contoh**
+> 
+> ```tex
+> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. Kata penghubung `di mana' sebenarnya tidak baku dalam bahasa Indonesia, bahkan ada beberapa kalangan yang mengecamnya \cite{soekatno-2021:konjungsi-dimana}.
+> ```
+> 
+> <p align="center">
+> <img width="70%" src="https://github.com/user-attachments/assets/0da1c9ce-ea51-4725-aa37-af3a628f2cbe" />
+> </p>
+
 
 ## _Heading_
 
