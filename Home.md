@@ -30,3 +30,11 @@ Melalui penggunaan _template_ ini, diharapkan tercipta sebuah lingkungan akademi
 
 > [!NOTE]
 > _Template_ ini bersifat terbuka (_open source_). Masukan dan kontribusi dari rekan-rekan mahasiswa maupun pengajar sangat diharapkan guna penyempurnaan fitur agar lebih relevan dengan kebutuhan dan standar yang berlaku.
+
+---
+
+<p align="center">
+<a href="https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/wiki/Getting-Started">
+<img alt="Static Badge" src="https://img.shields.io/badge/Getting%20Started-package?style=for-the-badge&label=Selanjutnya&color=white">
+</a>
+</p>
