@@ -68,7 +68,11 @@ Untuk menguasai LaTeX, Anda perlu mengenali beberapa istilah dasar yang sering d
 
 ## Anatomi Kode: _Command_, _Environment_, dan _Preamble_
 
-Di dalam LaTeX, hampir semua pengaturan dilakukan melalui instruksi tertulis, bukan melalui klik pada menu.
+Di dalam LaTeX, hampir semua pengaturan dilakukan melalui instruksi tertulis.
+
+### _Comment_ (Komentar)
+
+_Comment_/komentar LaTeX diawali dengan tanda persen `%`. Semua kode maupun teks yang menjadi komentar tidak akan dieksekusi oleh LaTeX.
 
 ### _Command_ (Perintah)
 
