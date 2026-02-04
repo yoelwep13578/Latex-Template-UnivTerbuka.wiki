@@ -703,8 +703,6 @@ Setelahnya, Anda bisa coba _compile_ dokumennya dengan menekan `F1` di _keyboard
 
 <img alt="image" src="https://github.com/user-attachments/assets/b8cf30de-2205-4657-919c-17d3cde79d0f" />
 
-### VS Code atau Sejenisnya
-
 ---
 
 Sampai sini, silakan ketahui hal-hal dasar LaTeX dengan membaca di Wiki halaman selanjutnya.
