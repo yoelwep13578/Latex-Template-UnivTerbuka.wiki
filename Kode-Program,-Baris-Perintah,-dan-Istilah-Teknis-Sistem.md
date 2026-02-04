@@ -67,7 +67,7 @@ Sistem operasi Linux berbasis/berturunan dari Debian umumnya menggunakan \inline
 
 ## _Code Block Verbatim_
 
-_Verbatim_ adalah cara paling dasar untuk menampilkan teks apa adanya. Semua karakter khusus akan ditampilkan persis seperti yang Anda ketik, menggunakan -font monospace_ tanpa pemrosesan warna atau nomor baris.
+_Verbatim_ adalah cara paling dasar untuk menampilkan teks apa adanya. Semua karakter khusus akan ditampilkan persis seperti yang Anda ketik, menggunakan _font monospace_ tanpa pemrosesan warna atau nomor baris.
 
 > [!NOTE]
 > _Environment_ `verbatim` tidak mendukung _word-wrap_.
