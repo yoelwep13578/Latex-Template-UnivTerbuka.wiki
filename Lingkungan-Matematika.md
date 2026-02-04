@@ -456,7 +456,7 @@ Turunan pertama $f(x) = 3x^2 + 5x − 7$ dapat ditentukan dengan:
 
 #### Tidak Bernomor
 
-Untuk menulis beberapa baris persamaan yang saling berhubungan (bernomor), gunakan _environment_ `align*`.
+Untuk menulis beberapa baris persamaan yang tidak bernomor, gunakan _environment_ `align*`.
 
 > **Format**
 > ```tex
