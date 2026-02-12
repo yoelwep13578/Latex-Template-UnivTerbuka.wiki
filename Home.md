@@ -1,7 +1,7 @@
 <h1 align="center">Selamat Datang di Wiki Latex-Template-UnivTerbuka</h1>
 
 <p align="center">
-<img width="40%" alt="Indonesian man - Welcoming" src="https://github.com/user-attachments/assets/8b408069-34dd-4477-851f-f63b137a7210" />
+<img width="500px" alt="Indonesian man - Welcoming" src="https://github.com/user-attachments/assets/8b408069-34dd-4477-851f-f63b137a7210" />
 </p>
 
 Proyek ini merupakan inisiatif mandiri yang bertujuan untuk menyediakan standarisasi dokumen akademik menggunakan LaTeX. _Template_ ini dirancang untuk membantu siswa, mahasiswa, dan peneliti dalam menghasilkan karya tulis dengan kualitas tipografi profesional yang sesuai dengan kaidah penulisan ilmiah di Indonesia.
