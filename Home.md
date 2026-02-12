@@ -10,7 +10,7 @@ Proyek ini merupakan inisiatif mandiri yang bertujuan untuk menyediakan standari
 
 Latex-Template-UnivTerbuka adalah sekumpulan _template_ atau kerangka kerja dokumen LaTeX yang telah dikonfigurasi sedemikian rupa agar siap digunakan untuk berbagai keperluan akademik di Universitas Terbuka, mulai dari pengerjaan diskusi & tugas mingguan hingga penyusunan karya tulis ilmiah.
 
-Bagi Anda dan sebagian mahasiswa, LaTeX umumnya dianggap memiliki kurva pembelajaran yang tajam selayaknya _menulis kode untuk membuat dokumen_. Proyek ini hadir untuk menjembatani jarak tersebut dengan menyediakan pengaturan _preamble_ yang matang, variabel/perintah yang membantu proses pengisian data diri, dan fitur pendukung lainnya, sehingga pengguna dapat fokus sepenuhnya pada substansi konten tanpa harus terbebani oleh pengaturan tata letak (_layouting_) maupun penggantian nomor lampiran dan _level_ subjudul saat revisi.
+Bagi Anda dan sebagian mahasiswa, LaTeX umumnya dianggap memiliki kurva pembelajaran yang tajam selayaknya _menulis kode untuk membuat dokumen_. Proyek ini hadir untuk menjembatani jarak tersebut dengan menyediakan pengaturan _preamble_ yang matang, variabel/perintah yang membantu proses pengisian data diri, dan fitur pendukung lainnya, sehingga mahasiswa dapat fokus sepenuhnya pada substansi konten tanpa harus terbebani oleh pengaturan tata letak (_layouting_) maupun penggantian nomor lampiran dan _level_ subjudul saat revisi.
 
 ## Tujuan Proyek
 
