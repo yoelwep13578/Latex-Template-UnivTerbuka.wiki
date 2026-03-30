@@ -254,7 +254,7 @@ Sistem operasi berbasis Arch Linux umumnya menggunakan \texttt{pacman} sebagai p
 </p>
 
 > [!NOTE]
-> `\texttt` tidak dapat mengisolasi karakter sensitif maupun kode yang dapat bentrok dengan kode LaTeX. Untuk mengatasinya, gunakan perintah `\verb`, `\lstinline`, atau lainnya dengan membaca Wiki Baris Kode dan Kode Program.
+> `\texttt` tidak dapat mengisolasi karakter sensitif maupun kode yang dapat bentrok dengan kode LaTeX. Untuk mengatasinya, gunakan perintah `\verb`, `\lstinline`, atau lainnya dengan membaca Wiki [Baris Kode dan Kode Program.](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/wiki/Kode-Program,-Baris-Perintah,-dan-Istilah-Teknis-Sistem#inline-cara-klasik-dengan-texttt-verb-atau-lstinline)
 
 
 
