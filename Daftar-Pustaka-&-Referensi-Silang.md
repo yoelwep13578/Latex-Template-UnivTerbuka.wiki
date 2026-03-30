@@ -532,7 +532,7 @@ Buku menggunakan _entry_ `@book`. Anda dapat menggunakan `@book` untuk setiap ka
 
 #### Format yang Menyesuaikan Pedoman Karya Tulis Universitas Terbuka ![MKWI4560](https://img.shields.io/badge/MKWI4560-p?style=flat-square&logo=bookstack&logoColor=white&color=blue)
 
-Format pedoman UT tidak bertentangan dengan format LaTeX/BibTeX di atas. Anda dapat menggunakannya sesuai dengan inforamsi yang perlu diisi saja, misalnya `author`, `year`, `title`, `edition`, `address`, dan `publisher`. Beberapa contohnya dapat dilihat di bawah ini.
+Format pedoman UT tidak bertentangan dengan format LaTeX/BibTeX di atas. Anda dapat menggunakannya sesuai dengan informasi yang perlu diisi saja, misalnya `author`, `year`, `title`, `edition`, `address`, dan `publisher`. Beberapa contohnya dapat dilihat di bawah ini.
 
 ##### Satu Buku Utuh: Orang sebagai Penulis (`@book`)
 
@@ -605,7 +605,7 @@ Artikel ilmiah yang telah terbit di dalam jurnal menggunakan _entry_ `@article`.
 
 #### Format yang Menyesuaikan Pedoman Karya Tulis Universitas Terbuka ![MKWI4560](https://img.shields.io/badge/MKWI4560-p?style=flat-square&logo=bookstack&logoColor=white&color=blue)
 
-Format pedoman UT tidak bertentangan dengan format LaTeX/BibTeX di atas. Anda dapat menggunakannya sesuai dengan inforamsi yang perlu saja, misalnya `author`, `year`, `title`, `journal`, `volume`, `number`, `pages`, dan `doi`.
+Format pedoman UT tidak bertentangan dengan format LaTeX/BibTeX di atas. Anda dapat menggunakannya sesuai dengan informasi yang perlu saja, misalnya `author`, `year`, `title`, `journal`, `volume`, `number`, `pages`, dan `doi`.
 
 ### Majalah
 
