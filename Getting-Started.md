@@ -17,16 +17,16 @@ Overleaf merupakan layanan yang paling populer di dunia. Overleaf memiliki fitur
 > [!NOTE]
 > Perlu diperhatikan bahwa akun gratisan memiliki batasan waktu kompilasi (_compile timeout_) sehingga dokumen yang sangat besar atau kompleks tidak bisa di-_compile_ karena terkena _compile timed out_.
 
-### [Crixet](https://crixet.com)
+### ~[Crixet](https://crixet.com)~ Prism
 
 <p align="center">
 <img width="80%" src="https://github.com/user-attachments/assets/9e6b2348-dcd4-492b-a954-7988eb38c75e" />
 </p>
 
-Crixet merupakan layanan alternatif yang sangat baik bagi pengguna yang membutuhkan waktu kompilasi lebih lama tanpa batasan ketat seperti pada versi gratis Overleaf. Mengingat tidak ada batasan waktu _compile_, proses kompilasinya tetap stabil untuk mengerjakan dokumen akademik besar.
+~Crixet~ merupakan layanan alternatif yang sangat baik bagi pengguna yang membutuhkan waktu kompilasi lebih lama tanpa batasan yang terlalu mengekang seperti pada versi gratis Overleaf. Mengingat tidak ada batasan waktu _compile_, proses kompilasinya tetap stabil untuk mengerjakan dokumen akademik besar.
 
 > [!NOTE]
-> Crixet masih dalam tahap beta.
+> Crixet hanya dibahas di sini sebagai "histori" saja. Sekitar tanggal 19 Februari 2026, Crixet telah mengambil keputusan untuk bergabung dengan OpenAI, serta mengganti nama dari Crixet menjadi Prism. Anda dapat menilai sendiri mengenai keputusan ini _apakah ini bagus atau jelek_. Jangan gunakan ini jika Anda masih sayang dengan data dan ciri khas Anda.
 
 ### [TeX Page](https://texpage.com)
 
@@ -598,20 +598,20 @@ Anda dapat menutup _window settings_ tersebut, lalu cobalah untuk meng-_compile 
 Jika sudah begini, berarti Anda perlu beralih ke alternatif lain, baik memakai layanan selain Overleaf maupun meng-_compile_-nya sendiri secara _offline_.
 
 
-### Crixet
+### ~Crixet~
 
-Anda dapat mencoba menggunakan Crixet secara langsung tanpa perlu _sign up/login_, tapi lebih baik _sign up/login_ jika Anda ingin menyimpan dokumen LaTeX di sana dalam waktu yang lama. Silakan kunjungi https://app.crixet.com, kemudian buatlah proyek baru dengan mengeklik _**Start from Scratch**_ atau _**+ New**_. _Editor_ akan tampil seperti ini.
+~Anda dapat mencoba menggunakan Crixet secara langsung tanpa perlu _sign up/login_, tapi lebih baik _sign up/login_ jika Anda ingin menyimpan dokumen LaTeX di sana dalam waktu yang lama. Silakan kunjungi https://app.crixet.com, kemudian buatlah proyek baru dengan mengeklik _**Start from Scratch**_ atau _**+ New**_. _Editor_ akan tampil seperti ini.~
 
 <img src="https://github.com/user-attachments/assets/b6788ff5-a7b9-4f44-913b-e0731f610356" />
 
 > [!TIP]
-> Untuk mengganti nama proyek, klik tulisan _**New Project**_ di sebelah kiri atas ⟶ _**Rename**_ ⟶ lalu ganti namanya sesuai keinginan Anda
+> ~Untuk mengganti nama proyek, klik tulisan _**New Project**_ di sebelah kiri atas ⟶ _**Rename**_ ⟶ lalu ganti namanya sesuai keinginan Anda~
 
-Selanjutnya, hapuslah _file_ `main.tex` yang ada di Crixet (klik kanan di _file_ `main.tex` ⟶ _**Delete**_), kemudian _upload_ semua _file_ dalam _folder template_ yang Anda miliki ke Crixet dengan cara _drag-n-drop_ menuju _sidebar_ kiri.
+~Selanjutnya, hapuslah _file_ `main.tex` yang ada di Crixet (klik kanan di _file_ `main.tex` ⟶ _**Delete**_), kemudian _upload_ semua _file_ dalam _folder template_ yang Anda miliki ke Crixet dengan cara _drag-n-drop_ menuju _sidebar_ kiri.~
 
 <img src="https://github.com/user-attachments/assets/1aa21bdc-4469-4056-af76-51e91af62814" />
 
-Setelahnya, silakan coba _compile_ dokumennya dengan mengeklik tombol _**Compile/Recompile**_. Anda tidak perlu mengganti mesin _compiler_ secara manual karena Crixet dapat mengganti ke `LuaLaTeX` secara otomatis melalui _magic comment_ `!TeX program = lualatex`
+~Setelahnya, silakan coba _compile_ dokumennya dengan mengeklik tombol _**Compile/Recompile**_. Anda tidak perlu mengganti mesin _compiler_ secara manual karena Crixet dapat mengganti ke `LuaLaTeX` secara otomatis melalui _magic comment_ `!TeX program = lualatex`~
 
 <img src="https://github.com/user-attachments/assets/9a3a0cd3-7941-47d7-9853-9d20950da243" />
 
