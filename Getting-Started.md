@@ -241,7 +241,7 @@ Semua _template_ di atas memiliki tiga edisi sebagai berikut.
 > [!NOTE]
 > Jika edisi With Example digunakan di Overleaf, kemungkinan besar _template_ ini tidak bisa di-_compile_ karena terkena [_compile timed out_](https://www.overleaf.com/learn/how-to/Overleaf_plan_limits).
 
-- **Rewritten Showcase**. _Template_ edisi ini memiliki isi/konten berupa contoh karya tulis yang ditulis kembali (_rewrite_) dengan _template_ ini. Edisi ini tidak dimasukkan ke dalam _Release_, melainkan hanya ditaruh di _compiler online_ Crixet supaya Anda dapat melihat contoh penulisannya secara mandiri.
+- **Rewritten Showcase**. _Template_ edisi ini memiliki isi/konten berupa contoh karya tulis yang ditulis kembali (_rewrite_) dengan _template_ ini. Edisi ini tidak dimasukkan ke dalam _Release_, melainkan hanya ditaruh di _compiler online_ supaya Anda dapat melihat contoh penulisannya secara mandiri.
 
   ![Artikel Ilmiah](https://img.shields.io/badge/Artikel%20Ilmiah-Bet?style=flat-square&color=black) [Kapabilitas Proses Kinerja Layanan Mal Pelayanan Publik Kota Bogor](https://app.crixet.com/?u=c6757643-482b-4976-9e45-7ca5fcaa41f8&pg=1&m=main.tex&d=7) <br>
   ![Artikel Ilmiah](https://img.shields.io/badge/Artikel%20Ilmiah-Bet?style=flat-square&color=black) [Metode Klasifikasi Jaringan Syaraf Tiruan Backpropagation Pada Mahasiswa Statistika Universitas Terbuka](https://app.crixet.com/?u=333065a5-4d01-49a6-a82a-58ef805d6270&pg=1&m=main.tex&d=7) <br>
@@ -250,7 +250,7 @@ Semua _template_ di atas memiliki tiga edisi sebagai berikut.
   ![Buku Tugas Tutorial](https://img.shields.io/badge/Buku%20Tugas-Bet?style=flat-square&color=black) [Manajemen](https://app.crixet.com/?u=80cda949-1bb4-4286-8f36-c15526743a89&pg=1&m=main.tex&d=7) <br>
   ![Jawaban Diskusi Tutorial](https://img.shields.io/badge/Jawaban%20Diskusi-Bet?style=flat-square&color=black) [Komputer 1](https://app.crixet.com/?u=16ac98c0-cded-4485-880a-c19b2f93ba7a&pg=1&m=main.tex)
 
-- **Simple**. _Template_ edisi ini hanya berisi satu paragraf _dummy_ di setiap bagian (kosongan). Edisi ini dapat digunakan di _compiler online_ seperti Overleaf, Crixet, atau di-_compile_ sendiri secara _offline_. Pilihlah edisi ini jika Anda ingin memakai _template ini_ secara langsung.
+- **Simple**. _Template_ edisi ini hanya berisi satu paragraf _dummy_ di setiap bagian (kosongan). Edisi ini dapat digunakan di _compiler online_ seperti Overleaf, atau di-_compile_ sendiri secara _offline_. Pilihlah edisi ini jika Anda ingin memakai _template ini_ secara langsung.
 
 ## Men-_download Template_
 
@@ -567,7 +567,7 @@ Setelah Anda memperoleh _template_ ini dan telah ditempatkan di direktori yang m
 
 ## Metode _Online_
 
-Layanan LaTeX _online_ yang dibahas di sini hanyalah Overleaf, Crixet, dan TeX Page.
+Layanan LaTeX _online_ yang dibahas di sini hanyalah Overleaf dan TeX Page.
 
 ### Overleaf
 
