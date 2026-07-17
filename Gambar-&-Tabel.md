@@ -1,4 +1,16 @@
-# Menyisipkan Gambar ![graphicx](https://img.shields.io/badge/graphicx-package?style=flat-square&logo=hackthebox&logoColor=white&color=forestgreen)
+<h1 align="center">
+<picture>
+<source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eac1c5e6-c48e-4ede-8ea9-68a8ed221a97" />
+</picture>
+Menyisipkan Gambar
+<picture>
+<source srcset="https://github.com/user-attachments/assets/2e77e475-90ff-45a9-88fd-93459bd456b6" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eda1c879-88f4-45e0-946a-7a2945e102ff" />
+</picture>
+</h1>
+
+<p align="center"><img src="https://img.shields.io/badge/graphicx-package?style=flat-square&logo=hackthebox&logoColor=white&color=forestgreen" /></p>
 
 Dalam _template_ ini, semua gambar diletakkan di dalam _folder_ `images`. Selain format gambar umum seperti `.jpg`, `.png`, atau lainnya, Anda juga dapat menyisipkan gambar berformat `.pdf` yang berasal dari hasil kompilasi LaTeX maupun _software_ pengolahan grafik data. Perintah yang digunakan untuk menyisipkan gambar adalah `\includegraphics`.
 
@@ -235,7 +247,17 @@ Lihatlah \autoref{fig:rel-kereta}.
 
 
 
-# Membuat Tabel
+<h1 align="center">
+<picture>
+<source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eac1c5e6-c48e-4ede-8ea9-68a8ed221a97" />
+</picture>
+Membuat Tabel
+<picture>
+<source srcset="https://github.com/user-attachments/assets/2e77e475-90ff-45a9-88fd-93459bd456b6" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eda1c879-88f4-45e0-946a-7a2945e102ff" />
+</picture>
+</h1>
 
 Pembuatan tabel di _LaTeX_ umumnya menggunakan format seperti ini.
 
