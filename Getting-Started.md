@@ -2,11 +2,11 @@ Sebelum mulai menulis dokumen, Anda harus menentukan metode pengerjaan yang akan
 
 # Menentukan Metode Kompilasi
 
-## ☁️ Metode _Online_ (Tanpa Instalasi)
+## Metode _Online_ (Tanpa Instalasi)
 
 Metode ini sangat disarankan bagi pemula karena tidak memerlukan ruang penyimpanan di komputer dan proses penyetelan yang rumit. Anda hanya memerlukan _web browser_ dan koneksi internet yang cukup stabil. Ada beberapa sarana yang dapat Anda pilih sesuai kebutuhan, di antaranya:
 
-### [Overleaf](https://overleaf.com)
+### _[Overleaf](https://overleaf.com)_
 
 <p align="center">
 <img width="80%" src="https://github.com/user-attachments/assets/283ade7f-bee3-4abc-9226-24d2ba07eaa7" />
@@ -17,7 +17,7 @@ Overleaf merupakan layanan yang paling populer di dunia. Overleaf memiliki fitur
 > [!NOTE]
 > Perlu diperhatikan bahwa akun gratisan memiliki batasan waktu kompilasi (_compile timeout_) sehingga dokumen yang sangat besar atau kompleks tidak bisa di-_compile_ karena terkena _compile timed out_.
 
-### ~[Crixet](https://crixet.com)~ Prism
+### _~[Crixet](https://crixet.com)~ Prism_
 
 <p align="center">
 <img width="80%" src="https://github.com/user-attachments/assets/9e6b2348-dcd4-492b-a954-7988eb38c75e" />
@@ -28,20 +28,20 @@ Overleaf merupakan layanan yang paling populer di dunia. Overleaf memiliki fitur
 > [!NOTE]
 > Crixet hanya dibahas di sini sebagai "histori" saja. Sekitar tanggal 19 Februari 2026, Crixet telah mengambil keputusan untuk bergabung dengan OpenAI, serta mengganti nama dari Crixet menjadi Prism. Anda dapat menilai sendiri mengenai keputusan ini _apakah ini bagus atau jelek_. Jangan gunakan ini jika Anda masih sayang dengan data dan ciri khas Anda.
 
-### [TeX Page](https://texpage.com)
+### _[TeX Page](https://texpage.com)_
 
 <p align="center">
 <img width="80%" src="https://github.com/user-attachments/assets/5e7acf43-5638-4598-b491-735fd0c5d36e" />
 </p>
 
-TeX Page merupakan layanan alternatif yang memiliki keseimbangan antara kemudahan penggunaan dan fitur teknis yang lengkap. Layanan ini juga tidak ada batasan waktu kompilasi, sehingga cocok untuk mengerjakan dokumen akademik besar sekaligus menginginkan proses pengerjaan yang rapi.
+TeX Page merupakan layanan alternatif yang memiliki keseimbangan antara kemudahan penggunaan dan fitur teknis yang lengkap. Layanan ini juga memiliki batasan waktu kompilasi 30 detik, sehingga cukup untuk mengerjakan dokumen akademik besar.
 
 
-## 🖨️ Metode _Offline_ (Instalasi Mandiri)
+## Metode _Offline_ (Instalasi Mandiri)
 
 Metode ini cocok bagi Anda yang ingin mengerjakan dokumen secara _offline_ atau memiliki pegangan yang kuat atas privasi dokumen. Dalam metode instalasi mandiri, Anda perlu memasang dua komponen, yaitu Distribusi LaTeX (sebagai "mesin" pengolah) dan _Text/Code Editor_ (tempat Anda mengetik kode).
 
-### Distribusi LaTeX
+### _Distribusi LaTeX_
 
 Distribusi LaTeX adalah paket lengkap yang berisi sistem _typesetting_ TeX, bahasa _markup_ LaTeX, dan komponen penunjangnya. Ada tiga distribusi LaTeX terkenal yang perlu Anda instal terlebih dulu, dapat dipilih antara:
 
@@ -226,37 +226,37 @@ Setelah VS Code terinstal, silakan pasang _extension_ LaTeX Workspace.
 
 ## Macam-macam _Template_
 
-Repositori ini menyediakan beberapa _template_ sebagai berikut.
+_Template_ versi 2 menyediakan _template_ sebagai berikut.
 
-- **Artikel Ilmiah**. _Template_ untuk penyusunan karya tulis artikel ilmiah.
-- **Artikel**. _Template_ untuk tugas tutorial (_online_, _webinar_, dll.) berbentuk artikel.
-- **Makalah**. _Template_ untuk tugas tutorial (_online_, _webinar_, dll.) berbentuk makalah.
-- **Tugas Tutorial**. _Template_ untuk tugas tutorial (_online_, _webinar_, dll.) biasa.
-- **Diskusi Tutorial**. _Template_ untuk diskusi tutorial (_online_, _webinar_, dll.) mingguan.
+- **Artikel**. _Template_ untuk menyusun artikel biasa maupun artikel ilmiah.
+- **Makalah**. _Template_ untuk menyusun makalah, sebagai makalah biasa atau makalah untuk penugasan.
+- **Lembar Jawaban**. _Template_ yang berisi soal jawab dalam bentuk lembar jawaban (seperti artikel).
+- **Buku Tugas**. _Template_ yang berisi soal jawab dalam bentuk seperti buku (ada halaman sampul dan seperti makalah).
 
-Semua _template_ di atas memiliki tiga edisi sebagai berikut.
-
-- **With Example**. _Template_ edisi ini memiliki isi/konten yang cukup banyak untuk memuat pameran (_showcase_) semua fitur, contoh pemakaian, dan contoh tampilannya. Edisi ini hanya disarankan untuk di-_compile_ dengan metode [menulis _offline_/_compile_ sendiri](#menentukan-metode-kompilasi) atau di-_compile_ memakai layanan _online_ selain Overleaf. Pilihlah versi ini jika Anda ingin membaca dan melihat-lihat contoh dokumennya terlebih dulu.
-
-> [!NOTE]
-> Jika edisi With Example digunakan di Overleaf, kemungkinan besar _template_ ini tidak bisa di-_compile_ karena terkena [_compile timed out_](https://www.overleaf.com/learn/how-to/Overleaf_plan_limits).
-
-- **Rewritten Showcase**. _Template_ edisi ini memiliki isi/konten berupa contoh karya tulis yang ditulis kembali (_rewrite_) dengan _template_ ini. Edisi ini tidak dimasukkan ke dalam _Release_, melainkan hanya ditaruh di _compiler online_ supaya Anda dapat melihat contoh penulisannya secara mandiri.
-
-  ![Artikel Ilmiah](https://img.shields.io/badge/Artikel%20Ilmiah-Bet?style=flat-square&color=black) [Kapabilitas Proses Kinerja Layanan Mal Pelayanan Publik Kota Bogor](https://app.crixet.com/?u=c6757643-482b-4976-9e45-7ca5fcaa41f8&pg=1&m=main.tex&d=7) <br>
-  ![Artikel Ilmiah](https://img.shields.io/badge/Artikel%20Ilmiah-Bet?style=flat-square&color=black) [Metode Klasifikasi Jaringan Syaraf Tiruan Backpropagation Pada Mahasiswa Statistika Universitas Terbuka](https://app.crixet.com/?u=333065a5-4d01-49a6-a82a-58ef805d6270&pg=1&m=main.tex&d=7) <br>
-  ![Artikel Tugas](https://img.shields.io/badge/Artikel%20(Tugas)-Bet?style=flat-square&color=black) [Pendidikan Kewarganegaraan](https://app.crixet.com/?u=ca2f55bb-70ad-432b-9ff2-e1d6b7ad74a6&pg=1&m=main.tex&d=7) <br>
-  ![Makalah Tugas](https://img.shields.io/badge/Makalah%20(Tugas)-Bet?style=flat-square&color=black) [Bahasa Indonesia](https://app.crixet.com/?u=b0986b9f-bd8d-4f21-b614-fba1e734453e&pg=1&m=main.tex&d=7) <br>
-  ![Buku Tugas Tutorial](https://img.shields.io/badge/Buku%20Tugas-Bet?style=flat-square&color=black) [Manajemen](https://app.crixet.com/?u=80cda949-1bb4-4286-8f36-c15526743a89&pg=1&m=main.tex&d=7) <br>
-  ![Jawaban Diskusi Tutorial](https://img.shields.io/badge/Jawaban%20Diskusi-Bet?style=flat-square&color=black) [Komputer 1](https://app.crixet.com/?u=16ac98c0-cded-4485-880a-c19b2f93ba7a&pg=1&m=main.tex)
-
-- **Simple**. _Template_ edisi ini hanya berisi satu paragraf _dummy_ di setiap bagian (kosongan). Edisi ini dapat digunakan di _compiler online_ seperti Overleaf, atau di-_compile_ sendiri secara _offline_. Pilihlah edisi ini jika Anda ingin memakai _template ini_ secara langsung.
+> _Template_ versi 1 menyediakan _template_ sebagai berikut.
+> 
+> - **Artikel Ilmiah**. _Template_ untuk penyusunan karya tulis artikel ilmiah.
+> - **Artikel**. _Template_ untuk tugas tutorial (_online_, _webinar_, dll.) berbentuk artikel.
+> - **Makalah**. _Template_ untuk tugas tutorial (_online_, _webinar_, dll.) berbentuk makalah.
+> - **Tugas Tutorial**. _Template_ untuk tugas tutorial (_online_, _webinar_, dll.) biasa.
+> - **Diskusi Tutorial**. _Template_ untuk diskusi tutorial (_online_, _webinar_, dll.) mingguan.
+> 
+> Semua _template_ di atas memiliki tiga edisi sebagai berikut.
+> 
+> - **With Example**. _Template_ edisi ini memiliki isi/konten yang cukup banyak untuk memuat pameran (_showcase_) semua fitur, contoh pemakaian, dan contoh tampilannya. Edisi ini hanya disarankan untuk di-_compile_ dengan metode [menulis _offline_/_compile_ sendiri](#menentukan-metode-kompilasi) atau di-_compile_ memakai layanan _online_ selain Overleaf. Pilihlah versi ini jika Anda ingin membaca dan melihat-lihat contoh dokumennya terlebih dulu.
+>
+> > [!NOTE]
+> > Jika edisi With Example digunakan di Overleaf, kemungkinan besar _template_ ini tidak bisa di-_compile_ karena terkena [_compile timed out_](https://www.overleaf.com/learn/how-to/Overleaf_plan_limits).
+> 
+> - **Rewritten Showcase**. _Template_ edisi ini memiliki isi/konten berupa contoh karya tulis yang ditulis kembali (_rewrite_) dengan _template_ ini. Edisi ini tidak dimasukkan ke dalam _Release_, melainkan hanya ditaruh di _compiler online_ supaya Anda dapat melihat contoh penulisannya secara mandiri. Namun untuk saat ini edisi ini sudah tidak ada lagi karena keputusan perubahan Crixet.
+> 
+> - **Simple**. _Template_ edisi ini hanya berisi satu paragraf _dummy_ di setiap bagian (kosongan). Edisi ini dapat digunakan di _compiler online_ seperti Overleaf, atau di-_compile_ sendiri secara _offline_. Pilihlah edisi ini jika Anda ingin memakai _template ini_ secara langsung.
 
 ## Men-_download Template_
 
 Setelah membaca keterangan di atas, Anda dapat men-_download template_ ini dengan cara _download_ dari _source_ (men-_download_ dari _master/main_), cara selektif melalui _release_, atau pilih sendiri di bawah ini.
 
-**_Source Master_ dan _Release_**
+### _Dari Master dengan Update Berkelanjutan_
 
 [![Clone Main sebagai Zip](https://img.shields.io/badge/Main-Clone_sebagai_Zip-303030?style=for-the-badge&logoColor=white&logo=git)](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/archive/refs/heads/main.zip)
 [![Download dari Release](https://img.shields.io/github/v/tag/yoelwep13578/Latex-Template-UnivTerbuka?style=for-the-badge&logo=github&label=Download%20dari%20Release&color=EF2D5E)](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/releases/latest)
@@ -267,7 +267,9 @@ Setelah membaca keterangan di atas, Anda dapat men-_download template_ ini denga
 > git clone https://github.com/yoelwep13578/Latex-Template-UnivTerbuka.git ~/Downloads/Latex-Template-UnivTerbuka
 > ```
 
-**Pilih Sendiri**
+### _Dari Release_
+
+#### _Template_ Versi 1
 
 | Simple |
 |--------|
