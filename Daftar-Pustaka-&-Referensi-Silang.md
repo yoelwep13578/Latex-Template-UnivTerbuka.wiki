@@ -1,4 +1,14 @@
-# Mengenal BibTeX
+<h1 align="center">
+<picture>
+<source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eac1c5e6-c48e-4ede-8ea9-68a8ed221a97" />
+</picture>
+Mengenal BibTeX
+<picture>
+<source srcset="https://github.com/user-attachments/assets/2e77e475-90ff-45a9-88fd-93459bd456b6" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eda1c879-88f4-45e0-946a-7a2945e102ff" />
+</picture>
+</h1>
 
 BibTeX adalah sebuah sistem manajemen referensi yang memisahkan data sumber sitasi (disimpan dalam _file_ `.bib`) dengan tampilan sitasi yang ada di dalam dokumen. Keuntungannya adalah Anda cukup memasukkan data sekali (di dalam `reference.bib`), dan Anda bisa mengutipnya berkali-kali dengan format yang sama.
 
@@ -471,7 +481,20 @@ Bila dikaitkan dengan contoh _URL Date_ sebelumnya, maka hasilnya akan menjadi:
 > Retrieved February 1, 2026, from https://pustaka.ut.ac.id/lib/mkwi4560-panduan-mata-kuliah-karya-ilmiah-program-sarjana-dan-diploma-iv-universitas-terbuka/
 
 
-# Mengelola Daftar Pustaka dengan BibTeX
+
+
+
+<h1 align="center">
+<picture>
+<source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eac1c5e6-c48e-4ede-8ea9-68a8ed221a97" />
+</picture>
+Mengelola Daftar Pustaka dengan BibTeX
+<picture>
+<source srcset="https://github.com/user-attachments/assets/2e77e475-90ff-45a9-88fd-93459bd456b6" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eda1c879-88f4-45e0-946a-7a2945e102ff" />
+</picture>
+</h1>
 
 ## Memperoleh Kode dari _Reference Manager_
 
@@ -941,7 +964,21 @@ Situs _web online_ menggunakan _entry_ `@misc` atau bisa juga `@online`.
 
 
 
-# Referensi Silang ![hyperref](https://img.shields.io/badge/hyperref-package?style=flat-square&logo=hackthebox&logoColor=white&color=indianred)
+
+
+<h1 align="center">
+<picture>
+<source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eac1c5e6-c48e-4ede-8ea9-68a8ed221a97" />
+</picture>
+Referensi Silang
+<picture>
+<source srcset="https://github.com/user-attachments/assets/2e77e475-90ff-45a9-88fd-93459bd456b6" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eda1c879-88f4-45e0-946a-7a2945e102ff" />
+</picture>
+</h1>
+
+<p align="center"><img src="https://img.shields.io/badge/hyperref-package?style=flat-square&logo=hackthebox&logoColor=white&color=indianred" /></p>
 
 ## Kutipan: Sitasi Naratif
 
