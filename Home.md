@@ -6,11 +6,15 @@
 
 Proyek ini merupakan inisiatif mandiri yang bertujuan untuk menyediakan standarisasi dokumen akademik menggunakan LaTeX. _Template_ ini dirancang untuk membantu siswa, mahasiswa, dan peneliti dalam menghasilkan karya tulis dengan kualitas tipografi profesional yang sesuai dengan kaidah penulisan ilmiah di Indonesia.
 
+
+
 ## Ringkasan Proyek
 
-Latex-Template-UnivTerbuka adalah sekumpulan _template_ atau kerangka kerja dokumen LaTeX yang telah dikonfigurasi sedemikian rupa agar siap digunakan untuk berbagai keperluan akademik di Universitas Terbuka, mulai dari pengerjaan diskusi & tugas mingguan hingga penyusunan karya tulis ilmiah.
+`Latex-Template-UnivTerbuka adalah sekumpulan` _template_ atau kerangka kerja dokumen LaTeX yang telah dikonfigurasi sedemikian rupa agar siap digunakan untuk berbagai keperluan akademik di Universitas Terbuka (atau kampus lain jika ada kesamaan format atau bersedia melakukan sedikit penyesuaian), mulai dari pengerjaan diskusi & tugas mingguan hingga penyusunan karya tulis ilmiah.
 
 Bagi Anda dan sebagian mahasiswa, LaTeX umumnya dianggap memiliki kurva pembelajaran yang tajam selayaknya _menulis kode untuk membuat dokumen_. Proyek ini hadir untuk menjembatani jarak tersebut dengan menyediakan pengaturan _preamble_ yang matang, variabel/perintah yang membantu proses pengisian data diri, dan fitur pendukung lainnya, sehingga mahasiswa dapat fokus sepenuhnya pada substansi konten tanpa harus terbebani oleh pengaturan tata letak (_layouting_) maupun penggantian nomor lampiran dan _level_ subjudul saat revisi.
+
+
 
 ## Tujuan Proyek
 
@@ -21,6 +25,8 @@ Pengembangan proyek ini didasarkan pada beberapa tujuan utama:
 2. **Efisiensi Penulisan**: Membantu pengguna mengelola referensi (sitasi), daftar isi, daftar gambar, daftar tabel, daftar kode program, dan persamaan matematika secara otomatis dan akurat.
 
 3. **Literasi Teknologi**: Memperkenalkan _type-setting system_ LaTeX sebagai alternatif yang lebih stabil dan bertenaga dibandingkan pengolah kata (_word processor_).
+
+
 
 ## Harapan dan Visi ke Depan
 
