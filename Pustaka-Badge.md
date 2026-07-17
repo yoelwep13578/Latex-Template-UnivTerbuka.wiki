@@ -1,5 +1,18 @@
 Halaman ini hanya digunakan untuk menyimpan daftar _badge_ dari _package-package_ LaTeX.
 
+<h1 align="center">
+<picture>
+<source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eac1c5e6-c48e-4ede-8ea9-68a8ed221a97" />
+</picture>
+Heading Satu Tampil Seperti Ini
+<picture>
+<source srcset="https://github.com/user-attachments/assets/2e77e475-90ff-45a9-88fd-93459bd456b6" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eda1c879-88f4-45e0-946a-7a2945e102ff" />
+</picture>
+</h1>
+
+
 
 ### Tata Letak & Dokumen
 ![geometry](https://img.shields.io/badge/geometry-package?style=flat-square&logo=hackthebox&logoColor=white&color=royalblue)
