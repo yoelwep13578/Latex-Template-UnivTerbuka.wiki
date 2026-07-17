@@ -1,6 +1,16 @@
 Sebelum mulai menulis dokumen, Anda harus menentukan metode pengerjaan yang akan digunakan. Terdapat dua cara utama untuk menggunakan LaTeX: Metode _Online_ (_Cloud-Based_) atau Metode _Offline_ (_Local Installation_).
 
-# Menentukan Metode Kompilasi
+<h1 align="center">
+<picture>
+<source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eac1c5e6-c48e-4ede-8ea9-68a8ed221a97" />
+</picture>
+Menentukan Metode Kompilasi
+<picture>
+<source srcset="https://github.com/user-attachments/assets/2e77e475-90ff-45a9-88fd-93459bd456b6" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eda1c879-88f4-45e0-946a-7a2945e102ff" />
+</picture>
+</h1>
 
 ## Metode _Online_ (Tanpa Instalasi)
 
@@ -280,7 +290,18 @@ Setelah membaca keterangan di atas, Anda dapat men-_download template_ ini denga
 | [![Artikel Biasa](https://img.shields.io/badge/Artikel_Biasa-303030?style=for-the-badge&logoColor=white&logo=GoogleDocs)](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/releases/latest/download/Template.Artikel---With.Example---v1.3.2.zip) [![Artikel Ilmiah](https://img.shields.io/badge/Artikel_Ilmiah-303030?style=for-the-badge&logoColor=white&logo=GoogleDocs)](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/releases/latest/download/Template.Artikel.Ilmiah---With.Example---v1.3.2.zip) [![Makalah](https://img.shields.io/badge/Makalah-303030?style=for-the-badge&logoColor=white&logo=GoogleDocs)](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/releases/latest/download/Template.Makalah---With.Example---v1.3.2.zip) [![Lembar Jawaban Diskusi](https://img.shields.io/badge/Lembar_Jawaban_Diskusi_Tutorial-303030?style=for-the-badge&logoColor=white&logo=GoogleDocs)](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/releases/latest/download/Template.Diskusi.Tutorial---With.Example---v1.3.2.zip) [![Buku Jawaban Tugas](https://img.shields.io/badge/Buku_Jawaban_Tugas_Tutorial-303030?style=for-the-badge&logoColor=white&logo=GoogleDocs)](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/releases/latest/download/Template.Tugas.Tutorial---With.Example---v1.3.2.zip) |
 
 
-# Menyiapkan _Template_
+
+<h1 align="center">
+<picture>
+<source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eac1c5e6-c48e-4ede-8ea9-68a8ed221a97" />
+</picture>
+Menyiapkan <i>Template</i>
+<picture>
+<source srcset="https://github.com/user-attachments/assets/2e77e475-90ff-45a9-88fd-93459bd456b6" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eda1c879-88f4-45e0-946a-7a2945e102ff" />
+</picture>
+</h1>
 
 Setelah Anda men-_download template_ ini, Anda perlu mengatur penempatan _folder_ agar rapi dan mudah dijangkau. LaTeX sebenarnya berbentuk dari banyak _file_ dan _folder_ sehingga harus diperlakukan dan disimpan selayaknya _folder_ proyek.
 
@@ -563,7 +584,17 @@ Silakan ekstrak/salin _folder_ tersebut ke direktori dokumen yang biasanya Anda 
 
 
 
-# Menyiapkan _Template_ ke _LaTeX Editor_
+<h1 align="center">
+<picture>
+<source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eac1c5e6-c48e-4ede-8ea9-68a8ed221a97" />
+</picture>
+Menyiapkan <i>Template</i> ke <i>LaTeX Editor</i>
+<picture>
+<source srcset="https://github.com/user-attachments/assets/2e77e475-90ff-45a9-88fd-93459bd456b6" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eda1c879-88f4-45e0-946a-7a2945e102ff" />
+</picture>
+</h1>
 
 Setelah Anda memperoleh _template_ ini dan telah ditempatkan di direktori yang mudah dijangkau, sekarang Anda siapkan _template_-nya ke _LaTeX editor_ agar bisa digunakan untuk menulis dokumen seperti yang Anda inginkan. Proses penyiapan ini dibagi menjadi dua jenis, yaitu untuk [metode _compile_ lewat layanan _online_](#%EF%B8%8F-metode-online-tanpa-instalasi) dan [metode _compile offline_/mandiri](#%EF%B8%8F-metode-offline-instalasi-mandiri) dengan seperangkat keperluan yang telah Anda instal.
 
