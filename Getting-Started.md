@@ -3,7 +3,7 @@ Sebelum mulai menulis dokumen, Anda harus menentukan metode pengerjaan yang akan
 <h1 align="center">
 <picture>
 <source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
-<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eac1c5e6-c48e-4ede-8ea9-68a8ed221a97" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/c64ff792-0b25-40e0-bd22-fb418434a8ca" />
 </picture>
 Menentukan Metode Kompilasi
 <picture>
@@ -14,7 +14,7 @@ Menentukan Metode Kompilasi
 
 ## Metode _Online_ (Tanpa Instalasi)
 
-Metode ini sangat disarankan bagi pemula karena tidak memerlukan ruang penyimpanan di komputer dan proses penyetelan yang rumit. Anda hanya memerlukan _web browser_ dan koneksi internet yang cukup stabil. Ada beberapa sarana yang dapat Anda pilih sesuai kebutuhan, di antaranya:
+Metode ini sangat disarankan bagi pemula karena tidak memerlukan ruang penyimpanan di komputer dan proses penyetelan yang rumit. Anda hanya memerlukan _web browser_ dan koneksi internet yang cukup stabil. Ada 2 sarana _LaTeX Editor online_ yang kami sarankan.
 
 ### _[Overleaf](https://overleaf.com)_
 
@@ -22,21 +22,10 @@ Metode ini sangat disarankan bagi pemula karena tidak memerlukan ruang penyimpan
 <img width="80%" src="https://github.com/user-attachments/assets/283ade7f-bee3-4abc-9226-24d2ba07eaa7" />
 </P>
 
-Overleaf merupakan layanan yang paling populer di dunia. Overleaf memiliki fitur kolaborasi _real-time_ untuk merevisi maupun menyaksikan perubahan dokumennya. 
+Overleaf merupakan layanan yang paling populer di dunia. Overleaf memiliki fitur kolaborasi _real-time_ untuk merevisi maupun menyaksikan perubahan dokumennya secara bersamaan.
 
 > [!NOTE]
-> Perlu diperhatikan bahwa akun gratisan memiliki batasan waktu kompilasi (_compile timeout_) sehingga dokumen yang sangat besar atau kompleks tidak bisa di-_compile_ karena terkena _compile timed out_.
-
-### _~[Crixet](https://crixet.com)~ Prism_
-
-<p align="center">
-<img width="80%" src="https://github.com/user-attachments/assets/9e6b2348-dcd4-492b-a954-7988eb38c75e" />
-</p>
-
-~Crixet~ merupakan layanan alternatif yang sangat baik bagi pengguna yang membutuhkan waktu kompilasi lebih lama tanpa batasan yang terlalu mengekang seperti pada versi gratis Overleaf. Mengingat tidak ada batasan waktu _compile_, proses kompilasinya tetap stabil untuk mengerjakan dokumen akademik besar.
-
-> [!NOTE]
-> Crixet hanya dibahas di sini sebagai "histori" saja. Sekitar tanggal 19 Februari 2026, Crixet telah mengambil keputusan untuk bergabung dengan OpenAI, serta mengganti nama dari Crixet menjadi Prism. Anda dapat menilai sendiri mengenai keputusan ini _apakah ini bagus atau jelek_. Jangan gunakan ini jika Anda masih sayang dengan data dan ciri khas Anda.
+> Perlu diperhatikan bahwa akun gratisan memiliki batasan waktu kompilasi (_compile timeout_). Dokumen yang terlalu besar atau kompleks berpotensi gagal diproses akibat pembatasan ini.
 
 ### _[TeX Page](https://texpage.com)_
 
@@ -44,7 +33,8 @@ Overleaf merupakan layanan yang paling populer di dunia. Overleaf memiliki fitur
 <img width="80%" src="https://github.com/user-attachments/assets/5e7acf43-5638-4598-b491-735fd0c5d36e" />
 </p>
 
-TeX Page merupakan layanan alternatif yang memiliki keseimbangan antara kemudahan penggunaan dan fitur teknis yang lengkap. Layanan ini juga memiliki batasan waktu kompilasi 30 detik, sehingga cukup untuk mengerjakan dokumen akademik besar.
+TeX Page merupakan layanan alternatif yang memiliki keseimbangan antara kemudahan penggunaan dan fitur teknis yang lengkap. Layanan ini menyediakan batas waktu kompilasi gratis hingga 30 detik, sehingga aman untuk memproses dokumen akademik berukuran besar.
+
 
 
 ## Metode _Offline_ (Instalasi Mandiri)
@@ -53,9 +43,9 @@ Metode ini cocok bagi Anda yang ingin mengerjakan dokumen secara _offline_ atau 
 
 ### _Distribusi LaTeX_
 
-Distribusi LaTeX adalah paket lengkap yang berisi sistem _typesetting_ TeX, bahasa _markup_ LaTeX, dan komponen penunjangnya. Ada tiga distribusi LaTeX terkenal yang perlu Anda instal terlebih dulu, dapat dipilih antara:
+Distribusi LaTeX adalah paket lengkap yang berisi sistem _typesetting_ TeX, bahasa _markup_ LaTeX, dan komponen penunjangnya. Anda dapat memilih salah satu dari distribusi terkenal berikut sesuai dengan sistem operasi Anda:
 
-#### [**MikTeX**](https://miktex.org/download)
+#### [MikTeX](https://miktex.org/download)
 ![Windows Recommended](https://img.shields.io/badge/Windows-k?style=flat-square&logo=windows&label=Direkomendasikan%20untuk&color=blue)
 ![Linux](https://img.shields.io/badge/Linux-k?style=flat-square&logo=linux&logoColor=black&color=ffff00)
 ![Mac](https://img.shields.io/badge/MacOS-k?style=flat-square&logo=apple&color=333333)
@@ -71,16 +61,16 @@ Distribusi MikTeX hanya memiliki versi dasar (_base_) sehingga ukurannya kecil, 
 > winget install MiKTeX.MiKTeX
 > ```
 
-Setelah instalasi MikTeX selesai, silakan instal beberapa _package_ tambahan dengan cara berikut:
+Setelah instalasi MikTeX selesai, silakan aktifkan fitur instalasi otomatis dengan cara berikut:
 
-1. Buka aplikasi MikTeX Console (ada di _start menu_)
-2. Pada halaman _sidebar Overview_, pilih **_Switch to administrator mode_**
-3. Pilih _Settings_ di _sidebar_ kiri, lalu pilih _tab General_
-4. Pada bagian _"you can choose whether missing packages are to be installed on-the-fly"_, pilih/ganti pilihannya menjadi **_Always install missing packages on-the-fly_**
+1. Buka aplikasi **MikTeX Console** (tersedia di _start menu_).
+2. Pada halaman _sidebar Overview_, pilih **_Switch to administrator mode_**.
+3. Pilih _Settings_ di _sidebar_ kiri, lalu klik _tab General_.
+4. Pada bagian _"you can choose whether missing packages are to be installed on-the-fly"_, ubah pilihannya menjadi **_Always install missing packages on-the-fly_**.
 
-Setelah mengubah setelan tersebut, MikTeX langsung menginstal _package_ yang diperlukan oleh _template_ ini saat Anda memakainya.
+Setelah setelan ini aktif, MikTeX akan langsung men-_download_ paket yang diperlukan secara otomatis saat _template_ digunakan.
 
-#### [**TexLive**](https://https://www.tug.org/texlive/)
+#### [TexLive](https://https://www.tug.org/texlive/)
 ![Windows](https://img.shields.io/badge/Windows-k?style=flat-square&logo=windows&color=blue)
 ![Linux Recommended](https://img.shields.io/badge/Linux-k?style=flat-square&logo=linux&logoColor=white&label=Direkomendasikan%20untuk&color=ffff00)
 
@@ -107,30 +97,31 @@ Distribusi TeXLive memiliki versi yang beragam, dimulai dari versi dasar (_base_
 > sudo pacman -S texlive-most texlive-latex-extra
 > ```
 
-#### [**MacTeX**](https://www.tug.org/mactex/mactex-download.html)
+#### [MacTeX](https://www.tug.org/mactex/mactex-download.html)
 ![Mac Recommended](https://img.shields.io/badge/MacOS-k?style=flat-square&logo=apple&label=Direkomendasikan%20untuk&color=333333)
 
 Distribusi MacTeX sama saja seperti TeXLive. Instalasinya sangat mudah. Silakan klik tulisan MacTeX di atas, lalu _download_ sesuai sistem operasi yang Anda gunakan, kemudian jalankan _installer_ dan mulai lakukan proses instalasi seperti biasa.
 
 ### _Text/Code Editor_
 
-_Text/Code Editor_ adalah alat yang akan Anda gunakan untuk menulis dokumen dengan menggunakan kode & bahasa TeX/LaTeX. Alat ini umumnya memiliki fitur seperti _auto-completion_ untuk memudahkan penulisan kode, penggantian mesin (antara `pdftlatex`, `xelatex`, `lualatex`), pembantu dan penyetel kompilasi, dan sebagainya. Sekiranya ada tiga LaTeX _Editor_ yang dapat Anda pilih, di antaranya sebagai berikut.
+_Text/code editor_ berfungsi sebagai alat bantu Anda untuk mengetik dokumen LaTeX. Alat ini sudah dilengkapi fitur _auto-completion_ dan pengatur kompilasi. Berikut adalah 3 editor yang bisa Anda gunakan:
 
 #### [TeX Studio](https://www.texstudio.org/#download)
 ![Windows](https://img.shields.io/badge/Windows-k?style=flat-square&logo=windows&color=blue)
 ![Linux](https://img.shields.io/badge/Linux-k?style=flat-square&logo=linux&logoColor=black&color=ffff00)
 ![Mac](https://img.shields.io/badge/MacOS-k?style=flat-square&logo=apple&color=333333)
 
-TeX Studio dikenal sebagai alat bantu penulisan LaTeX yang memiliki banyak fitur untuk memudahkan penulisan kode LaTeX dan memberi kenyamanan sebisa mungkin. TeX Studio merupakan hasil pemisahan/salin yang lebih diunggulkan dari TeX Maker.
+TeXstudio dikenal sebagai editor LaTeX yang kaya fitur dan paling ramah bagi pemula karena menyediakan pintasan kompilasi yang mudah dipakai.
 
 <p align="center">
 <img width="80%" src="https://github.com/user-attachments/assets/2f4b2151-defd-4cd9-8fb2-0269990344fe" />
 </p>
 
-Jika tertarik, Anda dapat menginstal Tex Studio dengan mengeklik tulisan TeX Studio untuk diarahkan ke pengunduhan, kemudian _download_ dan jalankan untuk melakukan proses instalasi seperti biasanya.
+<p align="center"><a href="https://www.texstudio.org/#download" target="_blank"><img alt="Download TeX Studio" src="https://img.shields.io/badge/Download%20TeX%20Studio-s?style=for-the-badge&color=%23330088" /></a>
+</p>
 
 > [!TIP]
-> Anda dapat menginstalnya melalui terminal dengan menjalankan perintah berikut.
+> Anda juga dapat menginstalnya melalui terminal dengan menjalankan perintah berikut.
 > 
 > **Windows**
 > ```
@@ -158,13 +149,14 @@ Jika tertarik, Anda dapat menginstal Tex Studio dengan mengeklik tulisan TeX Stu
 ![Linux](https://img.shields.io/badge/Linux-k?style=flat-square&logo=linux&logoColor=black&color=ffff00)
 ![Mac](https://img.shields.io/badge/MacOS-k?style=flat-square&logo=apple&color=333333)
 
-Sebelumnya, TeX Studio merupakan pemisahan/salinan dari TeX Maker---TeX Maker adalah _editor_ yang _original_ dan telah dibuat sejak tahun 2003. TeX Maker dikenal sebagai alat bantu yang umum direkomendasikan kepada orang-orang (pemula) yang masih belajar LaTeX. TeX Maker dan TeX Studio sekiranya memiliki fitur yang mirip.
+Editor legendaris yang menjadi basis pengembangan awal TeXstudio. Memiliki tampilan yang sederhana dan ringan.
 
 <p align="center">
 <img width="80%" src="https://github.com/user-attachments/assets/15dcfa32-358f-421e-8be4-8ce678eb028c" />
 </p>
 
-Jika tertarik, Anda dapat menginstal alat ini dengan mengeklik tulisan Tex Maker di atas untuk diarahkan menuju pengunduhan, kemudian _download_ dan jalankan untuk memulai proses instalasi seperti biasa.
+<p align="center"><a href="https://www.xm1math.net/texmaker/download.html" target="_blank"><img alt="Download TeX Maker" src="https://img.shields.io/badge/Download%20TeX%20Maker-s?style=for-the-badge&color=%23333333" /></a>
+</p>
 
 > [!TIP]
 > Anda dapat menginstalnya melalui terminal dengan menjalankan perintah berikut.
@@ -200,7 +192,8 @@ VS Code (Visual Studio Code) umumnya dipakai oleh kalangan _coder_, _programmer_
 <img width="80%" src="https://github.com/user-attachments/assets/e3c5bbf3-1c38-4d05-b440-a239b8630cc7" />
 </p>
 
-Jika Anda tertarik, Anda dapat mengeklik tulisan VS Code di atas untuk diarahkan ke pengunduhan VS Code, setelah di-_download_, jalankan dan mulai proses instalasi seperti biasa.
+<p align="center"><a href="https://code.visualstudio.com/download" target="_blank"><img alt="Download VS Code" src="https://img.shields.io/badge/Download%20Visual%20Studio%20Code-s?style=for-the-badge&color=blue" /></a>
+</p>
 
 > [!TIP]
 > Anda dapat menginstalnya melalui terminal dengan menjalankan perintah berikut.
@@ -232,39 +225,49 @@ Setelah VS Code terinstal, silakan pasang _extension_ LaTeX Workspace.
 > VS Code dan sejenisnya merupakan _editor_ berbasis _web_ serta menjalankan _Language Server Protocol_ sebagai penunjang _auto-complete_-nya. Memakai VS Code untuk menulis dokumen LaTeX mungkin terasa _overkill_ karena alat ini memiliki banyak fitur (di luar kebutuhan LaTeX) dan memerlukan _resource_ komputer yang agak besar.
 
 
-# Memperoleh _Template_
+
+
+
+<h1 align="center">
+<picture>
+<source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/c64ff792-0b25-40e0-bd22-fb418434a8ca" />
+</picture>
+Memperoleh <i>Template</i>
+<picture>
+<source srcset="https://github.com/user-attachments/assets/2e77e475-90ff-45a9-88fd-93459bd456b6" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eda1c879-88f4-45e0-946a-7a2945e102ff" />
+</picture>
+</h1>
+
 
 ## Macam-macam _Template_
 
-_Template_ versi 2 menyediakan _template_ sebagai berikut.
+Pada pembaruan **Versi 2**, template telah disederhanakan menjadi 4 rumpun utama yang dapat dipilih sesuai kebutuhan tugas Anda:
 
 - **Artikel**. _Template_ untuk menyusun artikel biasa maupun artikel ilmiah.
 - **Makalah**. _Template_ untuk menyusun makalah, sebagai makalah biasa atau makalah untuk penugasan.
 - **Lembar Jawaban**. _Template_ yang berisi soal jawab dalam bentuk lembar jawaban (seperti artikel).
 - **Buku Tugas**. _Template_ yang berisi soal jawab dalam bentuk seperti buku (ada halaman sampul dan seperti makalah).
 
-> _Template_ versi 1 menyediakan _template_ sebagai berikut.
-> 
-> - **Artikel Ilmiah**. _Template_ untuk penyusunan karya tulis artikel ilmiah.
-> - **Artikel**. _Template_ untuk tugas tutorial (_online_, _webinar_, dll.) berbentuk artikel.
-> - **Makalah**. _Template_ untuk tugas tutorial (_online_, _webinar_, dll.) berbentuk makalah.
-> - **Tugas Tutorial**. _Template_ untuk tugas tutorial (_online_, _webinar_, dll.) biasa.
-> - **Diskusi Tutorial**. _Template_ untuk diskusi tutorial (_online_, _webinar_, dll.) mingguan.
-> 
-> Semua _template_ di atas memiliki tiga edisi sebagai berikut.
-> 
-> - **With Example**. _Template_ edisi ini memiliki isi/konten yang cukup banyak untuk memuat pameran (_showcase_) semua fitur, contoh pemakaian, dan contoh tampilannya. Edisi ini hanya disarankan untuk di-_compile_ dengan metode [menulis _offline_/_compile_ sendiri](#menentukan-metode-kompilasi) atau di-_compile_ memakai layanan _online_ selain Overleaf. Pilihlah versi ini jika Anda ingin membaca dan melihat-lihat contoh dokumennya terlebih dulu.
->
-> > [!NOTE]
-> > Jika edisi With Example digunakan di Overleaf, kemungkinan besar _template_ ini tidak bisa di-_compile_ karena terkena [_compile timed out_](https://www.overleaf.com/learn/how-to/Overleaf_plan_limits).
-> 
-> - **Rewritten Showcase**. _Template_ edisi ini memiliki isi/konten berupa contoh karya tulis yang ditulis kembali (_rewrite_) dengan _template_ ini. Edisi ini tidak dimasukkan ke dalam _Release_, melainkan hanya ditaruh di _compiler online_ supaya Anda dapat melihat contoh penulisannya secara mandiri. Namun untuk saat ini edisi ini sudah tidak ada lagi karena keputusan perubahan Crixet.
-> 
-> - **Simple**. _Template_ edisi ini hanya berisi satu paragraf _dummy_ di setiap bagian (kosongan). Edisi ini dapat digunakan di _compiler online_ seperti Overleaf, atau di-_compile_ sendiri secara _offline_. Pilihlah edisi ini jika Anda ingin memakai _template ini_ secara langsung.
+## Struktur Direktori Proyek
+
+Berbeda dengan berkas konvensional yang disimpan dalam satu file tunggal, proyek LaTeX terdiri atas kumpulan aset yang terorganisasi. Pastikan Anda mengekstrak berkas template ke dalam sebuah _folder_ khusus seperti struktur di bawah ini:
+
+```
+🗁 Nama Tugas Anda
+├── 🗁 image            <-- Tempat menyimpan aset gambar/diagram
+├── 🗁 pdf              <-- Tempat hasil cetak dokumen eksternal
+├── 🗁 preset           <-- Pengaturan mesin utama template
+├── 🗁 section          <-- File teks bab/bagian tempat Anda mengetik tulisan
+├── artikelmakalah.cls  <-- Document class untuk template
+├── glossary.tex        <-- Tempat mengisi daftar istilah (glosarium)
+├── main.tex            <-- File utama yang akan dijalankan (bisa diganti namanya)
+├── variable.tex        <-- Tempat mengisi identitas diri dan kampus
+└── reference.bib       <-- Tempat menaruh daftar pustaka/sitasi
+```
 
 ## Men-_download Template_
-
-Setelah membaca keterangan di atas, Anda dapat men-_download template_ ini dengan cara _download_ dari _source_ (men-_download_ dari _master/main_), cara selektif melalui _release_, atau pilih sendiri di bawah ini.
 
 ### _Dari Master dengan Update Berkelanjutan_
 
@@ -291,303 +294,12 @@ Setelah membaca keterangan di atas, Anda dapat men-_download template_ ini denga
 
 
 
-<h1 align="center">
-<picture>
-<source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
-<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eac1c5e6-c48e-4ede-8ea9-68a8ed221a97" />
-</picture>
-Menyiapkan <i>Template</i>
-<picture>
-<source srcset="https://github.com/user-attachments/assets/2e77e475-90ff-45a9-88fd-93459bd456b6" media="(prefers-color-scheme: dark)" />
-<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eda1c879-88f4-45e0-946a-7a2945e102ff" />
-</picture>
-</h1>
-
-Setelah Anda men-_download template_ ini, Anda perlu mengatur penempatan _folder_ agar rapi dan mudah dijangkau. LaTeX sebenarnya berbentuk dari banyak _file_ dan _folder_ sehingga harus diperlakukan dan disimpan selayaknya _folder_ proyek.
-
-Ibaratnya, jika Anda menyusun dokumen menggunakan _word processor_, biasanya akan disimpan sebagai satu _file_ seperti struktur ini:
-
-```
-Dokumen Kuliah
-├── Diskusi Sesi 1 - STSI9999.docx
-├── Diskusi Sesi 2 - STSI9999.odt
-├── Diskusi Sesi 3 - STSI9999.docx
-├── Tugas 1 - STSI9999.odt
-├── Diskusi Sesi 4 - STSI9999.docx
-└── ...
-```
-
-Sedangkan jika Anda menyusun dokumen menggunakan LaTeX, Anda perlu menyimpannya sebagai _folder_ proyek seperti ini:
-
-```
-Dokumen Kuliah
-├── 🗁 Diskusi Sesi 1 - STSI9999
-│   ├── 🗁 image
-│   ├── 🗁 pdf
-│   ├── 🗁 preset
-│   ├── 🗁 section
-│   ├── main.tex
-│   ├── variable.tex
-│   └── reference.bib
-├── 🗁 Diskusi Sesi 2 - STSI9999
-│   ├── 🗁 image
-│   ├── 🗁 pdf
-│   ├── 🗁 preset
-│   ├── 🗁 section
-│   ├── main.tex
-│   ├── variable.tex
-│   └── reference.bib
-├── 🗁 Diskusi Sesi 3 - STSI9999
-│   ├── 🗁 image
-│   ├── 🗁 pdf
-│   ├── 🗁 preset
-│   ├── 🗁 section
-│   ├── main.tex
-│   ├── variable.tex
-│   └── reference.bib
-├── 🗁 Tugas 1 - STSI9999
-│   ├── 🗁 image
-│   ├── 🗁 pdf
-│   ├── 🗁 preset
-│   ├── 🗁 section
-│   ├── main.tex
-│   ├── variable.tex
-│   └── reference.bib
-└── 🗁 Diskusi 4 - STSI9999
-    ├── 🗁 image
-    ├── 🗁 pdf
-    ├── 🗁 preset
-    ├── 🗁 section
-    ├── main.tex
-    ├── variable.tex
-    └── reference.bib
-```
-
-## Dari _Source Master/Main_ (_Zip Main_ atau _Clone Git_)
-
-Jika Anda men-_download_ dari _source master/main_ atau melakukan _clone_ dengan Git, Anda memiliki semua jenis _template_ dan semua edisi dari tiap jenis _template_-nya, yang dapat digambarkan seperti struktur ini:
-
-```
-Latex-Template-UnivTerbuka
-├── README.md
-├── Template Artikel
-│   ├── Rewritten Showcase
-│   │   ├── image
-│   │   ├── Informasi Karya Tulis.txt
-│   │   ├── main.tex
-│   │   ├── pdf
-│   │   ├── preset
-│   │   ├── reference.bib
-│   │   ├── section
-│   │   └── variable.tex
-│   ├── Simple
-│   │   ├── image
-│   │   ├── main.tex
-│   │   ├── pdf
-│   │   ├── preset
-│   │   ├── reference.bib
-│   │   ├── section
-│   │   └── variable.tex
-│   └── With Example
-│       ├── image
-│       ├── main.tex
-│       ├── pdf
-│       ├── preset
-│       ├── reference.bib
-│       ├── section
-│       └── variable.tex
-├── Template Artikel Ilmiah
-│   ├── Rewritten Showcase
-│   │   ├── Kapabilitas Proses Kinerja Layanan Mal Pelayanan Publik Kota Bogor
-│   │   └── Metode Klasifikasi Jaringan Syaraf Tiruan Backpropagation Pada Mahasiswa Statistika Universitas Terbuka
-│   ├── Simple
-│   │   ├── image
-│   │   ├── main.tex
-│   │   ├── pdf
-│   │   ├── preset
-│   │   ├── reference.bib
-│   │   ├── section
-│   │   └── variable.tex
-│   └── With Example
-│       ├── image
-│       ├── main.tex
-│       ├── pdf
-│       ├── preset
-│       ├── reference.bib
-│       ├── section
-│       └── variable.tex
-├── Template Diskusi Tuton
-│   ├── Rewritten Showcase
-│   │   ├── image
-│   │   ├── Informasi Karya Tulis.txt
-│   │   ├── main.tex
-│   │   ├── pdf
-│   │   ├── preset
-│   │   ├── reference.bib
-│   │   ├── section
-│   │   └── variable.tex
-│   ├── Simple
-│   │   ├── image
-│   │   ├── main.tex
-│   │   ├── pdf
-│   │   ├── preset
-│   │   ├── reference.bib
-│   │   ├── section
-│   │   └── variable.tex
-│   └── With Example
-│       ├── image
-│       ├── main.tex
-│       ├── pdf
-│       ├── preset
-│       ├── reference.bib
-│       ├── section
-│       └── variable.tex
-├── Template Makalah
-│   ├── Rewritten Showcase
-│   │   ├── image
-│   │   ├── Informasi Karya Tulis.txt
-│   │   ├── main.tex
-│   │   ├── pdf
-│   │   ├── preset
-│   │   ├── reference.bib
-│   │   ├── section
-│   │   └── variable.tex
-│   ├── Simple
-│   │   ├── image
-│   │   ├── main.tex
-│   │   ├── pdf
-│   │   ├── preset
-│   │   ├── reference.bib
-│   │   ├── section
-│   │   └── variable.tex
-│   └── With Example
-│       ├── image
-│       ├── main.tex
-│       ├── pdf
-│       ├── preset
-│       ├── reference.bib
-│       ├── section
-│       └── variable.tex
-└── Template Tugas Tuton
-    ├── Rewritten Showcase
-    │   ├── image
-    │   ├── Informasi Karya Tulis.txt
-    │   ├── main.tex
-    │   ├── pdf
-    │   ├── preset
-    │   ├── reference.bib
-    │   ├── section
-    │   └── variable.tex
-    ├── Simple
-    │   ├── image
-    │   ├── main.pdf
-    │   ├── main.tex
-    │   ├── pdf
-    │   ├── preset
-    │   ├── reference.bib
-    │   ├── section
-    │   └── variable.tex
-    └── With Example
-        ├── image
-        ├── main.tex
-        ├── pdf
-        ├── preset
-        ├── reference.bib
-        ├── section
-        └── variable.tex
-```
-
-Pada direktori _master_ seperti ini, _folder template_ memiliki _sub-folder_ ketiga edisi yang telah disebutkan sebelumnya, sehingga Anda harus memilih _template_ dengan _sub-folder_ yang ada.
-
-> **Contoh 1**:
-> Misalnya _template_ Tugas Tutorial edisi Simple, maka pilihlah _folder_ `Simple` yang ada di dalam _folder_ `Template Tugas Tutorial`. Anda akan mendapatkannya seperti struktur ini:
-> 
-> ```
-> Template Tugas Tutorial
-> └── Simple
->     ├── image
->     ├── main.tex
->     ├── pdf
->     ├── preset
->     ├── reference.bib
->     ├── section
->     └── variable.tex
-> ```
-> 
-> **Contoh 2**:
-> Misalnya _template_ Makalah edisi With Example, maka pilihlah _folder_ `With Example` yang ada di dalam _folder_ `Template Makalah`. Anda akan mendapatkannya seperti struktur ini:
-> 
-> ```
-> Template Makalah
-> └── With Example
->     ├── image
->     ├── main.tex
->     ├── pdf
->     ├── preset
->     ├── reference.bib
->     ├── section
->     └── variable.tex
-> ```
-
-Silakan ekstrak/salin _folder_ tersebut ke direktori dokumen yang biasanya Anda tempati, kemudian gantilah nama _folder_ yang baru saja diekstrak/disalin sesuai dengan keinginan Anda.
-
-<img src="https://github.com/user-attachments/assets/7c6959f8-9593-4fab-bbf8-926575044ebb" />
-
-> [!TIP]
-> Anda juga boleh mengganti nama _file_ `main.tex` dengan nama yang sama seperti keinginan Anda sehingga hasil _compile_-nya ikut memiliki nama yang sama (bukan `main.pdf`).
-> 
-> 
-> <img src="https://github.com/user-attachments/assets/a5bfcbb8-8a04-4d80-8d5b-fb74414abe2d" />
-
-## Dari Pilihan Sendiri (_Release_)
-
-_Template_ yang Anda _download_ dengan pilihan sendiri hanya memiliki satu _folder_ utama yang berisi _template_ ini.
-
-> **Contoh 1**:
-> Misalnya _template_ Tugas Tutorial edisi With Example, maka isinya seperti ini:
-> 
-> ```
-> Template.Tugas.Tutorial---Simple---vx.x.x.zip
-> └── Template.Tugas.Tutorial---Simple---vx.x.x
->     ├── image
->     ├── main.tex
->     ├── pdf
->     ├── preset
->     ├── reference.bib
->     ├── section
->     └── variable.tex
-> ```
-> 
-> **Contoh 2**:
-> Misalnya _template_ Makalah edisi With Example, maka isinya seperti ini:
-> 
-> ```
-> Template.Makalah---With.Example---vx.x.x.zip
-> └── Template.Makalah---With.Example---vx.x.x
->     ├── image
->     ├── main.tex
->     ├── pdf
->     ├── preset
->     ├── reference.bib
->     ├── section
->     └── variable.tex
-> ```
-
-Silakan ekstrak/salin _folder_ tersebut ke direktori dokumen yang biasanya Anda tempati, kemudian gantilah nama _folder_ yang baru saja diekstrak/disalin sesuai dengan keinginan Anda.
-
-<img src="https://github.com/user-attachments/assets/215b61c2-33c0-4abc-9177-e5535d87e0ab" />
-
-> [!TIP]
-> Anda juga boleh mengganti nama _file_ `main.tex` dengan nama yang sama seperti keinginan Anda sehingga hasil _compile_-nya ikut memiliki nama yang sama (bukan `main.pdf`).
-> 
-> <img src="https://github.com/user-attachments/assets/a5bfcbb8-8a04-4d80-8d5b-fb74414abe2d" />
-
 
 
 <h1 align="center">
 <picture>
 <source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
-<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eac1c5e6-c48e-4ede-8ea9-68a8ed221a97" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/c64ff792-0b25-40e0-bd22-fb418434a8ca" />
 </picture>
 Menyiapkan <i>Template</i> ke <i>LaTeX Editor</i>
 <picture>
@@ -600,14 +312,9 @@ Setelah Anda memperoleh _template_ ini dan telah ditempatkan di direktori yang m
 
 ## Metode _Online_
 
-Layanan LaTeX _online_ yang dibahas di sini hanyalah Overleaf dan TeX Page.
-
 ### Overleaf
 
-Untuk memakai Overleaf, Anda perlu memiliki akun/mendaftarkan akunnya terlebih dulu. Silakan kunjungi https://overleaf.com lalu _signin/login_ dengan menggunakan _e-mail_, akun Google, ORCID, atau bahkan dengan akun _e-campus_ Universitas Terbuka.
-
-> [!NOTE]
-> Disarankan _signup/login_ dengan akun biasa. Memakai akun mahasiswa (_e-campus_) tidak mendapatkan keunggulan yang berbeda jauh dengan akun standar gratisan, terutama masalah _compile time out_.
+Untuk memakai Overleaf, Anda perlu memiliki akun/mendaftarkan akunnya terlebih dulu. Silakan kunjungi https://overleaf.com lalu _signin/login_ dengan menggunakan _e-mail_, akun Google, ORCID, atau bahkan dengan akun _e-campus_.
 
 Buatlah proyek baru dengan mengeklik _**New Project**_ ⟶ _**Blank Project**_. Setelah membuat proyek baru, Anda akan mendapatkan tampilan _editor_ seperti ini:
 
@@ -630,25 +337,6 @@ Anda dapat menutup _window settings_ tersebut, lalu cobalah untuk meng-_compile 
 
 Jika sudah begini, berarti Anda perlu beralih ke alternatif lain, baik memakai layanan selain Overleaf maupun meng-_compile_-nya sendiri secara _offline_.
 
-
-### ~Crixet~
-
-~Anda dapat mencoba menggunakan Crixet secara langsung tanpa perlu _sign up/login_, tapi lebih baik _sign up/login_ jika Anda ingin menyimpan dokumen LaTeX di sana dalam waktu yang lama. Silakan kunjungi https://app.crixet.com, kemudian buatlah proyek baru dengan mengeklik _**Start from Scratch**_ atau _**+ New**_. _Editor_ akan tampil seperti ini.~
-
-<img src="https://github.com/user-attachments/assets/b6788ff5-a7b9-4f44-913b-e0731f610356" />
-
-> [!TIP]
-> ~Untuk mengganti nama proyek, klik tulisan _**New Project**_ di sebelah kiri atas ⟶ _**Rename**_ ⟶ lalu ganti namanya sesuai keinginan Anda~
-
-~Selanjutnya, hapuslah _file_ `main.tex` yang ada di Crixet (klik kanan di _file_ `main.tex` ⟶ _**Delete**_), kemudian _upload_ semua _file_ dalam _folder template_ yang Anda miliki ke Crixet dengan cara _drag-n-drop_ menuju _sidebar_ kiri.~
-
-<img src="https://github.com/user-attachments/assets/1aa21bdc-4469-4056-af76-51e91af62814" />
-
-~Setelahnya, silakan coba _compile_ dokumennya dengan mengeklik tombol _**Compile/Recompile**_. Anda tidak perlu mengganti mesin _compiler_ secara manual karena Crixet dapat mengganti ke `LuaLaTeX` secara otomatis melalui _magic comment_ `!TeX program = lualatex`~
-
-<img src="https://github.com/user-attachments/assets/9a3a0cd3-7941-47d7-9853-9d20950da243" />
-
-
 ### TeX Page
 
 Untuk memakai layanan TeX Page, Anda perlu _sign up/login_ terlebih dulu. Silakan kunjungi https://texpage.com lalu _sign in/login_ dengan _e-mail_, akun Google, akun Facebook, atau dengan akun VK. Setelah Anda _sign up/login_, buatlah proyek baru dengan mengeklik tombol **+ _New_** di pojok kiri atas ⟶ _**Blank Project**_ ⟶ berikan nama proyeknya sesuai keinginan Anda. Bukalah proyek yang baru saja dibuat, lalu Anda akan melihat tampilan _editor_ seperti ini.
@@ -669,6 +357,7 @@ Umumnya mesin bawaan yang dipilih adalah `PDFTeX` atau `PDFLaTeX`. TeX Page tida
 Sekarang tutuplah _sidebar Settings_ dan coba _compile_ dokumennya dengan mengeklik tombol _**Compile**_.
 
 <img alt="image" src="https://github.com/user-attachments/assets/f68ab3ea-7569-40d4-aa9a-21bdfb227cfe" />
+
 
 
 ## Metode _Offiline_
@@ -738,7 +427,7 @@ Setelahnya, Anda bisa coba _compile_ dokumennya dengan menekan `F1` di _keyboard
 
 ---
 
-Sampai sini, silakan ketahui hal-hal dasar LaTeX dengan membaca di Wiki halaman selanjutnya.
+Sampai di sini, persiapan Anda telah selesai. Mari pelajari dasar penulisan teks pada halaman panduan selanjutnya.
 
 <p align="center">
 <a href="https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/wiki/Pengenalan-LaTeX">
