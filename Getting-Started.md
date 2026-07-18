@@ -314,50 +314,71 @@ Setelah Anda memperoleh _template_ ini dan telah ditempatkan di direktori yang m
 
 ### Overleaf
 
-Untuk memakai Overleaf, Anda perlu memiliki akun/mendaftarkan akunnya terlebih dulu. Silakan kunjungi https://overleaf.com lalu _signin/login_ dengan menggunakan _e-mail_, akun Google, ORCID, atau bahkan dengan akun _e-campus_.
+1. Silakan kunjungi https://overleaf.com lalu _signin/login_ dengan menggunakan _e-mail_, akun Google, ORCID, atau dengan akun _e-campus_.
 
-Buatlah proyek baru dengan mengeklik _**New Project**_ ⟶ _**Blank Project**_. Setelah membuat proyek baru, Anda akan mendapatkan tampilan _editor_ seperti ini:
+2. Buatlah proyek baru dengan mengeklik _**New Project**_ ⟶ _**Blank Project**_.
 
-<img src="https://github.com/user-attachments/assets/a90e89b3-d4ba-4ffd-9589-dc25b593cae4" />
+   <details>
+   <summary>Klik untuk melihat gambar</summary>
+   <img src="https://github.com/user-attachments/assets/a90e89b3-d4ba-4ffd-9589-dc25b593cae4" />
+   </details>
 
-Selanjutnya, Anda dapat meng-_upload_ semua _file_ yang ada di dalam _folder template_ komputer Anda ke proyek di Overleaf. Cara yang paling asik adalah dengan memilih semua _file_ dan _folder_ tersebut lalu _drag-n-drop_ ke Overleaf (di _sidebar_ kiri).
+3. _Upload_ semua _file_ yang ada di dalam _folder template_ komputer Anda ke proyek di Overleaf. Cara yang paling asik adalah dengan memilih semua _file_ dan _folder_ tersebut lalu _drag-n-drop_ ke Overleaf (di _sidebar_ kiri).
 
-<img src="https://github.com/user-attachments/assets/eb735908-6890-4cf2-bdbf-43cfff8cb8fe" />
+   <details>
+   <summary>Klik untuk melihat gambar</summary>
+   <img src="https://github.com/user-attachments/assets/eb735908-6890-4cf2-bdbf-43cfff8cb8fe" />
+   </details>
 
 > [!NOTE]
 > Jika ditanyai pertanyaan seperti _main.tex exist_ yang meminta untuk di-_overwrite_, pilihlah _overwrite_ (timpa _file_).
 
-Umumnya mesin bawaan yang dipilih adalah `PDFTeX` atau `PDFLaTeX`. Overleaf tidak dapat mengganti ke `LuaLaTeX` secara otomatis meski sudah dilengkapi _magic comment_ `!TeX program = lualatex`. Anda perlu mengganti mesin _compiler_-nya ke `LuaLaTeX` dengan mengeklik _**icon gear**_ di pojok kanan bawah (_settings_) ⟶ _**Compiler**_ ⟶ pada bagian _Compiler_, gantilah menjadi `LuaLaTeX`.
+> [!TIP]
+> Anda bisa mengganti mesin _compiler_-nya ke `LuaLaTeX` dengan mengeklik _**icon gear**_ di pojok kanan bawah (_settings_) ⟶ _**Compiler**_ ⟶ pada bagian _Compiler_, gantilah menjadi `LuaLaTeX`.
+> 
+> <details>
+> <summary>Klik untuk melihat gambar</summary>
+> <img src="https://github.com/user-attachments/assets/12e1a385-d0cd-49de-8863-26c6954128a7" />
+> </details>
 
-<img src="https://github.com/user-attachments/assets/12e1a385-d0cd-49de-8863-26c6954128a7" />
-
-Anda dapat menutup _window settings_ tersebut, lalu cobalah untuk meng-_compile template_ ini dengan mengeklik tombol _**Compile**_ atau _**Recompile**_. Namun, kembali lagi ke awal pembahasan---jika Anda memakai akun gratisan, jangan kaget bila hasilnya _compile timed out_ seperti ini:
-
-<img src="https://github.com/user-attachments/assets/16503945-2c0d-4704-a5f8-ade8fd38bc43" />
-
-Jika sudah begini, berarti Anda perlu beralih ke alternatif lain, baik memakai layanan selain Overleaf maupun meng-_compile_-nya sendiri secara _offline_.
+4. Klik _**Recompile**_ untuk melihat hasilnya.
 
 ### TeX Page
 
-Untuk memakai layanan TeX Page, Anda perlu _sign up/login_ terlebih dulu. Silakan kunjungi https://texpage.com lalu _sign in/login_ dengan _e-mail_, akun Google, akun Facebook, atau dengan akun VK. Setelah Anda _sign up/login_, buatlah proyek baru dengan mengeklik tombol **+ _New_** di pojok kiri atas ⟶ _**Blank Project**_ ⟶ berikan nama proyeknya sesuai keinginan Anda. Bukalah proyek yang baru saja dibuat, lalu Anda akan melihat tampilan _editor_ seperti ini.
+1. Kunjungi https://texpage.com lalu _sign in/login_ dengan _e-mail_, akun Google, akun Facebook, atau dengan akun VK.
 
-<img src="https://github.com/user-attachments/assets/9858297c-ece1-4f0f-881c-b80f5bd32b00" />
+2. Buat proyek baru dengan mengeklik tombol **+ _New_** di pojok kiri atas ⟶ _**Blank Project**_ ⟶ berikan nama proyeknya sesuai keinginan Anda. 
 
-Selanjutnya, Anda perlu meng-_upload template_-nya ke TeX Page. Silakan klik **_icon upload_** <u>🢁</u> (di _sidebar_ kiri bagian atas) lalu _upload_ semua _file_ dan _folder_ di dalam _folder template_ yang Anda miliki di komputer ke TeX Page dengan _drag-n-drop_ ke kotak _drop_.
+3. Bukalah proyek yang baru saja dibuat.
 
-<img src="https://github.com/user-attachments/assets/d61776ba-406e-42e8-bbfb-3bee55a120f9" />
+   <details>
+   <summary>Klik untuk melihat gambar</summary>
+   <img src="https://github.com/user-attachments/assets/9858297c-ece1-4f0f-881c-b80f5bd32b00" />
+   </details>
+
+4. Upload template_-nya ke TeX Page. Silakan klik **_icon upload_** <u>🢁</u> (di _sidebar_ kiri bagian atas) lalu _upload_ semua _file_ dan _folder_ di dalam _folder template_ yang Anda miliki di komputer ke TeX Page dengan _drag-n-drop_ ke kotak _drop_.
+
+   <details>
+   <summary>Klik untuk melihat gambar</summary>
+   <img src="https://github.com/user-attachments/assets/d61776ba-406e-42e8-bbfb-3bee55a120f9" />
+   </details>
 
 > [!NOTE]
 > Pada _file_ `main.tex` akan ada keterangan _This file already exist!_ Jika ini terjadi, cukup klik tombol _**Overwrite**_ (timpa _file_)
 
-Umumnya mesin bawaan yang dipilih adalah `PDFTeX` atau `PDFLaTeX`. TeX Page tidak dapat mengganti ke `LuaLaTeX` secara otomatis meski sudah dilengkapi _magic comment_ `!TeX program = lualatex`. Anda perlu mengganti mesin _compiler_-nya ke `LuaLaTeX` dengan mengeklik _**Settings**_ ⟶ pada bagian _Compiler_, gantilah menjadi `LuaLaTeX`.
+> [!TIP]
+> Anda dapat mengganti mesin _compiler_-nya ke `LuaLaTeX` dengan mengeklik _**Settings**_ ⟶ pada bagian _Compiler_, gantilah menjadi `LuaLaTeX`.
+> <details>
+> <summary>Klik untuk melihat gambar</summary>
+> <img src="https://github.com/user-attachments/assets/a4dc8fd9-1ee5-4838-aa91-99cefdc432e3" />
+> </details>
 
-<img src="https://github.com/user-attachments/assets/a4dc8fd9-1ee5-4838-aa91-99cefdc432e3" />
+5. _Compile_ dokumennya dengan mengeklik tombol _**Compile**_.
 
-Sekarang tutuplah _sidebar Settings_ dan coba _compile_ dokumennya dengan mengeklik tombol _**Compile**_.
-
-<img alt="image" src="https://github.com/user-attachments/assets/f68ab3ea-7569-40d4-aa9a-21bdfb227cfe" />
-
+   <details>
+   <summary>Klik untuk melihat gambar</summary>
+   <img alt="image" src="https://github.com/user-attachments/assets/f68ab3ea-7569-40d4-aa9a-21bdfb227cfe" />
+   </details>
 
 
 ## Metode _Offiline_
@@ -367,14 +388,25 @@ Sekarang tutuplah _sidebar Settings_ dan coba _compile_ dokumennya dengan mengek
 
 ### TeX Studio
 
-TeX Studio umumnya sudah memiliki setelan bawaan agar proses _build/compile_ berurutan menjadi: pdfLaTeX/xeLaTeX/LuaLaTeX ⟶ BibTeX ⟶ pdfLaTeX/xeLaTeX/LuaLaTeX (2 kali) ⟶ _PDF Viewer_. Anda juga tidak perlu mengganti _compiler_ ke `lualatex` karena TeX Studio dapat membaca _magic comment_ `!TeX program = lualatex`.
+TeX Studio umumnya sudah memiliki setelan bawaan agar proses _build/compile_ berurutan menjadi: pdfLaTeX/xeLaTeX/LuaLaTeX ⟶ BibTeX ⟶ pdfLaTeX/xeLaTeX/LuaLaTeX (2 kali) ⟶ _PDF Viewer_. 
 
-Bukalah _folder template_ yang Anda miliki, lalu pilih _file_ `main.tex` (atau _file_ utama yang telah Anda ganti namanya) dan _drag-n-drop_ ke TeX Maker (di _sidebar_ kiri).
+1. Bukalah _folder template_ yang Anda miliki di komputer
 
-<img src="https://github.com/user-attachments/assets/429a91e5-550e-47a4-8214-f99f01e9b5b8" />
+2. Pilih _file_ `main.tex` (atau _file_ utama yang telah Anda ganti namanya) dan _drag-n-drop_ ke TeX Studio (di _sidebar_ kiri).
 
-Setelahnya, Anda bisa coba _compile_ dokumennya dengan menekan `F5` di _keyboard_ atau mengeklik simbol ⏩ berwarna hijau.
+   <details>
+   <summary>Klik untuk melihat gambar</summary>
+   <img src="https://github.com/user-attachments/assets/429a91e5-550e-47a4-8214-f99f01e9b5b8" />
+   </details>
 
+> [!TIP]
+> Anda juga dapat mengganti mesin kompilasinya menjadi `lualatex` dengan menulis _comment_ ini di bagian paling atas dalam _file_ `main.tex`
+>
+> ```latex
+> % !TeX program = lualatex
+> ```
+
+3. _Compile_ dokumennya dengan menekan `F5` di _keyboard_ atau mengeklik tombol <img align="center" height="16pt" alt="2 segitiga kanan hijau" src="https://github.com/user-attachments/assets/2adb6680-8698-4660-9537-e3cbc719991a" />.
 > [!NOTE]
 > Jika PDF-nya tidak tampil di bagian sebelah kanan, Anda perlu me-_reload/refresh PDF viewer_ dengan mengeklik _**simbol kertas**_ (di sebelah kanan dari simbol kotak merah).
 
