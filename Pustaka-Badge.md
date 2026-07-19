@@ -14,6 +14,11 @@ Heading Satu Tampil Seperti Ini
 
 
 
+### Pemrograman & Makro
+![etoolbox](https://img.shields.io/badge/etoolbox-package?style=flat-square&logo=hackthebox&logoColor=white&color=mediumblue)
+![kvoptions](https://img.shields.io/badge/kvoptions-package?style=flat-square&logo=hackthebox&logoColor=white&color=navy)
+![letltxmacro](https://img.shields.io/badge/letltxmacro-package?style=flat-square&logo=hackthebox&logoColor=white&color=indigo)
+
 ### Tata Letak & Dokumen
 ![geometry](https://img.shields.io/badge/geometry-package?style=flat-square&logo=hackthebox&logoColor=white&color=royalblue)
 ![hyperref](https://img.shields.io/badge/hyperref-package?style=flat-square&logo=hackthebox&logoColor=white&color=indianred)
@@ -21,6 +26,7 @@ Heading Satu Tampil Seperti Ini
 ![setspace](https://img.shields.io/badge/setspace-package?style=flat-square&logo=hackthebox&logoColor=white&color=darkorange)
 ![fancyhdr](https://img.shields.io/badge/fancyhdr-package?style=flat-square&logo=hackthebox&logoColor=white&color=slateblue)
 ![lastpage](https://img.shields.io/badge/lastpage-package?style=flat-square&logo=hackthebox&logoColor=white&color=dimray)
+![pdflscape](https://img.shields.io/badge/pdflscape-package?style=flat-square&logo=hackthebox&logoColor=white&color=darkcyan)
 
 ### Matematika & Sains
 ![amsmath](https://img.shields.io/badge/amsmath-package?style=flat-square&logo=hackthebox&logoColor=white&color=crimson)
@@ -35,18 +41,23 @@ Heading Satu Tampil Seperti Ini
 ![graphicx](https://img.shields.io/badge/graphicx-package?style=flat-square&logo=hackthebox&logoColor=white&color=forestgreen)
 ![caption](https://img.shields.io/badge/caption-package?style=flat-square&logo=hackthebox&logoColor=white&color=peru)
 ![tcolorbox](https://img.shields.io/badge/tcolorbox-package?style=flat-square&logo=hackthebox&logoColor=white&color=dodgerblue)
+![adjustbox](https://img.shields.io/badge/adjustbox-package?style=flat-square&logo=hackthebox&logoColor=white&color=darkgoldenrod)
 
 ### Font & Bahasa
 ![babel](https://img.shields.io/badge/babel-package?style=flat-square&logo=hackthebox&logoColor=white&color=firebrick)
 ![fontenc](https://img.shields.io/badge/fontenc-package?style=flat-square&logo=hackthebox&logoColor=white&color=darkcyan)
 ![fontspec](https://img.shields.io/badge/fontspec-package?style=flat-square&logo=hackthebox&logoColor=white&color=midnightblue)
 ![xcolor](https://img.shields.io/badge/xcolor-package?style=flat-square&logo=hackthebox&logoColor=white&color=orchid)
+![microtype](https://img.shields.io/badge/microtype-package?style=flat-square&logo=hackthebox&logoColor=white&color=purple)
 
 ### Sitasi & Struktur
+![cite](https://img.shields.io/badge/cite-package?style=flat-square&logo=hackthebox&logoColor=white&color=darkolivegreen)
 ![apacite](https://img.shields.io/badge/apacite-package?style=flat-square&logo=hackthebox&logoColor=white&color=olive)
 ![titlesec](https://img.shields.io/badge/titlesec-package?style=flat-square&logo=hackthebox&logoColor=white&color=darkslateblue)
+![titletoc](https://img.shields.io/badge/titletoc-package?style=flat-square&logo=hackthebox&logoColor=white&color=maroon)
 ![tocloft](https://img.shields.io/badge/tocloft-package?style=flat-square&logo=hackthebox&logoColor=white&color=sienna)
 ![enumitem](https://img.shields.io/badge/enumitem-package?style=flat-square&logo=hackthebox&logoColor=white&color=darkkhaki)
+![glossaries-extra](https://img.shields.io/badge/glossaries--extra-package?style=flat-square&logo=hackthebox&logoColor=white&color=saddlebrown)
 
 ### Kode Program
 ![listings](https://img.shields.io/badge/listings-package?style=flat-square&logo=hackthebox&logoColor=white&color=darkslatewhite)
