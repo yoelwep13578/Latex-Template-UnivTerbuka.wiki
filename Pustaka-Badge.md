@@ -3,7 +3,7 @@ Halaman ini hanya digunakan untuk menyimpan daftar _badge_ dari _package-package
 <h1 align="center">
 <picture>
 <source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
-<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eac1c5e6-c48e-4ede-8ea9-68a8ed221a97" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/c64ff792-0b25-40e0-bd22-fb418434a8ca" />
 </picture>
 Heading Satu Tampil Seperti Ini
 <picture>
