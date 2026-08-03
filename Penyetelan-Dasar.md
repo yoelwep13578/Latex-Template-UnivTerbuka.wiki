@@ -1,7 +1,16 @@
 Beberapa setelan dasar yang bisa Anda ubah melalui _documentclass_. 
 
-> [!NOTE]
+> [!IMPORTANT]
 > Penyederhanaan setelan ini hanya ada untuk _template_ versi 2.
+
+## Model _Template_ Soal & Jawaban --- `soaljawab`
+
+Pengaturan ini digunakan untuk membuat _heading level_ 1 menjadi tidak bernomor dan rata tengah. Sengaja dibuat begitu karena dalam lembar jawaban atau buku tugas, _heading level_ 1 hanya dipakai untuk bagian **"Soal"** dan **"Jawaban"** yang tidak membutuhkan penomoran.
+
+> [!NOTE]
+> Jika Anda memiliki rasa penasaran untuk menggunakan `soaljawab` pada _template_ Makalah, Skripsi, atau Artikel, lebih bagus Anda mengubur rasa penasaran itu dan jangan melakukannya.
+
+
 
 ## Jenis Penomoran _Heading_ --- `heading`
 
@@ -123,3 +132,81 @@ heading=apalike
 <p align="center">
 <img width="50%" alt="APA Like" src="https://github.com/user-attachments/assets/c944703f-fb20-41cb-992a-c2a6717d0dc4" />
 </p>
+
+
+
+## _KAPITALISASI HEADING TINGKAT PERTAMA_ --- `seccaps`
+
+Ketika `seccaps` digunakan, semua huruf pada _heading level_ pertama akan menggunakan huruf kapital semua.
+
+Hal ini sangat lumrah digunakan pada Makalah karena Bab selalu ditulis dalam huruf KAPITAL SEMUA, seperti "BAB I PENDAHULUAN".
+
+> [!TIP]
+> Supaya bisa menjaga estetika karya tulis Artikel, sebaiknya `seccaps` jangan digunakan untuk _template_ Artikel, kecuali jika Anda benar-benar dipaksa untuk menggunakannya.
+
+<table>
+<th>Tanpa <code>seccaps</code></th>
+<th>Dengan <code>seccaps</code></th>
+<tr>
+<td width="50%">
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[mainfont=times]{artikelmakalah}
+```
+
+<img alt="Section Caps Disabled" src="https://github.com/user-attachments/assets/e510e06e-71f1-4396-be7f-75238608b2dc" />
+
+</td>
+<td width="50%">
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[seccaps, mainfont=times]{artikelmakalah}
+```
+
+<img alt="Section Caps Enabled" src="https://github.com/user-attachments/assets/4b7ff196-ed66-48bf-9a01-3d80ee34f8db" />
+
+</td>
+</tr>
+</table>
+
+
+
+## _Heading yang Lebih Kecil_ --- `seccompact`
+
+Ukuran huruf maksimal _heading_ akan dibatasi menjadi hanya sekitar 14 pt. `seccompact` cocok dikombinasikan dengan _heading_ kapital (`seccaps`) karena sudah terlihat tegas untuk membedakan _heading level_ 1 dengan _level_ 2 meskipun berukuran sama.
+
+> [!IMPORTANT]
+> `seccompact` tidak bisa digunakan untuk jenis penomoran _heading_ versi _Magazine_ `alpha-mag` atau `multi-mag`.
+
+<table>
+<th>Tanpa <code>seccompact</code></th>
+<th>Dengan <code>seccompact</code></th>
+<tr>
+<td width="50%">
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[mainfont=times, seccaps]{artikelmakalah}
+```
+
+<img alt="Section Compact Disabled" src="https://github.com/user-attachments/assets/165958ad-6aa4-4de8-beb5-8fd4ec0f1da3" />
+
+</td>
+<td width="50%">
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[seccompact, mainfont=times, seccaps]{artikelmakalah}
+```
+
+<img alt="Section Compact Enabled" src="https://github.com/user-attachments/assets/1cb5caaf-ffc6-468d-a326-e067662550b2" />
+
+</td>
+</tr>
+</table>
