@@ -20,13 +20,10 @@ Semua jenis _template_ menggunakan penomoran _heading Alphanumeric_ `alpha`. Set
 
 Penomoran kombinasi huruf, Romawi, dan angka Arab yang paling biasa digunakan dalam karya tulisan di Indonesia. _Template_ ini juga memilih penomoran _heading alphanumeric_ sebagai bawaan.
 
-Ada versi biasa dan majalah. Versi majalah (`mag`) akan menggunakan ukuran huruf paling besar pada tingkat _heading_ pertama (Bab di makalah dan Seksi/Bagian di artikel).
+Ada versi biasa dan _Magazine_. Versi _Magazine_ (`mag`) akan menggunakan ukuran huruf paling besar pada tingkat _heading_ pertama (Bab di makalah dan Seksi/Bagian di artikel).
 
-<table>
-<th>Biasa (<code>alpha</code>)</th>
-<th>Seperti Majalah (<code>alpha-mag</code>)</th>
-<tr>
-<td width="50%">
+<details>
+<summary><b><i>Alphanumeric</i> Biasa (<code>alpha</code>)</b></summary>
 
 **Cara Pakai**
 
@@ -40,10 +37,14 @@ heading=alpha
 \documentclass[heading=alpha, mainfont=times]{artikelmakalah}
 ```
 
+<p align="center">
 <img alt="Alphanumeric" src="https://github.com/user-attachments/assets/a5c2d16d-c147-47eb-9f13-18ee6c8eba4a" />
+</p>
 
-</td>
-<td width="50%">
+</details>
+
+<details>
+<summary><b><i>Alphanumeric Magazine</i> (<code>alpha-mag</code>)</b></summary>
 
 **Cara Pakai**
 
@@ -57,23 +58,20 @@ heading=alpha-mag
 \documentclass[heading=alpha-mag, mainfont=times]{artikelmakalah}
 ```
 
+<p align="center">
 <img alt="Alphanumeric Magazine" src="https://github.com/user-attachments/assets/113baa79-a9be-4aeb-9666-32892dc3d593" />
+</p>
 
-</td>
-</tr>
-</table>
+</details>
 
 ### _Multilevel_
 
 Penomoran terperinci yang umum digunakan pada dokumen besar. Nomornya dapat "berekor" sesuai posisi strukturnya.
 
-Terdapat versi biasa dan majalah. Versi majalah (`mag`) akan menggunakan ukuran huruf paling besar pada tingkat _heading_ pertama (Bab di makalah dan Seksi/Bagian di artikel).
+Terdapat versi biasa dan _Magazine_. Versi _Magazine_ (`mag`) akan menggunakan ukuran huruf paling besar pada tingkat _heading_ pertama (Bab di makalah dan Seksi/Bagian di artikel).
 
-<table>
-<th>Biasa (<code>multi</code>)</th>
-<th>Seperti Majalah (<code>multi-mag</code>)</th>
-<tr>
-<td width="50%">
+<details>
+<summary><b><i>Multilevel</i> Biasa (<code>multi</code>)</b></summary>
 
 **Cara Pakai**
 
@@ -87,10 +85,14 @@ heading=multi
 \documentclass[heading=multi, mainfont=times]{artikelmakalah}
 ```
 
+<p align="center">
 <img alt="Multilevel" src="https://github.com/user-attachments/assets/4dcf27c3-b2d6-4b42-8bb2-a2c613bf1db3" />
+</p>
 
-</td>
-<td width="50%">
+</details>
+
+<details>
+<summary><b><i>Multilevel Magazine</i> (<code>multi-mag</code>)</b></summary>
 
 **Cara Pakai**
 
@@ -104,11 +106,11 @@ heading=multi-mag
 \documentclass[heading=multi-mag, mainfont=times]{artikelmakalah}
 ```
 
+<p align="center">
 <img alt="Multilevel Magazine" src="https://github.com/user-attachments/assets/f7ebf5c7-c03f-4c61-972a-b2fb0dd2a4ef" />
+</p>
 
-</td>
-</tr>
-</table>
+</details>
 
 ### _APA-Like_
 
@@ -130,7 +132,7 @@ heading=apalike
 ```
 
 <p align="center">
-<img width="50%" alt="APA Like" src="https://github.com/user-attachments/assets/c944703f-fb20-41cb-992a-c2a6717d0dc4" />
+<img alt="APA Like" src="https://github.com/user-attachments/assets/c944703f-fb20-41cb-992a-c2a6717d0dc4" />
 </p>
 
 
@@ -142,13 +144,10 @@ Ketika `seccaps` digunakan, semua huruf pada _heading level_ pertama akan menggu
 Hal ini sangat lumrah digunakan pada Makalah karena Bab selalu ditulis dalam huruf KAPITAL SEMUA, seperti "BAB I PENDAHULUAN".
 
 > [!TIP]
-> Supaya bisa menjaga estetika karya tulis Artikel, sebaiknya `seccaps` jangan digunakan untuk _template_ Artikel, kecuali jika Anda benar-benar dipaksa untuk menggunakannya.
+> Guna menjaga estetika karya tulis Artikel, sebaiknya `seccaps` jangan digunakan untuk _template_ Artikel, kecuali jika Anda benar-benar dipaksa untuk menggunakannya.
 
-<table>
-<th>Tanpa <code>seccaps</code></th>
-<th>Dengan <code>seccaps</code></th>
-<tr>
-<td width="50%">
+<details>
+<summary><b>Tanpa <code>seccaps</code></b></summary>
 
 **Contoh Penyetelan**
 
@@ -156,10 +155,14 @@ Hal ini sangat lumrah digunakan pada Makalah karena Bab selalu ditulis dalam hur
 \documentclass[mainfont=times]{artikelmakalah}
 ```
 
+<p align="center">
 <img alt="Section Caps Disabled" src="https://github.com/user-attachments/assets/e510e06e-71f1-4396-be7f-75238608b2dc" />
+</p>
 
-</td>
-<td width="50%">
+</details>
+
+<details>
+<summary><b>Dengan <code>seccaps</code></b></summary>
 
 **Contoh Penyetelan**
 
@@ -167,17 +170,17 @@ Hal ini sangat lumrah digunakan pada Makalah karena Bab selalu ditulis dalam hur
 \documentclass[seccaps, mainfont=times]{artikelmakalah}
 ```
 
+<p align="center">
 <img alt="Section Caps Enabled" src="https://github.com/user-attachments/assets/4b7ff196-ed66-48bf-9a01-3d80ee34f8db" />
+</p>
 
-</td>
-</tr>
-</table>
+</details>
 
 
 
 ## _Heading yang Lebih Kecil_ --- `seccompact`
 
-Ukuran huruf maksimal _heading_ akan dibatasi menjadi hanya sekitar 14 pt. `seccompact` cocok dikombinasikan dengan _heading_ kapital (`seccaps`) karena sudah terlihat tegas untuk membedakan _heading level_ 1 dengan _level_ 2 meskipun berukuran sama.
+Ukuran huruf maksimal _heading_ akan dibatasi menjadi hanya sekitar 14 pt. `seccompact` cocok digunakan untuk dokumen pendek (seperti Makalah atau Artikel sederhana) agar tetap hemat ruang, proporsional, dan lonjakannya tidak terlalu jauh.
 
 > [!IMPORTANT]
 > `seccompact` tidak bisa digunakan untuk jenis penomoran _heading_ versi _Magazine_ `alpha-mag` atau `multi-mag`.
