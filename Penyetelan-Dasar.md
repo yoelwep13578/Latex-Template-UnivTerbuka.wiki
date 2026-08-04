@@ -1,7 +1,65 @@
-Beberapa setelan dasar yang bisa Anda ubah melalui _documentclass_. 
-
 > [!IMPORTANT]
 > Penyederhanaan setelan ini hanya ada untuk _template_ versi 2.
+
+<h1 align="center">
+<picture>
+<source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/c64ff792-0b25-40e0-bd22-fb418434a8ca" />
+</picture>
+Pengantar
+<picture>
+<source srcset="https://github.com/user-attachments/assets/2e77e475-90ff-45a9-88fd-93459bd456b6" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eda1c879-88f4-45e0-946a-7a2945e102ff" />
+</picture>
+</h1>
+
+Beberapa setelan dasar dapat diubah melalui _documentclass_ yang ditulis seperti ini:
+
+```latex
+\documentclass[...]{artikelmakalah}
+```
+
+Bagian `artikelmakalah` adalah _document class_ yang digunakan _template_ ini. Hal yang perlu Anda atur hanyalah mengisi pada bagian `...`.
+
+Terdapat dua jenis penulisan opsi, di antaranya:
+
+- Multi-pilihan, dengan menggunakan format `NAMAOPSI=NILAI`. Contohnya `heading=alpha` yang bisa berisi nilai lain seperti `heading=multi` dan seterusnya.
+
+- _Boolean_ (on/off), dengan hanya menyebutkan `NAMAOPSI`. Contohnya dengan menulis `seccaps`, _heading level_ pertama menjadi KAPITAL SEMUA. Jika tidak ada `seccaps`, _heading level_ pertama kembali seperti semula.
+
+**Ilustrasi Setelan _Keyval Options_**
+
+```latex
+\documentclass[heading=alpha, seccaps, seccompact]{artikelmakalah}
+```
+
+Penyetelan ini tidak harus berurutan. Anda dapat menulisnya dengan urutan senyaman Anda sendiri.
+
+```latex
+\documentclass[heading=alpha, seccompact, seccaps]{artikelmakalah}
+```
+```latex
+\documentclass[seccaps, heading=alpha, seccompact]{artikelmakalah}
+```
+```latex
+\documentclass[seccaps, seccompact, heading=alpha]{artikelmakalah}
+```
+
+Hasilnya akan sama saja.
+
+<h1 align="center">
+<picture>
+<source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/c64ff792-0b25-40e0-bd22-fb418434a8ca" />
+</picture>
+Penyetelan Dasar
+<picture>
+<source srcset="https://github.com/user-attachments/assets/2e77e475-90ff-45a9-88fd-93459bd456b6" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eda1c879-88f4-45e0-946a-7a2945e102ff" />
+</picture>
+</h1>
+
+
 
 ## Model _Template_ Soal & Jawaban --- `soaljawab`
 
@@ -137,7 +195,7 @@ heading=apalike
 
 
 
-## _KAPITALISASI HEADING TINGKAT PERTAMA_ --- `seccaps`
+## KAPITALISASI _HEADING_ TINGKAT PERTAMA --- `seccaps`
 
 Ketika `seccaps` digunakan, semua huruf pada _heading level_ pertama akan menggunakan huruf kapital semua.
 
@@ -178,9 +236,9 @@ Hal ini sangat lumrah digunakan pada Makalah karena Bab selalu ditulis dalam hur
 
 
 
-## _Heading yang Lebih Kecil_ --- `seccompact`
+## _Heading_ yang Lebih Kecil --- `seccompact`
 
-Ukuran huruf maksimal _heading_ akan dibatasi menjadi hanya sekitar 14 pt. `seccompact` cocok digunakan untuk dokumen pendek (seperti Makalah atau Artikel sederhana) agar tetap hemat ruang, proporsional, dan lonjakannya tidak terlalu jauh.
+Ukuran huruf maksimal _heading_ akan dibatasi menjadi hanya sekitar 14 pt. `seccompact` cocok digunakan untuk dokumen pendek (seperti Makalah atau Artikel sederhana) agar tetap hemat ruang, proporsional, dan sedikit lebih luas.
 
 > [!IMPORTANT]
 > `seccompact` tidak bisa digunakan untuk jenis penomoran _heading_ versi _Magazine_ `alpha-mag` atau `multi-mag`.
@@ -215,3 +273,26 @@ Ukuran huruf maksimal _heading_ akan dibatasi menjadi hanya sekitar 14 pt. `secc
 
 </details>
 
+
+
+## Pilihan Huruf Utama (Roman) --- `mainfont`
+
+> [!NOTE]
+> Huruf utama dapat disetel dengan lebih leluasa menggunakan `lualatex`. Jika menggunakan `pdflatex`, Anda tetap bisa mengganti huruf utama, namun pilihannya akan digantikan dengan yang paling mendekati & kompatibel untuk `pdflatex`.
+>
+> - Times Roman atau Times New Roman --> New TX
+> - XITS --> New TX
+
+Huruf roman digunakan sebagai huruf utama dalam dokumen. Pengaturan ini juga ikut mengubah huruf matematika (_math mode_) supaya tetap serasi dengan huruf utama.
+
+### _Times Roman atau Times New Roman_ --- `times`
+
+### _TeX Gyre Termes_ --- `tex-gyre-termes`
+
+### _XITS_ --- `xits`
+
+### _Garamond_ --- `garamond`
+
+### _Libertinus atau Libertine_ --- `libertinus`
+
+### _Computer Modern Roman, Latin Modern Roman, atau Setel Manual_ --- `mainfont` _Tidak Digunakan_
