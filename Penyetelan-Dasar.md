@@ -185,11 +185,8 @@ Ukuran huruf maksimal _heading_ akan dibatasi menjadi hanya sekitar 14 pt. `secc
 > [!IMPORTANT]
 > `seccompact` tidak bisa digunakan untuk jenis penomoran _heading_ versi _Magazine_ `alpha-mag` atau `multi-mag`.
 
-<table>
-<th>Tanpa <code>seccompact</code></th>
-<th>Dengan <code>seccompact</code></th>
-<tr>
-<td width="50%">
+<details>
+<summary><b>Tanpa <code>seccompact</code></b></summary>
 
 **Contoh Penyetelan**
 
@@ -197,10 +194,14 @@ Ukuran huruf maksimal _heading_ akan dibatasi menjadi hanya sekitar 14 pt. `secc
 \documentclass[mainfont=times, seccaps]{artikelmakalah}
 ```
 
+<p align="center">
 <img alt="Section Compact Disabled" src="https://github.com/user-attachments/assets/165958ad-6aa4-4de8-beb5-8fd4ec0f1da3" />
+</p>
 
-</td>
-<td width="50%">
+</details>
+
+<details>
+<summary><b>Dengan <code>seccompact</code></b></summary>
 
 **Contoh Penyetelan**
 
@@ -208,8 +209,9 @@ Ukuran huruf maksimal _heading_ akan dibatasi menjadi hanya sekitar 14 pt. `secc
 \documentclass[seccompact, mainfont=times, seccaps]{artikelmakalah}
 ```
 
+<p align="center">
 <img alt="Section Compact Enabled" src="https://github.com/user-attachments/assets/1cb5caaf-ffc6-468d-a326-e067662550b2" />
+</p>
 
-</td>
-</tr>
-</table>
+</details>
+
