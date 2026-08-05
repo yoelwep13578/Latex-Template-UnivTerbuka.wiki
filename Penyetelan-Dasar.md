@@ -450,12 +450,12 @@ Penulisan perintah `\setmainfont` sederhana dapat digunakan jika huruf yang ingi
 > \setmainfont[Scale=MatchLowercase]{NAMA_HURUF}
 > ```
 >
-> - Ganti `NAMA_HURUF` dengan nama huruf yang mau Anda gunakan.
+> - Ganti `NAMA_HURUF` dengan nama _font/typeface_ yang mau Anda gunakan.
 > - Setelan `Scale=MatchLowercase` digunakan untuk menyeragamkan huruf utama dengan huruf lain berdasarkan tinggi huruf kecilnya.
 
 **Contoh**
 
-Misalnya ingin menggunakan huruf Georgia dari bawaan komputer Windows. Georgia pada ukuran 12 pt masih kebesaran dari ukuran 12 pt-nya Computer Modern Roman, maka cara mengaturnya adalah:
+Misalnya ingin menggunakan huruf Georgia dari bawaan komputer Windows. Georgia pada ukuran 12 pt masih kebesaran dibandingkan Computer Modern Roman pada ukuran yang sama, maka cara mengaturnya adalah:
 
 ```latex
 \setmainfont[Scale=MatchLowercase]{Georgia}
@@ -463,6 +463,65 @@ Misalnya ingin menggunakan huruf Georgia dari bawaan komputer Windows. Georgia p
 
 #### Pengaturan _Main Font_ Lanjutan
 
+> **_Syntax_**
+> 
+> ```latex
+> \setmainfont[SETELAN_TAMBAHAN]{NAMA_HURUF}
+> ```
+> 
+> `NAMA_HURUF` diisi dengan nama _font/typeface_ yang ingin Anda pakai.
+>
+> `SETELAN_TAMBAHAN` dapat diisi dengan pengaturan ini:
+>
+> Ukuran
+>
+> - `Scale` untuk mengatur skala/besaran ukuran huruf. Dapat diisi dengan:
+>   - Nomor faktor desimal dari `0` hingga bebas. `1` sebagai ukuran asli (100%).
+>   - `MatchLowercase` untuk menyamai dengan tinggi huruf kecil _font/typeface_ lain.
+>   - `MatchUppercase` untuk menyamai dengan tinggi huruf kapital _font/typeface_ lain.
+>
+> Variasi _Style_
+>
+> - `BoldFont` untuk memetakan _font_ khusus varian _Bold_. Biasanya diisi dengan nama _font/typeface_ yang berakhiran `Bold`.
+> - `ItalicFont` untuk memetakan _font_ khusus varian _Italic_ (huruf miring sejati). Biasanya diisi dengan nama _font/typeface_ yang berakhiran `Italic`.
+> - `BoldItalicFont` untuk memetakan _font_ khusus varian _Bold Italic_. Biasanya diisi dengan _font/typeface_ yang berakhiran `Bold Italic`
+> - `SlantedFont` untuk memetakan _font_ khusus varian _Slanted_ (huruf miring dipaksa). Biasanya diisi dengan nama _font/typeface_ yang berakhiran `Slanted`.
+>
+> _OpenType_
+>
+> - `Numbers` untuk mengatur _style_ nomor. Dapat diisi dengan 2 pilihan di bawah ini:
+>   <details>
+>   <summary>Gambaran Jenis <i>Style</i> Nomor</summary>
+>   <img width="500" alt="Ragam Style Nomor" src="https://github.com/user-attachments/assets/cac5d44f-7879-4bd8-ad1b-34ec5c3a8f3b" />
+>   </details>
+>
+>   - `Proportional`: Lebar angka 0-9 bervariasi.
+>   - `Tabular`: Lebar angka 0-9 dibuat sama, lumrah digunakan untuk menulis angka dalam tabel.
+>   - `Lining`: Angka 0-9 memiliki ukuran dan posisi ketinggian yang sama.
+>   - `OldStyle`: Angka memiliki ukuran dan posisi ketinggian yang beragam, biasanya 345 lebih besar dan agak ambles ke bawah.
+>
+> - `Ligatures` untuk menyambungkan 2-3 huruf agar tidak terlihat bertabrakan. Dapat diisi dengan:
+>   - `TeX`: _Ligature_ LaTeX untuk mengganti `--` menjadi _en-dash_ dan `---` menjadi `em-dash`, biasanya sudah aktif otomatis.
+>   - `Common`: _Ligature_ biasa untuk menyambungkan `fi` dan `fl`.
+>   - `Rare`: _Ligature_ tambahan untuk menyambungkan `Th`, `Tl`, dan lainnya.
+>
+> - `Style` untuk mengatur _stylistic_ huruf. Dapat diisi dengan:
+>   - `Alternate`: _Stylistic alternate_ dengan mengganti beberapa huruf menjadi bentuk lain
+>     <details>
+>     <summary>Gambaran <i>Stylistic Alternate</i></summary>
+>     <img width="600" alt="Stylistic Alternate" src="https://github.com/user-attachments/assets/63b025ff-313e-4cb1-aee1-c5882517f406" />
+>     </details>
+>
+> Efek
+>
+> - `Color=HEXCODE` untuk mengatur warna huruf. `HEXCODE` diisi dengan nomor warna HEX tanpa tanda `#`.
+> - `Opacity` untuk mengatur kepekatan. Diisi dengan persentase dari `0.0` (transparan) hingga `1.0` (pekat).
+> - `FakeSlant` untuk memiringkan paksa huruf jika tidak ada varian _Italic_. Diisi dengan faktor, `0.0` berarti tegak.
+
+**Contoh yang Sudah Ada**
+
+Pengaturan huruf Times New Roman bawaan komputer Windows yang disiapkan _template_ ini memiliki isi `\setmainfont` seperti di bawah ini untuk mengaktifkan _ligature_. Pada LibreOffice, _ligature_ huruf ini dapat diaktifkan dengan menambah `:dlig` di belakang nama `Times New Roman` menjadi `Times New Roman:dlig`
+
 ```latex
-\setmainfont[SETELAN_TAMBAHAN]{NAMA_HURUF}
+\setmainfont[Ligatures=Rare]{Times New Roman}
 ```
