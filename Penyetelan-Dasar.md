@@ -280,19 +280,189 @@ Ukuran huruf maksimal _heading_ akan dibatasi menjadi hanya sekitar 14 pt. `secc
 > [!NOTE]
 > Huruf utama dapat disetel dengan lebih leluasa menggunakan `lualatex`. Jika menggunakan `pdflatex`, Anda tetap bisa mengganti huruf utama, namun pilihannya akan digantikan dengan yang paling mendekati & kompatibel untuk `pdflatex`.
 >
-> - Times Roman atau Times New Roman --> New TX
-> - XITS --> New TX
+> | Huruf di `lualatex`         | Pengganti untuk `pdflatex` |
+> |:----------------------------|:---------------------------|
+> | Times Roman/Times New Roman | New TX                     |
+> | XITS                        | New TX                     |
 
 Huruf roman digunakan sebagai huruf utama dalam dokumen. Pengaturan ini juga ikut mengubah huruf matematika (_math mode_) supaya tetap serasi dengan huruf utama.
 
 ### _Times Roman atau Times New Roman_ --- `times`
 
+<details>
+<summary><b>Cara Pakai:</b> <code>mainfont=times</code></summary>
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[mainfont=times, seccaps]{artikelmakalah}
+```
+
+<p align="center">
+<img alt="Font Times New Roman" src="https://github.com/user-attachments/assets/9535612f-10c3-4519-bf4f-4dcacae29f80" />
+</p>
+
+</details>
+
 ### _TeX Gyre Termes_ --- `tex-gyre-termes`
+
+Huruf alternatif yang mirip dengan Times Roman atau Times New Roman.
+
+<details>
+<summary><b>Cara Pakai:</b> <code>mainfont=tex-gyre-termes</code></summary>
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[mainfont=tex-gyre-termes, seccaps]{artikelmakalah}
+```
+
+<p align="center">
+<img alt="Font TeX Gyre Termes" src="https://github.com/user-attachments/assets/6a1ad8f8-e41a-4186-8185-92b8932c441d" />
+</p>
+
+</details>
 
 ### _XITS_ --- `xits`
 
+> [!NOTE]
+> XITS merupakan huruf berjenis _Open Type_ yang hanya bisa digunakan untuk `lualatex`.
+
+Huruf pengembangan lanjutan untuk simbol matematika, masih menjadi alternatif & mirip dengan Times Roman/Times New Roman.
+
+<details>
+<summary><b>Cara Pakai:</b> <code>mainfont=xits</code></summary>
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[mainfont=xits, seccaps]{artikelmakalah}
+```
+
+<p align="center">
+<img alt="Font XITS" src="https://github.com/user-attachments/assets/61f63a8d-7311-4b39-98a3-90b7360a24b3" />
+</p>
+
+</details>
+
 ### _Garamond_ --- `garamond`
+
+> [!NOTE]
+> Huruf Garamond pada _template_ ini digantikan dengan EB Garamond.
+>
+> <details>
+> <summary><i>Mengapa template ini tidak memakai Garamond bawaan komputer Windows?</i></summary>
+>
+> Huruf Garamond tampak seperti huruf rusak saat ditulis dengan _italic_ dan bersanding dengan huruf kapital. Hal ini bisa terjadi karena sejarah dan filosofi yang cukup panjang. Anda juga bisa mengetahuinya di [Why is Garamond Italic all wonky?](https://graphicdesign.stackexchange.com/questions/47050/why-is-garamond-italic-all-wonky/48395#48395)
+>
+> <table>
+> <thead>
+>   <tr>
+>     <th>Garamond</th>
+>     <th>EB Garamond</th>
+>   </tr>
+> </thead>
+> <tbody>
+>   <tr>
+>     <td>
+>       <img width="300" alt="Garamond Biasa" src="https://github.com/user-attachments/assets/1126fd44-205c-4102-8adb-01a348951008" />
+>     </td>
+>     <td>
+>       <img width="300" alt="EB Garamond" src="https://github.com/user-attachments/assets/0568d317-d2f4-4da6-8f12-41474fd68a01" />
+>     </td>
+>   </tr>
+> </tbody>
+> </table>
+>
+> </details>
+
+<details>
+<summary><b>Cara Pakai:</b> <code>mainfont=garamond</code></summary>
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[mainfont=garamond, seccaps]{artikelmakalah}
+```
+
+<p align="center">
+<img alt="Font EB Garamond" src="https://github.com/user-attachments/assets/c997e81b-50fb-4aa0-afe0-6e89f6642090" />
+</p>
+
+</details>
 
 ### _Libertinus atau Libertine_ --- `libertinus`
 
-### _Computer Modern Roman, Latin Modern Roman, atau Setel Manual_ --- `mainfont` _Tidak Digunakan_
+<details>
+<summary><b>Cara Pakai:</b> <code>mainfont=libertinus</code></summary>
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[mainfont=libertinus, seccaps]{artikelmakalah}
+```
+
+<p align="center">
+<img alt="Font Libertine Serif & Math" src="https://github.com/user-attachments/assets/a9d59117-61d1-4d6d-9b8d-e485d07a5e00" />
+</p>
+
+</details>
+
+### _Computer Modern Roman atau Latin Modern Roman_ --- `mainfont` _Tidak Digunakan_
+
+Computer Modern Roman atau Latin Modern Roman merupakan huruf utama dan huruf matematika bawaan LaTeX. Untuk memakainya, Anda tidak perlu menggunakan setelan `mainfont` dalam _document class_-nya.
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[seccaps]{artikelmakalah}
+```
+
+<p align="center">
+<img alt="Font Computer Modern Roman" src="https://github.com/user-attachments/assets/2415b0d1-05ca-4892-9e36-6ff9a5de8df5" />
+</p>
+
+### _Setel Sendiri_ --- `mainfont` _Tidak Digunakan_
+
+> [!NOTE]
+> Panduan memilih huruf utama manual hanya untuk `lualatex`.
+
+Jika semua pilihan huruf roman di atas kurang sesuai dengan selera Anda, Anda dapat menyetelnya dengan menggunakan `\setmainfont`.
+
+#### Pengaturan _Main Font_ Sederhana
+
+Penulisan perintah `\setmainfont` sederhana dapat digunakan jika huruf yang ingin Anda gunakan dijamin:
+
+- Memiliki _ligature_ dasar untuk menangani tabrakan huruf `fi`, `ff`, `fj`, `fl`, dan `fk`.
+- Memiliki varian lengkap untuk _Bold_, _Italic_, dan _Bold Italic_. Jika tidak ada varian _Italic_, biasanya huruf hanya akan dimiringkan (_slanted_) saja saat Anda menggunakan huruf _italic_.
+- Memiliki ketebalan lengkap untuk versi biasa dan _Bold_.
+- Memiliki ukuran huruf (misal 12 pt) yang tidak akan kebesaran dari Times New Roman, Computer Modern Roman, atau Latin Modern Roman.
+
+> **_Syntax_**
+> 
+> ```latex
+> \setmainfont{NAMA_HURUF}
+> ```
+>
+> **_Syntax_ Lain yang Disarankan untuk Menyeragamkan Ukuran Huruf**
+> 
+> ```latex
+> \setmainfont[Scale=MatchLowercase]{NAMA_HURUF}
+> ```
+>
+> - Ganti `NAMA_HURUF` dengan nama huruf yang mau Anda gunakan.
+> - Setelan `Scale=MatchLowercase` digunakan untuk menyeragamkan huruf utama dengan huruf lain berdasarkan tinggi huruf kecilnya.
+
+**Contoh**
+
+Misalnya ingin menggunakan huruf Georgia dari bawaan komputer Windows. Georgia pada ukuran 12 pt masih kebesaran dari ukuran 12 pt-nya Computer Modern Roman, maka cara mengaturnya adalah:
+
+```latex
+\setmainfont[Scale=MatchLowercase]{Georgia}
+```
+
+#### Pengaturan _Main Font_ Lanjutan
+
+```latex
+\setmainfont[SETELAN_TAMBAHAN]{NAMA_HURUF}
+```
