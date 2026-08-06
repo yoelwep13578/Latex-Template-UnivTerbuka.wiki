@@ -296,6 +296,7 @@ Huruf roman digunakan sebagai huruf utama dalam dokumen. Pengaturan ini juga iku
 
 ```latex
 \documentclass[mainfont=times, seccaps]{artikelmakalah}
+%              ^~~~~~~~~~~~~^
 ```
 
 <p align="center">
@@ -315,6 +316,7 @@ Huruf alternatif yang mirip dengan Times Roman atau Times New Roman.
 
 ```latex
 \documentclass[mainfont=tex-gyre-termes, seccaps]{artikelmakalah}
+%              ^~~~~~~~~~~~~~~~~~~~~~~^
 ```
 
 <p align="center">
@@ -337,6 +339,7 @@ Huruf pengembangan lanjutan untuk simbol matematika, masih menjadi alternatif & 
 
 ```latex
 \documentclass[mainfont=xits, seccaps]{artikelmakalah}
+%              ^~~~~~~~~~~~^
 ```
 
 <p align="center">
@@ -383,6 +386,7 @@ Huruf pengembangan lanjutan untuk simbol matematika, masih menjadi alternatif & 
 
 ```latex
 \documentclass[mainfont=garamond, seccaps]{artikelmakalah}
+%              ^~~~~~~~~~~~~~~~^
 ```
 
 <p align="center">
@@ -400,6 +404,7 @@ Huruf pengembangan lanjutan untuk simbol matematika, masih menjadi alternatif & 
 
 ```latex
 \documentclass[mainfont=libertinus, seccaps]{artikelmakalah}
+%              ^~~~~~~~~~~~~~~~~~^
 ```
 
 <p align="center">
@@ -416,6 +421,8 @@ Computer Modern Roman atau Latin Modern Roman merupakan huruf utama dan huruf ma
 
 ```latex
 \documentclass[seccaps]{artikelmakalah}
+%              ^~~~~~^
+%              Tidak ada mainfont
 ```
 
 <p align="center">
@@ -501,7 +508,7 @@ Misalnya ingin menggunakan huruf Georgia dari bawaan komputer Windows. Georgia p
 >   - `OldStyle`: Angka memiliki ukuran dan posisi ketinggian yang beragam, biasanya 345 lebih besar dan agak ambles ke bawah.
 >
 > - `Ligatures` untuk menyambungkan 2-3 huruf agar tidak terlihat bertabrakan. Dapat diisi dengan:
->   - `TeX`: _Ligature_ LaTeX untuk mengganti `--` menjadi _en-dash_ dan `---` menjadi `em-dash`, biasanya sudah aktif otomatis.
+>   - `TeX`: _Ligature_ LaTeX untuk mengganti `--` menjadi _en-dash_ dan `---` menjadi _em-dash_, biasanya sudah aktif otomatis.
 >   - `Common`: _Ligature_ biasa untuk menyambungkan `fi` dan `fl`.
 >   - `Rare`: _Ligature_ tambahan untuk menyambungkan `Th`, `Tl`, dan lainnya.
 >
@@ -520,8 +527,115 @@ Misalnya ingin menggunakan huruf Georgia dari bawaan komputer Windows. Georgia p
 
 **Contoh yang Sudah Ada**
 
-Pengaturan huruf Times New Roman bawaan komputer Windows yang disiapkan _template_ ini memiliki isi `\setmainfont` seperti di bawah ini untuk mengaktifkan _ligature_. Pada LibreOffice, _ligature_ huruf ini dapat diaktifkan dengan menambah `:dlig` di belakang nama `Times New Roman` menjadi `Times New Roman:dlig`
+Pengaturan huruf Times New Roman bawaan komputer yang disiapkan _template_ ini memiliki isi `\setmainfont` seperti di bawah ini untuk mengaktifkan _ligature_. Pada LibreOffice, _ligature_ huruf ini dapat diaktifkan dengan menambah `:dlig` di belakang nama `Times New Roman` menjadi `Times New Roman:dlig`.
 
 ```latex
 \setmainfont[Ligatures=Rare]{Times New Roman}
 ```
+
+
+
+## Pilihan Huruf _Sans Serif_ --- `sansfont`
+
+> [!NOTE]
+> Huruf _sans serif_ dapat disetel dengan lebih leluasa menggunakan `lualatex`. Jika menggunakan `pdflatex`, Anda tetap bisa mengganti huruf _sans serif_, namun pilihannya akan digantikan dengan yang paling mendekati & kompatibel untuk `pdflatex`.
+>
+> | Huruf di `lualatex` | Pengganti untuk `pdflatex` |
+> |:--------------------|:---------------------------|
+> | Aptos               | Source Sans Pro            |
+> | Calibri             | Carlito                    |
+
+Huruf _sans serif_ biasanya digunakan untuk _heading_, judul, atau bagian lain agar tidak teksnya bercampur dengan narasi.
+
+### _Aptos_ --- `aptos`
+
+Huruf bawaan yang dipilih pada Microsoft Word versi terbaru.
+
+<details>
+<summary><b>Cara Pakai:</b> <code>sansfont=aptos</code></summary>
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[sansfont=aptos, seccaps, mainfont=times]{artikelmakalah}
+%              ^~~~~~~~~~~~~^
+```
+
+<p align="center">
+<i>Preview menyusul. Menunggu sukarelawan untuk mengkompilasi template di komputer Windows (10/11)</i>
+</p>
+
+</details>
+
+### _Calibri_ --- `calibri`
+
+Huruf bawaan yang dipilih pada banyak versi Microsoft Word terdahulu.
+
+<details>
+<summary><b>Cara Pakai:</b> <code>sansfont=calibri</code></summary>
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[sansfont=calibri, seccaps, mainfont=times]{artikelmakalah}
+%              ^~~~~~~~~~~~~~~^
+```
+
+<p align="center">
+<img alt="Font Calibri" src="https://github.com/user-attachments/assets/6142e320-e543-41d4-9cba-6f8d96a9dcf3" />
+</p>
+
+</details>
+
+### _Alegreya Sans_ --- `alegreya`
+
+<details>
+<summary><b>Cara Pakai:</b> <code>sansfont=alegreya</code></summary>
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[sansfont=alegreya, seccaps, mainfont=times]{artikelmakalah}
+%              ^~~~~~~~~~~~~~~~^
+```
+
+<p align="center">
+<img alt="Font Alegreya Sans" src="https://github.com/user-attachments/assets/69d1fff8-6bb4-47b8-81d5-5bf91f84074e" />
+</p>
+
+</details>
+
+### _Noto Sans_ --- `noto`
+
+<details>
+<summary><b>Cara Pakai:</b> <code>sansfont=noto</code></summary>
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[sansfont=noto, seccaps, mainfont=times]{artikelmakalah}
+%              ^~~~~~~~~~~~^
+```
+
+<p align="center">
+<img alt="Font Noto Sans" src="https://github.com/user-attachments/assets/fb75d5d4-634d-4070-9148-aa318a9feb91" />
+</p>
+
+</details>
+
+### _Computer Modern Sans/Latin Modern Sans_ --- `sansfont` _Tidak Digunakan_
+
+> [!NOTE]
+> Huruf _sans serif_ ini tidak memiliki varian khusus _Italic_. Saat menggunakan huruf _italic_, huruf akan dimiringkan paksa (_slanted_).
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[mainfont=times, seccaps]{artikelmakalah}
+%              ^~~~~~~~~~~~~~~~~~~~~~^
+%              Tidak ada sansfont
+```
+
+<p align="center">
+<img alt="Font Latin Modern Sans" src="https://github.com/user-attachments/assets/53561adb-79c9-45f6-a3eb-f7770d325a8f" />
+</p>
