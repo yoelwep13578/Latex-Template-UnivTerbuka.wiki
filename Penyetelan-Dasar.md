@@ -545,7 +545,7 @@ Pengaturan huruf Times New Roman bawaan komputer yang disiapkan _template_ ini m
 > | Aptos               | Source Sans Pro            |
 > | Calibri             | Carlito                    |
 
-Huruf _sans serif_ biasanya digunakan untuk _heading_, judul, atau bagian lain agar tidak teksnya bercampur dengan narasi.
+Huruf _sans serif_ biasanya digunakan untuk _heading_, judul, langkah-langkah, atau bagian lain agar teksnya tidak bercampur dengan narasi.
 
 ### _Aptos_ --- `aptos`
 
@@ -638,4 +638,127 @@ Huruf bawaan yang dipilih pada banyak versi Microsoft Word terdahulu.
 
 <p align="center">
 <img alt="Font Latin Modern Sans" src="https://github.com/user-attachments/assets/53561adb-79c9-45f6-a3eb-f7770d325a8f" />
+</p>
+
+
+
+## Pilihan Huruf _Mono_ --- `monofont`
+
+> [!NOTE]
+> Huruf _monospace_ dapat disetel dengan lebih leluasa menggunakan `lualatex`. Jika menggunakan `pdflatex`, Anda tetap bisa mengganti huruf _monospace_, namun pilihannya akan digantikan dengan yang paling mendekati & kompatibel untuk `pdflatex`.
+>
+> | Huruf di `lualatex` | Pengganti untuk `pdflatex` |
+> |:--------------------|:---------------------------|
+> | Courier New         | Courier                    |
+> | Consolas            | Inconsolata                |
+> | Cascadia Mono       | Fira Mono                  |
+> | JetBrains Mono      | Bera Mono                  |
+
+Huruf _monospace_ digunakan untuk menulis kode pemrograman (_source code_), _syntax_, alamat URL/_website_, nama _file_, direktori _folder_, atau perintah terminal. Lebar hurufnya berukuran sama sehingga sangat membantu agar kode atau teks yang "penting" mudah dibaca.
+
+### _Courier New_ --- `courier-new`
+
+<details>
+<summary><b>Cara Pakai:</b> <code>monofont=courier-new</code></summary>
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[monofont=courier-new, seccaps, mainfont=times]{artikelmakalah}
+%              ^~~~~~~~~~~~~~~~~~~^
+```
+
+<p align="center">
+<img alt="Font Courier New" src="https://github.com/user-attachments/assets/43e15503-ee9c-4218-879b-a3fc8f7736ae" />
+</p>
+
+</details>
+
+### _Consolas_ --- `consolas`
+
+<details>
+<summary><b>Cara Pakai:</b> <code>monofont=consolas</code></summary>
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[monofont=consolas, seccaps, mainfont=times]{artikelmakalah}
+%              ^~~~~~~~~~~~~~~~^
+```
+
+<p align="center">
+<img alt="Font Consolas" src="https://github.com/user-attachments/assets/99137cb3-36db-4ccd-9d57-90bec37b7e3a" />
+</p>
+
+</details>
+
+### _Cascadia Mono_ --- `cascadia`
+
+<details>
+<summary><b>Cara Pakai:</b> <code>monofont=cascadia</code></summary>
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[monofont=cascadia, seccaps, mainfont=times]{artikelmakalah}
+%              ^~~~~~~~~~~~~~~~^
+```
+
+<p align="center">
+<img alt="Font Cascadia Mono" src="https://github.com/user-attachments/assets/42611019-0d9e-4f01-ba29-dee599295e6a" />
+</p>
+
+</details>
+
+### _Fira Mono_ --- `fira`
+
+<details>
+<summary><b>Cara Pakai:</b> <code>monofont=fira</code></summary>
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[monofont=fira, seccaps, mainfont=times]{artikelmakalah}
+%              ^~~~~~~~~~~~^
+```
+
+<p align="center">
+<img alt="Font Fira Mono" src="https://github.com/user-attachments/assets/75b5283c-13ac-4a18-bd26-8c53ea5965f6" />
+</p>
+
+</details>
+
+### _JetBrains Mono_ --- `jetbrains`
+
+> [!IMPORTANT]
+> Jika memakai `lualatex`, JetBrains Mono harus diinstal sendiri di komputer.
+
+<details>
+<summary><b>Cara Pakai:</b> <code>monofont=jetbrains</code></summary>
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[monofont=jetbrains, seccaps, mainfont=times]{artikelmakalah}
+%              ^~~~~~~~~~~~~~~~~^
+```
+
+<p align="center">
+<img width="1114" height="671" alt="image" src="https://github.com/user-attachments/assets/322709a4-f3f3-4839-8111-a053d0200ddc" />
+</p>
+
+</details>
+
+### _Latin Modern Mono_ --- `monofont` _Tidak Digunakan_
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[seccaps, mainfont=times]{artikelmakalah}
+%              ^~~~~~~~~~~~~~~~~~~~~~^
+%              Tidak ada monofont
+```
+
+<p align="center">
+<img alt="Font Latin Modern Mono" src="https://github.com/user-attachments/assets/def2cc3a-bb5d-473c-8dcb-e46b12b29578" />
 </p>
