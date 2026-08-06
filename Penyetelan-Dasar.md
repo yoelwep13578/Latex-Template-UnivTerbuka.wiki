@@ -287,7 +287,7 @@ Ukuran huruf maksimal _heading_ akan dibatasi menjadi hanya sekitar 14 pt. `secc
 
 Huruf roman digunakan sebagai huruf utama dalam dokumen. Pengaturan ini juga ikut mengubah huruf matematika (_math mode_) supaya tetap serasi dengan huruf utama.
 
-### _Times Roman atau Times New Roman_ --- `times`
+### _Times Roman atau Times New Roman_ --- `times` <img alt="Tersedia di Win 7" src="https://img.shields.io/badge/Tersedia%20di-Windows%207-%2399B4D1?style=flat-square"> <img alt="Tersedia di Mac" src="https://img.shields.io/badge/Tersedia%20di-Mac-silver?style=flat-square">
 
 <details>
 <summary><b>Cara Pakai:</b> <code>mainfont=times</code></summary>
@@ -305,7 +305,7 @@ Huruf roman digunakan sebagai huruf utama dalam dokumen. Pengaturan ini juga iku
 
 </details>
 
-### _TeX Gyre Termes_ --- `tex-gyre-termes`
+### _TeX Gyre Termes_ --- `tex-gyre-termes` <img alt="Tersedia di Distribusi LaTeX" src="https://img.shields.io/badge/Tersedia%20di-Dist.%20LaTeX-orange?style=flat-square">
 
 Huruf alternatif yang mirip dengan Times Roman atau Times New Roman.
 
@@ -325,7 +325,7 @@ Huruf alternatif yang mirip dengan Times Roman atau Times New Roman.
 
 </details>
 
-### _XITS_ --- `xits`
+### _XITS_ --- `xits` <img alt="Tersedia di Distribusi LaTeX" src="https://img.shields.io/badge/Tersedia%20di-Dist.%20LaTeX-orange?style=flat-square">
 
 > [!NOTE]
 > XITS merupakan huruf berjenis _Open Type_ yang hanya bisa digunakan untuk `lualatex`.
@@ -348,7 +348,7 @@ Huruf pengembangan lanjutan untuk simbol matematika, masih menjadi alternatif & 
 
 </details>
 
-### _Garamond_ --- `garamond`
+### _Garamond_ --- `garamond` <img alt="Tersedia di Distribusi LaTeX" src="https://img.shields.io/badge/Tersedia%20di-Dist.%20LaTeX-orange?style=flat-square">
 
 > [!NOTE]
 > Huruf Garamond pada _template_ ini digantikan dengan EB Garamond.
@@ -395,7 +395,7 @@ Huruf pengembangan lanjutan untuk simbol matematika, masih menjadi alternatif & 
 
 </details>
 
-### _Libertinus atau Libertine_ --- `libertinus`
+### _Libertinus atau Libertine_ --- `libertinus` <img alt="Tersedia di Distribusi LaTeX" src="https://img.shields.io/badge/Tersedia%20di-Dist.%20LaTeX-orange?style=flat-square">
 
 <details>
 <summary><b>Cara Pakai:</b> <code>mainfont=libertinus</code></summary>
@@ -413,7 +413,7 @@ Huruf pengembangan lanjutan untuk simbol matematika, masih menjadi alternatif & 
 
 </details>
 
-### _Computer Modern Roman atau Latin Modern Roman_ --- `mainfont` _Tidak Digunakan_
+### _Computer Modern Roman atau Latin Modern Roman_ --- `mainfont` _Tidak Digunakan_ <img alt="Tersedia di Distribusi LaTeX" src="https://img.shields.io/badge/Tersedia%20di-Dist.%20LaTeX-orange?style=flat-square">
 
 Computer Modern Roman atau Latin Modern Roman merupakan huruf utama dan huruf matematika bawaan LaTeX. Untuk memakainya, Anda tidak perlu menggunakan setelan `mainfont` dalam _document class_-nya.
 
@@ -549,7 +549,10 @@ Huruf _sans serif_ biasanya digunakan untuk _heading_, judul, langkah-langkah, a
 
 ### _Aptos_ --- `aptos`
 
-Huruf bawaan yang dipilih pada Microsoft Word versi terbaru.
+Huruf bawaan yang dipilih pada Microsoft Office versi terbaru.
+
+> [!NOTE]
+> Huruf Aptos
 
 <details>
 <summary><b>Cara Pakai:</b> <code>sansfont=aptos</code></summary>
@@ -567,9 +570,9 @@ Huruf bawaan yang dipilih pada Microsoft Word versi terbaru.
 
 </details>
 
-### _Calibri_ --- `calibri`
+### _Calibri_ --- `calibri` <img alt="Tersedia di Win 7" src="https://img.shields.io/badge/Tersedia%20di-Windows%207-%2399B4D1?style=flat-square">
 
-Huruf bawaan yang dipilih pada banyak versi Microsoft Word terdahulu.
+Huruf bawaan yang dipilih pada banyak versi Microsoft Office terdahulu.
 
 <details>
 <summary><b>Cara Pakai:</b> <code>sansfont=calibri</code></summary>
@@ -587,7 +590,7 @@ Huruf bawaan yang dipilih pada banyak versi Microsoft Word terdahulu.
 
 </details>
 
-### _Alegreya Sans_ --- `alegreya`
+### _Alegreya Sans_ --- `alegreya` <img alt="Tersedia di Distribusi LaTeX" src="https://img.shields.io/badge/Tersedia%20di-Dist.%20LaTeX-orange?style=flat-square">
 
 <details>
 <summary><b>Cara Pakai:</b> <code>sansfont=alegreya</code></summary>
@@ -605,7 +608,7 @@ Huruf bawaan yang dipilih pada banyak versi Microsoft Word terdahulu.
 
 </details>
 
-### _Noto Sans_ --- `noto`
+### _Noto Sans_ --- `noto` <img alt="Tersedia di Distribusi LaTeX" src="https://img.shields.io/badge/Tersedia%20di-Dist.%20LaTeX-orange?style=flat-square">
 
 <details>
 <summary><b>Cara Pakai:</b> <code>sansfont=noto</code></summary>
@@ -623,7 +626,7 @@ Huruf bawaan yang dipilih pada banyak versi Microsoft Word terdahulu.
 
 </details>
 
-### _Computer Modern Sans/Latin Modern Sans_ --- `sansfont` _Tidak Digunakan_
+### _Computer Modern Sans/Latin Modern Sans_ --- `sansfont` _Tidak Digunakan_ <img alt="Tersedia di Distribusi LaTeX" src="https://img.shields.io/badge/Tersedia%20di-Dist.%20LaTeX-orange?style=flat-square">
 
 > [!NOTE]
 > Huruf _sans serif_ ini tidak memiliki varian khusus _Italic_. Saat menggunakan huruf _italic_, huruf akan dimiringkan paksa (_slanted_).
@@ -656,7 +659,7 @@ Huruf bawaan yang dipilih pada banyak versi Microsoft Word terdahulu.
 
 Huruf _monospace_ digunakan untuk menulis kode pemrograman (_source code_), _syntax_, alamat URL/_website_, nama _file_, direktori _folder_, atau perintah terminal. Lebar hurufnya berukuran sama sehingga sangat membantu agar kode atau teks yang "penting" mudah dibaca.
 
-### _Courier New_ --- `courier-new`
+### _Courier New_ --- `courier-new` <img alt="Tersedia di Win 7" src="https://img.shields.io/badge/Tersedia%20di-Windows%207-%2399B4D1?style=flat-square">
 
 <details>
 <summary><b>Cara Pakai:</b> <code>monofont=courier-new</code></summary>
@@ -674,7 +677,7 @@ Huruf _monospace_ digunakan untuk menulis kode pemrograman (_source code_), _syn
 
 </details>
 
-### _Consolas_ --- `consolas`
+### _Consolas_ --- `consolas` <img alt="Tersedia di Win 7" src="https://img.shields.io/badge/Tersedia%20di-Windows%207-%2399B4D1?style=flat-square">
 
 <details>
 <summary><b>Cara Pakai:</b> <code>monofont=consolas</code></summary>
@@ -692,7 +695,10 @@ Huruf _monospace_ digunakan untuk menulis kode pemrograman (_source code_), _syn
 
 </details>
 
-### _Cascadia Mono_ --- `cascadia`
+### _Cascadia Mono_ --- `cascadia` <img alt="Tersedia di Win 11" src="https://img.shields.io/badge/Tersedia%20di-Windows%2011-%230078D4?style=flat-square">
+
+> [!TIP]
+> Huruf Cascadia Code dan Cascadia Mono juga tersedia sepaket dengan Windows Terminal. Anda dapat memperoleh Cascadia Mono di Windows 10 dengan menginstal Windows Terminal.
 
 <details>
 <summary><b>Cara Pakai:</b> <code>monofont=cascadia</code></summary>
@@ -710,7 +716,7 @@ Huruf _monospace_ digunakan untuk menulis kode pemrograman (_source code_), _syn
 
 </details>
 
-### _Fira Mono_ --- `fira`
+### _Fira Mono_ --- `fira` <img alt="Tersedia di Distribusi LaTeX" src="https://img.shields.io/badge/Tersedia%20di-Dist.%20LaTeX-orange?style=flat-square">
 
 <details>
 <summary><b>Cara Pakai:</b> <code>monofont=fira</code></summary>
@@ -732,6 +738,22 @@ Huruf _monospace_ digunakan untuk menulis kode pemrograman (_source code_), _syn
 
 > [!IMPORTANT]
 > Jika memakai `lualatex`, JetBrains Mono harus diinstal sendiri di komputer.
+>
+> <details>
+> <summary>Panduan pemasangan ke komputer</summary>
+>
+> 1. Kunjungi https://www.jetbrains.com/lp/mono/ atau langsung saja klik [Download JetBrains Mono](https://download.jetbrains.com/fonts/JetBrainsMono-2.304.zip).
+> 2. Buka _archive_ JetBrains Mono yang sudah di-_download_.
+> 3. Ekstrak semua isinya ke tempat sementara (bebas).
+> 4. Instal
+>    - Windows: Pilih semua, klik dua kali atau tekan `ENTER` hingga _font installer_ muncul, klik <img height="16" src="https://github.com/user-attachments/assets/f0aa705c-ee2a-4cb3-88a0-280a86e4537d" /> **_Install_**.
+>    - Mac: Pilih semua, klik kanan, lalu pilih **_Install_** dari _context menu_.
+>    - Linux:
+>      ```bash
+>      sudo mkdir /usr/share/fonts/JetBrains
+>      sudo mv /TEMPAT/EKSTRAK/SEMENTARA /usr/share/fonts/JetBrains
+>      ```
+> </details>
 
 <details>
 <summary><b>Cara Pakai:</b> <code>monofont=jetbrains</code></summary>
@@ -749,7 +771,7 @@ Huruf _monospace_ digunakan untuk menulis kode pemrograman (_source code_), _syn
 
 </details>
 
-### _Latin Modern Mono_ --- `monofont` _Tidak Digunakan_
+### _Latin Modern Mono_ --- `monofont` _Tidak Digunakan_ <img alt="Tersedia di Distribusi LaTeX" src="https://img.shields.io/badge/Tersedia%20di-Dist.%20LaTeX-orange?style=flat-square">
 
 **Contoh Penyetelan**
 
