@@ -52,7 +52,7 @@ Hasilnya akan sama saja.
 <source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
 <img align="center" height="64pt" src="https://github.com/user-attachments/assets/c64ff792-0b25-40e0-bd22-fb418434a8ca" />
 </picture>
-Penyetelan Dasar
+Penyetelan Struktur Tulisan
 <picture>
 <source srcset="https://github.com/user-attachments/assets/2e77e475-90ff-45a9-88fd-93459bd456b6" media="(prefers-color-scheme: dark)" />
 <img align="center" height="64pt" src="https://github.com/user-attachments/assets/eda1c879-88f4-45e0-946a-7a2945e102ff" />
@@ -274,6 +274,60 @@ Ukuran huruf maksimal _heading_ akan dibatasi menjadi hanya sekitar 14 pt. `secc
 </details>
 
 
+
+## Struktur dengan Huruf _Sans Serif_ --- `sansstructure`
+
+Judul _heading_, keterangan (pada gambar, tabel, dan kode), dan catatan tambahan tabel akan menggunakan huruf _sans serif_. Anda dapat menggunakan `sansstructure` supaya bagian yang sudah disebut tadi tidak bercampur dengan narasi.
+
+> [!TIP]
+> Huruf _sans serif_ yang ditunjukkan ini adalah Latin Modern Sans. Anda dapat menggantinya sesuai selera dengan membaca panduan bagian [Pilihan Huruf _Sans Serif_](#pilihan-huruf-sans-serif-----sansfont).
+
+<details>
+<summary><b>Tanpa <code>sansstructure</code></b></summary>
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[mainfont=times, seccaps]{artikelmakalah}
+%              ^~~~~~~~~~~~~~~~~~~~~~^
+%              Tidak ada sansstructure
+```
+
+<p align="center">
+<img alt="Sans Structure Disabled" src="https://github.com/user-attachments/assets/82a0c124-f3dc-4eac-9e12-f53ea497accb" />
+</p>
+
+</details>
+
+<details>
+<summary><b>Dengan <code>sansstructure</code></b></summary>
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[sansstructure, mainfont=times, seccaps]{artikelmakalah}
+%              ^~~~~~~~~~~~^
+```
+
+<p align="center">
+<img alt="Sans Structure Enabled" src="https://github.com/user-attachments/assets/eeb5ffcd-8314-4b1e-ac1e-2e9abd32daa8" />
+</p>
+
+</details>
+
+
+
+<h1 align="center">
+<picture>
+<source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/c64ff792-0b25-40e0-bd22-fb418434a8ca" />
+</picture>
+Penyetelan <i>Font/Typeface</i>
+<picture>
+<source srcset="https://github.com/user-attachments/assets/2e77e475-90ff-45a9-88fd-93459bd456b6" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eda1c879-88f4-45e0-946a-7a2945e102ff" />
+</picture>
+</h1>
 
 ## Pilihan Huruf Utama (Roman) --- `mainfont`
 
@@ -552,7 +606,24 @@ Huruf _sans serif_ biasanya digunakan untuk _heading_, judul, langkah-langkah, a
 Huruf bawaan yang dipilih pada Microsoft Office versi terbaru.
 
 > [!NOTE]
-> Huruf Aptos
+> Aptos hanya tersedia dalam Microsoft Office _Cloud_. Jika memakai `lualatex`, Aptos harus diinstal sendiri di komputer.
+>
+> <details>
+> <summary>Panduan pemasangan ke komputer</summary>
+>
+> 1. Kunjungi https://www.microsoft.com/en-us/download/details.aspx?id=106087 atau langsung saja klik [Download Aptos](https://download.microsoft.com/download/8/6/0/860a94fa-7feb-44ef-ac79-c072d9113d69/Microsoft%20Aptos%20Fonts.zip).
+> 2. Buka _archive_ Aptos yang sudah di-_download_.
+> 3. Ekstrak semua isinya ke tempat sementara (bebas).
+> 4. Instal
+>    - Windows: Pilih semua, klik dua kali atau tekan `ENTER` hingga _font installer_ muncul, klik <img height="16" src="https://github.com/user-attachments/assets/f0aa705c-ee2a-4cb3-88a0-280a86e4537d" /> **_Install_**.
+>    - Mac: Pilih semua, klik kanan, lalu pilih **_Install_** dari _context menu_.
+>    - Linux:
+>      ```bash
+>      sudo mkdir /usr/share/fonts/Windows
+>      sudo mv /TEMPAT/EKSTRAK/SEMENTARA /usr/share/fonts/Windows
+>      fc-cache -f -v
+>      ```
+> </details>
 
 <details>
 <summary><b>Cara Pakai:</b> <code>sansfont=aptos</code></summary>
@@ -752,6 +823,7 @@ Huruf _monospace_ digunakan untuk menulis kode pemrograman (_source code_), _syn
 >      ```bash
 >      sudo mkdir /usr/share/fonts/JetBrains
 >      sudo mv /TEMPAT/EKSTRAK/SEMENTARA /usr/share/fonts/JetBrains
+>      fc-cache -f -v
 >      ```
 > </details>
 
@@ -784,3 +856,111 @@ Huruf _monospace_ digunakan untuk menulis kode pemrograman (_source code_), _syn
 <p align="center">
 <img alt="Font Latin Modern Mono" src="https://github.com/user-attachments/assets/def2cc3a-bb5d-473c-8dcb-e46b12b29578" />
 </p>
+
+
+
+<h1 align="center">
+<picture>
+<source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/c64ff792-0b25-40e0-bd22-fb418434a8ca" />
+</picture>
+Penyetelan Tipografi
+<picture>
+<source srcset="https://github.com/user-attachments/assets/2e77e475-90ff-45a9-88fd-93459bd456b6" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eda1c879-88f4-45e0-946a-7a2945e102ff" />
+</picture>
+</h1>
+
+## Jarak _Indent_ --- `indent`
+
+Jarak menjorok baris pertama paragraf dapat diatur dengan menggunakan `indent`. Dengan mengatur jarak _indent_ paragraf, maka Anda juga ikut mengatur jarak spasi nomor _heading_ dengan judul _heading_ untuk jenis _Alphanumeric_.
+
+> **Nilai Bawaan**
+>
+> Jika `indent` tidak disetel, ukurannya menggunakan 1,25 cm (`1.25cm`).
+
+**Cara Pakai**
+
+Diisi dengan satuan ukuran seperti:
+- `em`: Lebar huruf "M" atau lebar satu huruf.
+- `cm`: Centimeter
+- `in`: Inci
+- `pt`: _Point_
+
+```latex
+indent=1.27cm
+```
+```latex
+indent=0.5in
+```
+```latex
+indent=5em
+```
+```latex
+indent=50pt
+```
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[indent=1cm]{artikelmakalah}
+```
+
+> [!TIP]
+> Ukuran _indent_ yang umum dipakai biasanya seperti ini:
+> - `0.5in` atau `1.27cm` seperti standar APA _Style_ dan karya tulis pada umumnya.
+> - `1cm` seperti format jurnal ilmiah, makalah, atau panduan penulisan spesifik dari institusi tertentu.
+> - `0.6cm`-`0.8cm` bila ingin membuat paragrafnya terlihat lebih padat.
+
+
+
+## _Link URL_ dengan Huruf Roman --- `urlroman`
+
+_Link_ atau URL pada LaTeX biasanya menggunakan huruf _monospace_ supaya teksnya mudah diketik kembali saat dilihat dari media tercetak.
+
+`urlroman` digunakan untuk memaksa _link_ atau URL menggunakan huruf utama.
+
+> [!TIP]
+> Ada baiknya _link_/URL tetap ditampilkan dengan huruf _monospace_ agar memudahkan orang membaca teks dari kertas atau layar untuk diketikkan kembali. Huruf _monospace_ juga disarankan untuk menulis alamat _email_.
+>
+> _Masih belum yakin?_ Coba lihatlah perbandingan ini manakah teks yang paling ramah untuk diteliti, dari huruf besar, huruf kecil, angka, dan tanda baca.
+>
+> | Teks Normal | Teks _Monospace_ |
+> |:------------|:-----------------|
+> | https://mainnyahebat.l1l1nterang.net | `https://mainnyahebat.l1l1nterang.net` |
+> | yoeruSandaru0OlI1_76-9C@emailpribadi.co | `yoeruSandaru0OlI1_76-9C@emailpribadi.co` |
+
+<details>
+<summary><b>Tanpa <code>urlroman</code></b></summary>
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[seccaps, mainfont=times]{artikelmakalah}
+%              ^~~~~~~~~~~~~~~~~~~~~~~^
+%              Tidak ada urlroman
+```
+
+<p align="center">
+<img alt="URL Roman Disabled" src="https://github.com/user-attachments/assets/4e3bb860-09b5-49d1-ade1-5b067baa789a" />
+</p>
+</details>
+
+<details>
+<summary><b>Dengan <code>urlroman</code></b></summary>
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[urlroman, seccaps, mainfont=times]{artikelmakalah}
+%              ^~~~~~~^
+```
+
+<p align="center">
+<img alt="URL Roman Enabled" src="https://github.com/user-attachments/assets/3e88c032-1987-44ef-94c6-8e608d664cd1" />
+</p>
+</details>
+
+
+
+## _Microtype_ --- `microtype`
