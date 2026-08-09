@@ -317,6 +317,65 @@ Judul _heading_, keterangan (pada gambar, tabel, dan kode), dan catatan tambahan
 
 
 
+## Label Daftar Sisipan --- `showlabelname`
+
+Daftar Gambar, Tabel, dan Kode dalam bawaan LaTeX hanya menggunakan nomor sisipannya saja.
+
+```
+1.1   Skema Fenomena Dilemma Zone di Persimpangan Jalan . . . . . . . . .  4
+1.2   Kerangka Teori Planned Behavior (TPB) dalam Perilaku Berkendara . .  7
+
+2.1   Proses Kognitif Pengambilan Keputusan Manusia Menurut Teori 
+      Berpikir Sistem 1 dan Sistem 2  . . . . . . . . . . . . . . . . . . 10
+2.2   Kerangka Berpikir Analisis Psikologi Pengendara Sepeda Motor  . . . 17
+
+3.1   Denah Lokasi Pengamatan Persimpangan Jalan Jebol Raya . . . . . . . 26
+3.2   Tata Letak Kamera Tersembunyi (Hidden Camera) untuk Perekaman
+      Perilaku  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31
+3.3   Diagram Alur (Flowchart) Tahapan Penelitian . . . . . . . . . . . . 33
+
+4.1   Komposisi Demografi Responden Berdasarkan Usia dan Pengalaman 
+      Berkendara  . . . . . . . . . . . . . . . . . . . . . . . . . . . . 40
+4.2   Ekspresi Mikro dan Gestur Tubuh Pengendara Saat Lampu Berubah Merah 44
+4.3   Grafik Tingkat Kecemasan (Anxiety) Pengendara Berdasarkan Durasi 
+      Lampu Merah . . . . . . . . . . . . . . . . . . . . . . . . . . . . 47
+
+5.1   Prototipe Desain Rekayasa Lampu Lalu Lintas dengan Penghitung Waktu 
+      Mundur  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 52
+```
+
+`showlabelname` dapat digunakan untuk memunculkan label "Gambar", "Tabel", "Kode", dan "Lampiran" (jika memakai Daftar Lampiran) dari daftarnya masing-masing.
+
+```
+Gambar 1.1   Skema Fenomena Dilemma Zone di Persimpangan Jalan . . . . . . . . .  4
+Gambar 1.2   Kerangka Teori Planned Behavior (TPB) dalam Perilaku Berkendara . .  7
+
+Gambar 2.1   Proses Kognitif Pengambilan Keputusan Manusia Menurut Teori 
+             Berpikir Sistem 1 dan Sistem 2  . . . . . . . . . . . . . . . . . . 10
+Gambar 2.2   Kerangka Berpikir Analisis Psikologi Pengendara Sepeda Motor  . . . 17
+
+Gambar 3.1   Denah Lokasi Pengamatan Persimpangan Jalan Jebol Raya . . . . . . . 26
+Gambar 3.2   Tata Letak Kamera Tersembunyi (Hidden Camera) untuk Perekaman
+             Perilaku  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31
+Gambar 3.3   Diagram Alur (Flowchart) Tahapan Penelitian . . . . . . . . . . . . 33
+
+Gambar 4.1   Komposisi Demografi Responden Berdasarkan Usia dan Pengalaman 
+             Berkendara  . . . . . . . . . . . . . . . . . . . . . . . . . . . . 40
+Gambar 4.2   Ekspresi Mikro dan Gestur Tubuh Pengendara Saat Lampu Berubah Merah 44
+Gambar 4.3   Grafik Tingkat Kecemasan (Anxiety) Pengendara Berdasarkan Durasi 
+             Lampu Merah . . . . . . . . . . . . . . . . . . . . . . . . . . . . 47
+
+Gambar 5.1   Prototipe Desain Rekayasa Lampu Lalu Lintas dengan Penghitung Waktu 
+             Mundur  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 52
+```
+
+> [!TIP]
+> Label sebaiknya tidak perlu dimunculkan dalam Daftar Gambar, Tabel, Kode, atau Lampiran. Bila halaman sudah tertulis "Daftar Gambar", isi di dalamnya sudah pasti berhubungan dengan gambar sehingga nomor sisipan seperti 2.1 tanpa tambahan tulisan "Gambar" sudah jelas maksudnya.
+>
+> Abaikan saran ini jika bertentangan dengan gaya selingkung atau arahan pembimbing.
+
+
+
 <h1 align="center">
 <picture>
 <source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
@@ -725,7 +784,6 @@ Huruf bawaan yang dipilih pada banyak versi Microsoft Office terdahulu.
 > |:--------------------|:---------------------------|
 > | Courier New         | Courier                    |
 > | Consolas            | Inconsolata                |
-> | Cascadia Mono       | Fira Mono                  |
 > | JetBrains Mono      | Bera Mono                  |
 
 Huruf _monospace_ digunakan untuk menulis kode pemrograman (_source code_), _syntax_, alamat URL/_website_, nama _file_, direktori _folder_, atau perintah terminal. Lebar hurufnya berukuran sama sehingga sangat membantu agar kode atau teks yang "penting" mudah dibaca.
@@ -964,3 +1022,216 @@ _Link_ atau URL pada LaTeX biasanya menggunakan huruf _monospace_ supaya teksnya
 
 
 ## _Microtype_ --- `microtype`
+
+_Microtype_ berhubungan dengan mikrotipografi (atau tipografi detail) untuk mengoptimalkan spasi antar-huruf, tanda baca, dan baris agar pas. Pas yang dimaksud di antaranya:
+- Kata-kata yang menjadi muat lebih banyak dalam paragraf atau baris sehingga tidak keseringan dipenggal
+- Pinggiran kanan paragraf yang dibuat lebih merata dengan menggeser tanda baca agak keluar dari margin
+
+Anda dapat melihat gambaran _microtype_ di bawah ini. Sebelah kiri tidak menggunakan _microtype_ dan sebelah kanan menggunakan _microtype_.
+
+<p align="center">
+<img alt="Microtype Comparison" src="https://github.com/user-attachments/assets/5fa54bc7-95ff-465f-9d94-836dd7e7d55c" />
+</p>
+
+<p align="center">Sumber: <a href="https://setyourtext.com/en/blog/microtypography">Set your Text</a></p>
+
+> [!CAUTION]
+> - Karena _microtype_ mengoptimalkan spasi kata untuk mencegah ruang kosong berlebih, panjang dokumen Anda bisa menyusut. Hal ini perlu diwaspadai jika Anda mengejar batas minimal halaman pengerjaan tugas, makalah, atau skripsi.
+> - Waktu kompilasi bisa lebih lama, kurang cocok digunakan saat Anda masih mengerjakan dokumen. Gunakanlah _microtype_ saat dokumen Anda sudah selesai (_final_) dan siap diserahkan.
+
+
+
+<h1 align="center">
+<picture>
+<source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/c64ff792-0b25-40e0-bd22-fb418434a8ca" />
+</picture>
+Penyetelan Lampiran
+<picture>
+<source srcset="https://github.com/user-attachments/assets/2e77e475-90ff-45a9-88fd-93459bd456b6" media="(prefers-color-scheme: dark)" />
+<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eda1c879-88f4-45e0-946a-7a2945e102ff" />
+</picture>
+</h1>
+
+## Daftar Lampiran --- `listappendix`
+
+Halaman lampiran biasanya tampil di Daftar Isi pada posisi paling akhir. Setiap lampiran dimasukkan sebagai bab tersendiri dengan nama bab Lampiran A, Lampiran B, dan seterusnya; namun ada pula yang harus dimasukkan menjadi subbab dan babnya diberi nama yang pas untuk mewakili semua subbab di bawahnya. Tergantung pada aturan kampus.
+
+```
+...
+BAB IV   HASIL DAN PEMBAHASAN
+   A   Hasil . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 26
+   B   Pembahasan  . . . . . . . . . . . . . . . . . . . . . . . . . . . 31
+BAB V   PENUTUP                                                          44
+   A   Kesimpulan  . . . . . . . . . . . . . . . . . . . . . . . . . . . 44
+   B   Saran dan Rekomendasi . . . . . . . . . . . . . . . . . . . . . . 44
+DAFTAR PUSTAKA                                                           46
+LAMPIRAN A   INSTRUMEN PENELITIAN                                        47
+LAMPIRAN B   DATA DAN HASIL TABULASI                                     49
+LAMPIRAN C   HASIL ANALISIS STATISTIK                                    54
+LAMPIRAN D   DOKUMENTASI DAN PERIZINAN                                   58
+```
+
+Pedoman penyusunan skripsi Universitas Terbuka menggunakan Daftar Lampiran yang ditempatkan sebelum menyentuh Bab 1. Semua lampiran didaftarkan dalam Daftar Lampiran dan disingkirkan dari Daftar Isi. Anda dapat menggunakan `listappendix` untuk menggunakan Daftar Lampiran mengikuti pedoman ini.
+
+```
+                              DAFTAR LAMPIRAN
+
+A   Instrumen Penelitian . . . . . . . . . . . . . . . . . . . . . . . . 47
+B   Data dan Hasil Tabulasi  . . . . . . . . . . . . . . . . . . . . . . 49
+C   Hasil Analisis Statistik . . . . . . . . . . . . . . . . . . . . . . 54
+D   Dokumentasi dan Perizinan  . . . . . . . . . . . . . . . . . . . . . 58
+```
+
+Jika menggunakan `showlabelname`, Daftar Lampirannya berisi seperti ini:
+
+```
+                              DAFTAR LAMPIRAN
+
+Lampiran A   Instrumen Penelitian  . . . . . . . . . . . . . . . . . . . 47
+Lampiran B   Data dan Hasil Tabulasi . . . . . . . . . . . . . . . . . . 49
+Lampiran C   Hasil Analisis Statistik  . . . . . . . . . . . . . . . . . 54
+Lampiran D   Dokumentasi dan Perizinan . . . . . . . . . . . . . . . . . 58
+```
+
+
+
+## Judul Lampiran Dua Baris --- `appnewline`
+
+Judul lampiran pada _template_ bawaan menggunakan format sebaris yang dipisah dengan titik dua. Jika kurang suka, Anda dapat menggunakan `appnewline` untuk membuat nama bab lampiran menjadi dua baris seperti format bab yang sudah ada.
+
+<details>
+<summary><b>Tanpa <code>appnewline</code></b></summary>
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[seccaps, mainfont=times]{artikelmakalah}
+%              ^~~~~~~~~~~~~~~~~~~~~~^
+%              Tidak ada appnewline
+```
+
+<p align="center">
+<img alt="Appendix Newline Disabled" src="https://github.com/user-attachments/assets/4059e970-c731-457e-8ade-ad079bd378ea" />
+</p>
+</details>
+
+
+<details>
+<summary><b>Dengan <code>appnewline</code></b></summary>
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[appnewline, seccaps, mainfont=times]{artikelmakalah}
+%              ^~~~~~~~~^
+```
+
+<p align="center">
+<img alt="Appendix Newline Enabled" src="https://github.com/user-attachments/assets/ba197d5a-1b8d-425c-ab5f-538dab9eda13" />
+</p>
+</details>
+
+
+
+## Urutan Lampiran dengan Nomor Arab --- `appnumarabic`
+
+Urutan lampiran bawaan LaTeX menggunakan huruf (ABCDE). `appnumarabic` dapat digunakan untuk mengubah agar urutan lampiran menggunakan angka (12345), seperti contoh tesis atau skripsi terdahulu yang tersimpan dalam repositori Universitas Terbuka.
+
+<details>
+<summary><b>Tanpa <code>appnumarabic</code></b></summary>
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[showlabelname, seccaps, mainfont=times]{artikelmakalah}
+%              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+%              Tidak ada appnumarabic
+```
+
+<p align="center">
+<img alt="Appendix Number Alphabet" src="https://github.com/user-attachments/assets/4059e970-c731-457e-8ade-ad079bd378ea" />
+</p>
+
+```
+                              DAFTAR LAMPIRAN
+
+Lampiran A   Instrumen Penelitian  . . . . . . . . . . . . . . . . . . . 47
+Lampiran B   Data dan Hasil Tabulasi . . . . . . . . . . . . . . . . . . 49
+Lampiran C   Hasil Analisis Statistik  . . . . . . . . . . . . . . . . . 54
+Lampiran D   Dokumentasi dan Perizinan . . . . . . . . . . . . . . . . . 58
+```
+</details>
+
+
+<details>
+<summary><b>Dengan <code>appnumarabic</code></b></summary>
+
+**Contoh Penyetelan**
+
+```latex
+\documentclass[appnumarabic, showlabelname, seccaps, mainfont=times]{artikelmakalah}
+%              ^~~~~~~~~~~^
+```
+
+<p align="center">
+<img alt="Appendix Number Arabic" src="https://github.com/user-attachments/assets/613c471c-9b97-4175-a7ff-5b52ff4f6b80" />
+</p>
+
+```
+                              DAFTAR LAMPIRAN
+
+Lampiran 1   Instrumen Penelitian  . . . . . . . . . . . . . . . . . . . 47
+Lampiran 2   Data dan Hasil Tabulasi . . . . . . . . . . . . . . . . . . 49
+Lampiran 3   Hasil Analisis Statistik  . . . . . . . . . . . . . . . . . 54
+Lampiran 4   Dokumentasi dan Perizinan . . . . . . . . . . . . . . . . . 58
+```
+</details>
+
+
+
+## Format Nomor Halaman Lampiran --- `apppagenum`
+
+### _Nomor Arab Berlanjut_ --- `arabic` _atau_ `apppagenum` _Tidak Digunakan_
+
+Hanya format nomor halaman biasa. Misalnya Daftar Pustaka berada di halaman 46, maka Lampiran A atau Lampiran 1 bernomor halaman 47.
+
+```
+Lampiran 1   Instrumen Penelitian  . . . . . . . . . . . . . . . . . . . 47
+Lampiran 2   Data dan Hasil Tabulasi . . . . . . . . . . . . . . . . . . 49
+Lampiran 3   Hasil Analisis Statistik  . . . . . . . . . . . . . . . . . 54
+Lampiran 4   Dokumentasi dan Perizinan . . . . . . . . . . . . . . . . . 58
+```
+
+### _Nomor Arab Ulang dari Satu_ --- `arabicone`
+
+Nomor kembali diulang dari 1. Misalnya Daftar Pustaka berada di halaman 46, maka nomor halaman Lampiran A atau Lampiran 1 diulang dari 1.
+
+```
+Lampiran 1   Instrumen Penelitian  . . . . . . . . . . . . . . . . . . .  1
+Lampiran 2   Data dan Hasil Tabulasi . . . . . . . . . . . . . . . . . .  3
+Lampiran 3   Hasil Analisis Statistik  . . . . . . . . . . . . . . . . .  8
+Lampiran 4   Dokumentasi dan Perizinan . . . . . . . . . . . . . . . . . 12
+```
+
+### _Romawi Kecil_ --- `roman`
+
+Nomor halaman lampiran menggunakan romawi kecil seperti halaman depan (_front matter_). Dapat digunakan jika lampiran dianggap sebagai _back matter_. Misalnya Daftar Pustaka berada di halaman 46, maka nomor halaman Lampiran A atau Lampiran 1 adalah i.
+
+```
+Lampiran 1   Instrumen Penelitian  . . . . . . . . . . . . . . . . . . .  i
+Lampiran 2   Data dan Hasil Tabulasi . . . . . . . . . . . . . . . . .  iii
+Lampiran 3   Hasil Analisis Statistik  . . . . . . . . . . . . . . . . viii
+Lampiran 4   Dokumentasi dan Perizinan . . . . . . . . . . . . . . . .  xii
+```
+
+### _Gabungan Nomor Lampiran dan Halaman_ --- `gabungan`
+
+Nomor halaman lampiran dibuat dengan menggabungkan nomor lampiran (Lampiran ABCD atau 1234) dengan jumlah halaman yang digunakan dari lampiran tersebut. Misalnya Lampiran A berjumlah 3 halaman, maka nomor halamannya adalah A-1, A-2, dan A-3. Saat berlanjut ke Lampiran B, nomornya menjadi B-1.
+
+```
+Lampiran 1   Instrumen Penelitian  . . . . . . . . . . . . . . . . . .  A-1
+Lampiran 2   Data dan Hasil Tabulasi . . . . . . . . . . . . . . . . .  B-1
+Lampiran 3   Hasil Analisis Statistik  . . . . . . . . . . . . . . . .  C-1
+Lampiran 4   Dokumentasi dan Perizinan . . . . . . . . . . . . . . . .  D-1
+```
