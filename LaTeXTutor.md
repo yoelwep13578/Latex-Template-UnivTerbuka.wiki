@@ -27,3 +27,17 @@ Tantangan 2
     \item Lebar Subinterval yang membagi domain secara merata: \(\displaystyle \Delta x = \frac{b-a}{n}\)
 \end{enumerate}
 ```
+
+### _Teks Matematika Display_
+
+```latex
+Dalam kalkulus integral, salah satu masalah mendasar adalah menghitung luas daerah yang dibatasi oleh fungsi kontinu, sumbu \(x\), serta dua garis vertikal. Misalkan kita memiliki sebuah fungsi linear sederhana, yaitu \(f(x) = 2x\). Kita ingin mencari luas daerah di bawah kurva tersebut pada interval dari \(x = 0\) hingga \(x = 3\).
+
+Secara geometris, daerah ini membentuk sebuah segitiga siku-siku. Namun, untuk membuktikannya secara analitis, kita dapat menggunakan integral tentu. Definisi umum dari integral tentu untuk mencari luas daerah \(A\) adalah sebagai berikut:
+\begin{equation}
+    A = \int_{a}^{b} f(x)\, \mathrm{d}x \label{eq:integral}
+\end{equation}
+
+Dari \eqref{eq:integral}, dengan memasukkan fungsi \(f(x) = 2x\) dan batas interval \(a = 0\) serta \(b = 3\) ke dalam rumus di atas, kita mendapatkan bentuk integral spesifik untuk masalah ini:
+\[A = \int_{0}^{3} 2x\, \mathrm{d}x\]
+```
