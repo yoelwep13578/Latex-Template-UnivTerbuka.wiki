@@ -41,3 +41,20 @@ Secara geometris, daerah ini membentuk sebuah segitiga siku-siku. Namun, untuk m
 Dari \eqref{eq:integral}, dengan memasukkan fungsi \(f(x) = 2x\) dan batas interval \(a = 0\) serta \(b = 3\) ke dalam rumus di atas, kita mendapatkan bentuk integral spesifik untuk masalah ini:
 \[A = \int_{0}^{3} 2x\, \mathrm{d}x\]
 ```
+
+### _Teks Matematika Aligned_
+
+```latex
+Persamaan kuadrat \(x^2 - 6x + 5 = 0\) dapat diselesaikan dengan cara melengkapkan kuadrat sempurna.
+\begin{align}
+    x^2 - 6x + 5 &= 0 \nonumber \\
+        x^2 - 6x &= -5 \label{eq:pindah-konstanta} \\
+    x^2 - 6x + 9 &= -5 + 9 \label{eq:bentuk-kuadrat-sempurna} \\
+       (x - 3)^2 &= 4 \nonumber \\
+           x - 3 &= \pm \sqrt{4} \nonumber \\
+               x &= 3 \pm 2 \nonumber
+\end{align}
+
+Konstanta dipindah ke ruas kanan seperti yang terlihat pada \eqref{eq:pindah-konstanta}. Berikutnya kedua ruas dijumlahkan dengan \(\left(\frac{-6}{2}\right)^2 = 9\) untuk membentuk kuadrat sempurna di ruas kiri. Ruas kiri diubah menjadi bentuk kuadrat sempurna \((x - 3)^2\) sehingga menghasilkan \eqref{eq:bentuk-kuadrat-sempurna}. Setelahnya, akar kuadrat pada kedua ruas ditarik untuk mendapatkan nilai \(x\). Karena hasilnya plus minus, maka nilai \(x\)-nya adalah \(x_1 = 5,\; x_2 = 1\).
+```
+
