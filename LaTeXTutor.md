@@ -58,3 +58,13 @@ Persamaan kuadrat \(x^2 - 6x + 5 = 0\) dapat diselesaikan dengan cara melengkapk
 Konstanta dipindah ke ruas kanan seperti yang terlihat pada \eqref{eq:pindah-konstanta}. Berikutnya kedua ruas dijumlahkan dengan \(\left(\frac{-6}{2}\right)^2 = 9\) untuk membentuk kuadrat sempurna di ruas kiri. Ruas kiri diubah menjadi bentuk kuadrat sempurna \((x - 3)^2\) sehingga menghasilkan \eqref{eq:bentuk-kuadrat-sempurna}. Setelahnya, akar kuadrat pada kedua ruas ditarik untuk mendapatkan nilai \(x\). Karena hasilnya plus minus, maka nilai \(x\)-nya adalah \(x_1 = 5,\; x_2 = 1\).
 ```
 
+
+## Media Pendukung
+
+### _Gambar_
+
+#### Sebaris dengan Teks (_Inline_)
+
+```latex
+Cara untuk mengubah foto profil Anda adalah diawali dengan membuka setelan, biasanya memencet menu hamburger \includegraphics[height=15pt, valign=m]{image/icon-menu.png} atau \textit{gear} \includegraphics[height=15pt, valign=m]{image/icon-gear.png}. Selanjutnya pilih Pengaturan Akun, lalu pencet gambar profil Anda dan akan muncul pilihan lagi. Anda bisa memilih mengambil \textit{selfie} dengan memencet kamera \includegraphics[height=15pt, valign=m]{image/icon-camera.png} atau memakai gambar yang sudah ada dengan memencet galeri \includegraphics[height=15pt, valign=m]{image/icon-images.png}.
+```
