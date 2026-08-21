@@ -68,3 +68,17 @@ Konstanta dipindah ke ruas kanan seperti yang terlihat pada \eqref{eq:pindah-kon
 ```latex
 Cara untuk mengubah foto profil Anda adalah diawali dengan membuka setelan, biasanya memencet menu hamburger \includegraphics[height=15pt, valign=m]{image/icon-menu.png} atau \textit{gear} \includegraphics[height=15pt, valign=m]{image/icon-gear.png}. Selanjutnya pilih Pengaturan Akun, lalu pencet gambar profil Anda dan akan muncul pilihan lagi. Anda bisa memilih mengambil \textit{selfie} dengan memencet kamera \includegraphics[height=15pt, valign=m]{image/icon-camera.png} atau memakai gambar yang sudah ada dengan memencet galeri \includegraphics[height=15pt, valign=m]{image/icon-images.png}.
 ```
+
+#### Tanpa Keterangan
+
+```latex
+Proses menangkap suara dari sebuah \textit{amplifier} gitar elektrik tidak bisa dilakukan secara sembarangan. Suara yang keluar dari \textit{speaker} kabinet memiliki karakter unik pada tiap titiknya. Oleh karena itu, pemahaman tentang teknik penempatan mikrofon atau \textit{miking} menjadi kunci utama untuk mendapatkan hasil rekaman yang jernih, berkarakter, dan sesuai dengan kebutuhan aransemen lagu.
+
+\noindent\includegraphics[width=0.7\linewidth, center]{image/amp-miking}
+
+Siapkan peralatan mikrofon yang dinamis seperti yang banyak dipakai industri musik karena bisa merekam tekanan suara tinggi dari \textit{amplifier}. Letakkan mikrofon tepat pada bagian tengah kerucut dari \textit{speaker} dengan jarak 2 cm hingga 5 cm, lalu nanti tinggal diatur-atur saja posisinya sesuai karakter suara yang diinginkan. Pilihannya adalah posisi horizontal dan jarak seperti berikut.
+
+Letakkan di posisi tengah \textit{speaker} untuk memperoleh suara yang tajam dan frekuensi \textit{mid} yang kuat. Kalau kurang suka dengan suara yang ``menonjol,'' mikrofon bisa digeser agak ke pinggir dari titik tengah \textit{speaker} untuk meredam ketajaman suaranya. Atur posisi antara tengah \textit{speaker} hingga pinggir \textit{speaker} sampai karakter suaranya dirasa pas.
+
+Jarak mikrofon bisa memengaruhi karakter suara juga. Dekatkan mikrofon ke \textit{speaker} untuk memperoleh suara yang apa adanya dari \textit{amplifier}, kira-kira setara dengan suara yang didengar dengan mendekatkan kuping ke \textit{speaker}. Jauhkan mikrofon dari \textit{speaker} untuk membiarkan resonansi ruangan dan memperoleh suara gema tambahan dari ruangan Anda, kira-kira seperti suara yang Anda dengar dari agak jauh saat bermain.
+```
