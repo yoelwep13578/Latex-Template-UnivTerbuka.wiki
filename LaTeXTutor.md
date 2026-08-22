@@ -82,3 +82,39 @@ Letakkan di posisi tengah \textit{speaker} untuk memperoleh suara yang tajam dan
 
 Jarak mikrofon bisa memengaruhi karakter suara juga. Dekatkan mikrofon ke \textit{speaker} untuk memperoleh suara yang apa adanya dari \textit{amplifier}, kira-kira setara dengan suara yang didengar dengan mendekatkan kuping ke \textit{speaker}. Jauhkan mikrofon dari \textit{speaker} untuk membiarkan resonansi ruangan dan memperoleh suara gema tambahan dari ruangan Anda, kira-kira seperti suara yang Anda dengar dari agak jauh saat bermain.
 ```
+
+#### Dengan Keterangan
+
+```latex
+Proses menangkap suara dari sebuah \textit{amplifier} gitar elektrik tidak bisa dilakukan secara sembarangan. Suara yang keluar dari \textit{speaker} kabinet memiliki karakter unik pada tiap titiknya. Oleh karena itu, pemahaman tentang teknik penempatan mikrofon atau \textit{miking} menjadi kunci utama untuk mendapatkan hasil rekaman yang jernih, berkarakter, dan sesuai dengan kebutuhan aransemen lagu.
+
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[width=0.7\linewidth]{image/amp-miking}
+    \caption{Teknik Todong Mikrofon (\textit{Miking}) ke \textit{Amplifier}}
+    \label{fig:amp-miking}
+    \figuresource{The Pro Audio Files}
+\end{figure}
+
+Siapkan peralatan mikrofon yang dinamis seperti yang banyak dipakai industri musik karena bisa merekam tekanan suara tinggi dari \textit{amplifier}. Sebagai permulaan, letakkan saja mikrofon tepat pada bagian tengah kerucut dari \textit{speaker} dengan jarak 2 cm hingga 5 cm seperti \autoref{fig:amp-miking}, lalu nanti tinggal diatur-atur saja posisinya sesuai karakter suara yang diinginkan. Pilihannya adalah mengatur posisi horizontal dan jarak seperti berikut.
+
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[width=0.7\linewidth]{image/posisi-horizontal-amp-miking}
+    \caption{Panduan Posisi Todong Mikrofon untuk Beragam Karakter Suara}
+    \label{fig:posisi-horizontal-amp-miking}
+    \figuresource{Richard Poitras (dengan Modifikasi)}
+\end{figure}
+
+Pengaturan posisi todong mikrofon dapat dilihat pada \autoref{fig:posisi-horizontal-amp-miking}. Letakkan di posisi tengah \textit{speaker} untuk memperoleh suara yang tajam dan frekuensi \textit{mid} yang kuat. Kalau kurang suka dengan suara yang ``menonjol,'' mikrofon bisa digeser agak ke pinggir dari titik tengah \textit{speaker} untuk meredam ketajaman suaranya. Atur posisi antara tengah \textit{speaker} hingga pinggir \textit{speaker} sampai karakter suaranya dirasa pas. Setelah beres, jarak mikrofon bisa diatur lagi untuk memperoleh ragam karakter suara gema seperti \autoref{fig:jarak-amp-miking}.
+
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[width=0.7\linewidth]{image/jarak-amp-miking}
+    \caption{Panduan Jarak Todong Mikrofon}
+    \label{fig:jarak-amp-miking}
+    \figuresource{Richard Poitras (dengan Modifikasi)}
+\end{figure}
+
+Jarak mikrofon bisa memengaruhi karakter suara juga. Dekatkan mikrofon ke \textit{speaker} untuk memperoleh suara yang apa adanya dari \textit{amplifier}, kira-kira setara dengan suara yang didengar dengan mendekatkan kuping ke \textit{speaker}. Jauhkan mikrofon dari \textit{speaker} untuk membiarkan resonansi ruangan dan memperoleh suara gema tambahan dari ruangan Anda, kira-kira seperti suara yang Anda dengar dari agak jauh saat bermain.
+```
