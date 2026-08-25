@@ -1,6 +1,5 @@
 <h1 align="center">Dasar-Dasar Penulisan Matematika</h1>
-
-<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/4211c50a-9842-47a9-b96b-e34c1578682f" />
+<img src="https://github.com/user-attachments/assets/04704d94-a80a-4015-bf9f-542bd711b25a" />
 
 ## Perintah Dasar Matematika LaTeX
 
@@ -239,7 +238,8 @@ Keterangan juga harus ditulis tegak karena bukan variabel. Cara yang paling muda
 
 
 
-# _Equation_
+<h1 align="center"><i>Equation</i></h1>
+<img src="https://github.com/user-attachments/assets/e8ffe491-ae2f-4281-ba8e-3c7cf149024e" />
 
 ## _Inline Math_
 
@@ -506,7 +506,8 @@ Turunan pertama \(f(x) = 3x^2 + 5x − 7\) dapat ditentukan dengan:
 
 
 
-# Definisi Matematika
+<h1 align="center">Definisi Matematika</h1>
+<img src="https://github.com/user-attachments/assets/9c8fcbc1-d8c8-4930-984d-cebd3e2faf92" />
 
 ## Teorema (_Theorem_) ![amsthm](https://img.shields.io/badge/amsthm-package?style=flat-square&logo=hackthebox&logoColor=white&color=mediumvioletred)
 
