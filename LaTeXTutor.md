@@ -118,3 +118,62 @@ Pengaturan posisi todong mikrofon dapat dilihat pada \autoref{fig:posisi-horizon
 
 Jarak mikrofon bisa memengaruhi karakter suara juga. Dekatkan mikrofon ke \textit{speaker} untuk memperoleh suara yang apa adanya dari \textit{amplifier}, kira-kira setara dengan suara yang didengar dengan mendekatkan kuping ke \textit{speaker}. Jauhkan mikrofon dari \textit{speaker} untuk membiarkan resonansi ruangan dan memperoleh suara gema tambahan dari ruangan Anda, kira-kira seperti suara yang Anda dengar dari agak jauh saat bermain.
 ```
+
+### _Tabel_
+
+#### Daftar Sejajar (Tabel Tanpa Garis)
+
+##### _Dengan `tabular`_
+
+```latex
+\begin{tabular}{@{}l@{\;:\;}l@{}}
+    Nama             & Williasa Nugraha \\
+    Alamat           & Pisangan, Jakarta Timur \\
+    Nomor            & 08123456789 \\
+    Status           & Jomblo \\
+    Riwayat Penyakit & Tifus \\
+\end{tabular}
+```
+
+##### _Dengan `tblr`_
+
+Tantangan 1
+
+```latex
+\begin{tblr}{
+        colspec={l c X}, 
+        colsep=0pt, 
+        column{2}={colsep=4pt}, 
+        rowsep=0pt
+    }
+    Nama             &:& Williasa Nugraha \\
+    Alamat           &:& Pisangan, Jakarta Timur \\
+    Nomor            &:& 08123456789 \\
+    Status           &:& Jomblo \\
+    Riwayat Penyakit &:& Tifus \\
+\end{tblr}
+```
+
+Tantangan 2
+
+```latex
+\[
+    \int_{a}^{b} f(x)\, \mathrm{d}x = F(b) - F(a)
+\]
+
+\noindent Dengan keterangan:
+
+\begin{tblr}{
+        colspec={l c X}, 
+        colsep=0pt, 
+        column{2}={colsep=4pt},
+        rowsep=0pt,
+        column{1}={mode=dmath}
+    }
+    a    &:& Batas awal integral \\
+    b    &:& Batas akhir integral \\
+    f(x) &:& Fungsi yang akan diintegralkan \\
+    \mathrm{d}x &:& Diferensial dari variabel \(x\) (menunjukkan integrasi terhadap \(x\)) \\
+    F(x) &:& Fungsi anti-turunan dari \(f(x)\), melalui rumus \(F'(x) = f(x)\) \\
+\end{tblr}
+```
