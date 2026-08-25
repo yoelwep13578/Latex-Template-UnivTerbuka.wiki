@@ -3,7 +3,7 @@
 
 ## Perintah Dasar Matematika LaTeX
 
-### Simbol Yunani
+### _Simbol Yunani_
 
 Simbol Yunani sering digunakan dalam rumus fisika atau statistik. Hampir semua perintahnya mengikuti nama asli simbol tersebut.
 
@@ -25,7 +25,7 @@ Simbol Yunani sering digunakan dalam rumus fisika atau statistik. Hampir semua p
 | Theta (huruf besar) | `\Theta` | ![](https://latex.codecogs.com/svg.latex?\Theta) |
 | Theta (huruf kecil) | `\theta` | ![](https://latex.codecogs.com/svg.latex?\theta) |
 
-### Operasi Matematika Dasar ![amsmath](https://img.shields.io/badge/amsmath-package?style=flat-square&logo=hackthebox&logoColor=white&color=crimson) ![xfrac](https://img.shields.io/badge/xfrac-package?style=flat-square&logo=hackthebox&logoColor=white&color=teal)
+### _Operasi Matematika Dasar_ ![amsmath](https://img.shields.io/badge/amsmath-package?style=flat-square&logo=hackthebox&logoColor=white&color=crimson) ![xfrac](https://img.shields.io/badge/xfrac-package?style=flat-square&logo=hackthebox&logoColor=white&color=teal)
 
 | Deskripsi | Perintah LaTeX | Output |
 |-----------|----------------|--------|
@@ -47,7 +47,7 @@ Simbol Yunani sering digunakan dalam rumus fisika atau statistik. Hampir semua p
 | Kurang dari atau sama dengan | `a \leq b` | ![](https://latex.codecogs.com/svg.latex?a\leq%20b) |
 | Lebih dari atau sama dengan | `a \geq b` | ![](https://latex.codecogs.com/svg.latex?a\geq%20b) |
 
-### Simbol dan Notasi Khusus ![amsmath](https://img.shields.io/badge/amsmath-package?style=flat-square&logo=hackthebox&logoColor=white&color=crimson)
+### _Simbol dan Notasi Khusus_ ![amsmath](https://img.shields.io/badge/amsmath-package?style=flat-square&logo=hackthebox&logoColor=white&color=crimson)
 
 | Deskripsi | Perintah LaTeX | Output |
 |-----------|----------------|--------|
@@ -64,7 +64,7 @@ Simbol Yunani sering digunakan dalam rumus fisika atau statistik. Hampir semua p
 | Matriks 2x2 | `\begin{pmatrix} a & b \\ c & d \end{pmatrix}` | <img alt="pmatrix" src="https://github.com/user-attachments/assets/07b65b5c-261b-472c-9485-bb44bb537819" /> |
 | Matriks dengan kurung siku | `\begin{bmatrix} a & b \\ c & d \end{bmatrix}` | <img alt="bmatrix" src="https://github.com/user-attachments/assets/f29718af-4700-4f10-8d57-76c56a8e9638" /> |
 
-### Fungsi Matematika
+### _Fungsi Matematika_
 
 | Deskripsi | Perintah LaTeX | Output |
 |-----------|----------------|--------|
@@ -78,7 +78,7 @@ Simbol Yunani sering digunakan dalam rumus fisika atau statistik. Hampir semua p
 | Nilai mutlak | `\|x\|` | ![](https://latex.codecogs.com/svg.latex?\|x\|) |
 | Faktorial | `n!` | ![](https://latex.codecogs.com/svg.latex?n!) |
 
-### Himpunan
+### _Himpunan_
 
 | Deskripsi | Perintah LaTeX | Output |
 |-----------|----------------|--------|
@@ -92,7 +92,7 @@ Simbol Yunani sering digunakan dalam rumus fisika atau statistik. Hampir semua p
 | Untuk semua | `\forall x` | ![](https://latex.codecogs.com/svg.latex?\forall%20x) |
 | Ada/terdapat | `\exists x` | ![](https://latex.codecogs.com/svg.latex?\exists%20x) |
 
-### Tanda Kurung dan _Delimiter_
+### _Tanda Kurung dan Delimiter_
 
 | Deskripsi | Perintah LaTeX | Output |
 |-----------|----------------|--------|
@@ -105,7 +105,7 @@ Simbol Yunani sering digunakan dalam rumus fisika atau statistik. Hampir semua p
 | Lantai (_floor_) | `\lfloor x \rfloor` | ![](https://latex.codecogs.com/svg.latex?\lfloor%20x\rfloor) |
 | Langit-langit (_ceiling_) | `\lceil x \rceil` | ![](https://latex.codecogs.com/svg.latex?\lceil%20x\rceil) |
 
-### Panah
+### _Panah_
 
 | Deskripsi | Perintah LaTeX | Output |
 |-----------|----------------|--------|
@@ -117,7 +117,7 @@ Simbol Yunani sering digunakan dalam rumus fisika atau statistik. Hampir semua p
 | Menyebabkan | `\implies` | ![](https://latex.codecogs.com/svg.latex?\implies) |
 | Jika dan hanya jika | `\iff` | ![](https://latex.codecogs.com/svg.latex?\iff) |
 
-### Format Teks dan Spasi ![amsmath](https://img.shields.io/badge/amsmath-package?style=flat-square&logo=hackthebox&logoColor=white&color=crimson)
+### _Format Teks dan Spasi_ ![amsmath](https://img.shields.io/badge/amsmath-package?style=flat-square&logo=hackthebox&logoColor=white&color=crimson)
 
 | Nama | Perintah LaTeX | Output |
 |------|----------------|--------|
@@ -142,7 +142,7 @@ Simbol Yunani sering digunakan dalam rumus fisika atau statistik. Hampir semua p
 
 Sesuatu yang nilainya berubah (variabel) ditulis miring, sedangkan sesuatu yang tetap (konstanta tertentu) atau teks keterangan ditulis tegak.
 
-### Variabel Ditulis Miring
+### _Variabel Ditulis Miring_
 
 Semua huruf yang mewakili variabel atau besaran yang dapat berubah harus ditulis miring. LaTeX sudah melakukan ini secara otomatis.
 
@@ -160,7 +160,7 @@ Variabel matematika dengan huruf akan terlihat seperti $a, b, c, d, e, f, g, h, 
 <img width="70%" src="https://github.com/user-attachments/assets/121dbe88-439e-4d8f-a765-64371222b481" />
 </p>
 
-### Konstanta dan Lambang yang Memiliki Nilai Tetap Ditulis Tegak
+### _Konstanta dan Lambang yang Memiliki Nilai Tetap Ditulis Tegak_
 
 Beberapa simbol matematika memiliki nilai tetap dan secara teknis bukan variabel, sehingga harus ditulis tegak. Beberapa contoh simbol yang dijadikan konstanta di antaranya:
 
@@ -182,7 +182,7 @@ Simbol | Keterangan | Perintah LaTeX Murni | Perintah dari _Template_
 > - Perintah `\mathrm`, misalnya `\mathrm{d}` untuk huruf d.
 > - Pada _template_ ini, Anda bisa memakai kumpulan perintah huruf kecil tegak dari `\upa` hingga `\upz` dan perintah huruf besar tegak dari `\upA` hingga `\upZ`
 
-### Operator Ditulis Tegak
+### _Operator Ditulis Tegak_
 
 Operator tidak boleh ditulis miring karena operator adalah instruksi operasi.
 
@@ -220,7 +220,7 @@ Simbol | Keterangan | Perintah LaTeX Murni | Perintah dari _Template_
 > - Perintah `\mathrm`, misalnya `\mathrm{d}` untuk huruf d.
 > - Pada _template_ ini, Anda bisa memakai kumpulan perintah huruf kecil tegak dari `\upa` hingga `\upz` dan perintah huruf besar tegak dari `\upA` hingga `\upZ`
 
-### Unit Satuan Ditulis Tegak
+### _Unit/Satuan Pengukuran Ditulis Tegak_
 
 Satuan harus ditulis tegak karena bukan variabel. Cara yang paling mudah adalah dengan menulis satuannya di dalam perintah `\text`.
 
@@ -229,7 +229,7 @@ Satuan harus ditulis tegak karena bukan variabel. Cara yang paling mudah adalah 
 - Rp43 500 ditulis dengan `\text{Rp} 43\,500`
 - ![](https://latex.codecogs.com/svg.latex?76^\circ\text{C}) ditulis dengan `76^\circ \text{C}`
 
-### Keterangan atau Teks Ditulis Tegak
+### _Keterangan atau Teks Ditulis Tegak_
 
 Keterangan juga harus ditulis tegak karena bukan variabel. Cara yang paling mudah adalah dengan menulis satuannya di dalam perintah `\text`.
 
@@ -245,7 +245,7 @@ Keterangan juga harus ditulis tegak karena bukan variabel. Cara yang paling muda
 
 _Inline math_ digunakan untuk memasukkan simbol atau rumus singkat di dalam paragraf agar tidak memutus aliran teks.
 
-### _Inline_ Biasa
+### _Inline Biasa_
 
 _Inline_ biasa umumnya mengubah simbol (seperti integral, sigma penjumlahan, limit, atau pecahan) menjadi lebih kecil agar pas dengan tinggi baris teks. Untuk menulis _inline math_ biasa, gunakan `\( ... \)` (isilah `...` dengan perintah matematika LaTeX).
 
@@ -293,7 +293,7 @@ Ini adalah contoh pecahan biasa \(\displaystyle \frac{1}{2}\) dalam kalimat. Ini
 
 _Display math_ akan meletakkan tulisan matematika di baris tersendiri dan berada di tengah halaman (_centered_).
 
-### Satu Baris
+### _Satu Baris_
 
 #### Bernomor
 
@@ -413,7 +413,7 @@ Ada pula definisi turunan lain yang lebih dikenal. Definisi turunan suatu fungsi
 <img width="70%" src="https://github.com/user-attachments/assets/eae11306-8b0c-4d85-b561-b681e6331ba0" />
 </p>
 
-### Lebih dari Satu Baris ![amsmath](https://img.shields.io/badge/amsmath-package?style=flat-square&logo=hackthebox&logoColor=white&color=crimson)
+### _Lebih dari Satu Baris_ ![amsmath](https://img.shields.io/badge/amsmath-package?style=flat-square&logo=hackthebox&logoColor=white&color=crimson)
 
 #### Bernomor
 
