@@ -1,17 +1,8 @@
 > [!IMPORTANT]
 > Penyederhanaan setelan ini hanya ada untuk _template_ versi 2.
 
-<h1 align="center">
-<picture>
-<source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
-<img align="center" height="64pt" src="https://github.com/user-attachments/assets/c64ff792-0b25-40e0-bd22-fb418434a8ca" />
-</picture>
-Pengantar
-<picture>
-<source srcset="https://github.com/user-attachments/assets/2e77e475-90ff-45a9-88fd-93459bd456b6" media="(prefers-color-scheme: dark)" />
-<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eda1c879-88f4-45e0-946a-7a2945e102ff" />
-</picture>
-</h1>
+<h1 align="center">Pengantar</h1>
+<img src="https://github.com/user-attachments/assets/e7cc08a5-a2f3-49ec-9605-80e0aa970bba" />
 
 Beberapa setelan dasar dapat diubah melalui _documentclass_ yang ditulis seperti ini:
 
@@ -47,17 +38,9 @@ Penyetelan ini tidak harus berurutan. Anda dapat menulisnya dengan urutan senyam
 
 Hasilnya akan sama saja.
 
-<h1 align="center">
-<picture>
-<source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
-<img align="center" height="64pt" src="https://github.com/user-attachments/assets/c64ff792-0b25-40e0-bd22-fb418434a8ca" />
-</picture>
-Penyetelan Struktur Tulisan
-<picture>
-<source srcset="https://github.com/user-attachments/assets/2e77e475-90ff-45a9-88fd-93459bd456b6" media="(prefers-color-scheme: dark)" />
-<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eda1c879-88f4-45e0-946a-7a2945e102ff" />
-</picture>
-</h1>
+
+
+<h1 align="center">Penyetelan Struktur Tulisan</h1>
 
 
 
@@ -376,17 +359,9 @@ Gambar 5.1   Prototipe Desain Rekayasa Lampu Lalu Lintas dengan Penghitung Waktu
 
 
 
-<h1 align="center">
-<picture>
-<source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
-<img align="center" height="64pt" src="https://github.com/user-attachments/assets/c64ff792-0b25-40e0-bd22-fb418434a8ca" />
-</picture>
-Penyetelan <i>Font/Typeface</i>
-<picture>
-<source srcset="https://github.com/user-attachments/assets/2e77e475-90ff-45a9-88fd-93459bd456b6" media="(prefers-color-scheme: dark)" />
-<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eda1c879-88f4-45e0-946a-7a2945e102ff" />
-</picture>
-</h1>
+<h1 align="center">Penyetelan <i>Font/Typeface</i></h1>
+
+
 
 ## Pilihan Huruf Utama (Roman) --- `mainfont`
 
@@ -415,6 +390,15 @@ Huruf roman digunakan sebagai huruf utama dalam dokumen. Pengaturan ini juga iku
 <p align="center">
 <img alt="Font Times New Roman" src="https://github.com/user-attachments/assets/9535612f-10c3-4519-bf4f-4dcacae29f80" />
 </p>
+
+> [!CAUTION]
+> Beberapa layanan LaTeX _online_ tidak memiliki _typeface/font_ Times New Roman yang seharusnya, yang menyebabkan _ligature_-nya tidak bekerja. Saat ini, layanan LaTeX _online_ yang memiliki TNR ber-_ligature_ adalah **TeX Page**.
+> 
+> <p align="center">
+> <img width="60%" src="https://github.com/user-attachments/assets/d11a798f-bf9d-41b3-8d89-1f74b8597b48" />
+> </p>
+> 
+> Jika hasil kompilasinya menunjukkan huruf `fi` yang bertabrakan (seperti gambar di atas), sebaiknya ganti dengan _typeface/font_ alternatif yang serupa (TeX Gyre Termes, XITS) atau gunakan mesin `pdflatex`.
 
 </details>
 
@@ -1235,3 +1219,75 @@ Lampiran 2   Data dan Hasil Tabulasi . . . . . . . . . . . . . . . . .  B-1
 Lampiran 3   Hasil Analisis Statistik  . . . . . . . . . . . . . . . .  C-1
 Lampiran 4   Dokumentasi dan Perizinan . . . . . . . . . . . . . . . .  D-1
 ```
+
+
+
+<h1 align="center">Penyetelan Bahasa Istilah Sitasi & Referensi</h1>
+
+
+
+## Bahasa Inggris (Bawaan) --- Setelan `apa` Tidak Dipakai
+
+Gaya sitasi APA yang asli sebenarnya berbahasa Inggris. 
+
+
+
+## Bahasa Campuran Inggris dan Indonesia --- `apa=campuran`
+
+APA Bahasa Campuran pada _template_ ini hanya menerjemahkan istilah APA-nya saja, sedangkan singkatan akan dipertahankan dengan bahasa aslinya.
+
+Perintah | Istilah Asli (EN) | Terjemahan (ID) | Keterangan
+-- | -- | -- | --
+`\refname` / `\bibname` | References / Bibliography | Daftar Pustaka | Judul bagian atau bab referensi.
+`\BIP` | in press | dalam proses terbit | Karya yang sudah diterima tapi belum naik cetak.
+`\bibmessage` | Message | Pesan | Untuk entri berupa pesan elektronik/komunikasi.
+`\bibcomputersoftware` | Computer software | Perangkat lunak | Kategori perangkat lunak komputer.
+`\bibprogramminglanguage` | Programming language | Bahasa pemrograman | Identitas bahasa pemrograman yang dipakai.
+|||
+`\BIn` | In | Dalam | Digunakan untuk bab dalam buku kumpulan tulisan.
+`\BCHAIR` | Chair | Ketua | Biasanya untuk ketua simposium atau konferensi.
+|||
+`\BPhD` | Doctoral dissertation | Disertasi doktor | Karya tulis akhir jenjang S3.
+`\BMTh` | Master's thesis | Tesis magister | Karya tulis akhir jenjang S2.
+`\BUMTh` | Unpub. master's thesis | Tesis magister tidak diterbitkan | Status jika tesis tidak masuk repositori publik.
+|||
+`\BAvailFrom` | Available from | Tersedia dari | Menunjukkan lokasi keberadaan dokumen.
+`\BRetrieved` | Retrieved ... from | Diakses ..., dari | Keterangan tanggal akses situs web.
+`\BRetrievedFrom` | Retrieved from | Diakses dari | Keterangan sumber tanpa tanggal akses.
+
+
+
+## Bahasa Indonesia --- `apa=indonesia`
+
+APA pada versi Bahasa Indonesia di _template_ ini akan menerjemahkan hampir semua singkatan dan istilahnya. Penerjemahan istilah dan singkatan APA (BibTeX) dalam Bahasa Indonesia tidak sepenuhnya sempurna. Contohnya bilangan ordinal pada `1st ed.`, `2nd ed.`, `3rd ed.`, `4th ed.` akan tetap tampil seperti itu.
+
+Perintah | Istilah Asli (EN) | Terjemahan (ID) | Keterangan
+-- | -- | -- | --
+`\refname` / `\bibname` | References / Bibliography | Daftar Pustaka | Judul bagian atau bab referensi.
+`\bibnodate` | n.d. (no date) | t.t. | Singkatan untuk "tanpa tanggal".
+`\BIP` | in press | dalam proses terbit | Karya yang sudah diterima tapi belum naik cetak.
+`\bibmessage` | Message | Pesan | Untuk entri berupa pesan elektronik/komunikasi.
+`\bibcomputersoftware` | Computer software | Perangkat lunak | Kategori perangkat lunak komputer.
+`\bibprogramminglanguage` | Programming language | Bahasa pemrograman | Identitas bahasa pemrograman yang dipakai.
+|||
+`\BOthers` | et al. | dkk. | Singkatan dari "dan kawan-kawan".
+`\BIn` | In | Dalam | Digunakan untuk bab dalam buku kumpulan tulisan.
+`\BED` / `\BEDS` | Ed. / Eds. | Penyunt. | Singkatan untuk Penyunting (Editor).
+`\BTRANS` | Trans. | Penerj. | Singkatan untuk Penerjemah.
+`\BCHAIR` | Chair | Ketua | Biasanya untuk ketua simposium atau konferensi.
+|||
+`\BVOL` / `\BVOLS` | Vol. / Vols. | Jilid | Menunjukkan volume buku.
+`\BNUM` / `\BNUMS` | No. | No. | Menunjukkan nomor edisi jurnal.
+`\BEd` | ed. | ed. | Singkatan untuk "edisi".
+`\BCHAP` | chap. | bab | Menunjuk pada bab spesifik dalam buku.
+`\BPG` | p. | h. | Singkatan "halaman" (tunggal).
+`\BPGS` | pp. | hlm. | Singkatan "halaman" (jamak/rentang).
+|||
+`\BTR` | Tech. Rep. | Lap. Tek. | Singkatan dari Laporan Teknis.
+`\BPhD` | Doctoral dissertation | Disertasi doktor | Karya tulis akhir jenjang S3.
+`\BMTh` | Master's thesis | Tesis magister | Karya tulis akhir jenjang S2.
+`\BUMTh` | Unpub. master's thesis | Tesis magister tidak diterbitkan | Status jika tesis tidak masuk repositori publik.
+|||
+`\BAvailFrom` | Available from | Tersedia dari | Menunjukkan lokasi keberadaan dokumen.
+`\BRetrieved` | Retrieved ... from | Diakses ..., dari | Keterangan tanggal akses situs web.
+`\BRetrievedFrom` | Retrieved from | Diakses dari | Keterangan sumber tanpa tanggal akses.
