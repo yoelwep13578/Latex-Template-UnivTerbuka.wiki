@@ -313,693 +313,136 @@ variable.tex ## Penyimpan data penting
 
 
 
-<h1 align="center">Penyetelan <i>Template</i> Sederhana</h1>
+<h1 align="center">Penyetelan dan Pengaktifan Bagian Dokumen <i>Template</i></h1>
 <img src="https://github.com/user-attachments/assets/e7cc08a5-a2f3-49ec-9605-80e0aa970bba" />
 
-_Template_ ini memiliki beberapa fitur yang dapat Anda setel sesuai keperluan.
+_Template_ versi 2 memiliki beberapa fitur tambahan yang dapat Anda setel dengan mudah sesuai keperluan, di antaranya:
 
-## _Typeface/Font_ ![fontspec](https://img.shields.io/badge/fontspec-package?style=flat-square&logo=hackthebox&logoColor=white&color=midnightblue)
+- Jenis penomoran _heading_ (_alphanumeric_, _multilevel_, dll.)
+- Kapitalisasi _heading_ tingkat pertama (huruf besar semua atau tidak)
+- Batas ukuran huruf _heading_ (normal 17-12 pt atau _compact_ 14-12 pt)
+- Jenis huruf _heading_ (biasa saja atau pakai _sans_ untuk menonjolkan betapa terpisahnya dari narasi)
+- Nama label di Daftar Gambar, Daftar Tabel, Daftar Kode, dan Daftar Lampiran (nomor saja atau dengan tambahan "Gambar/Tabel/Kode/Lampiran" sebelum nomor)
+- Pilihan _font/typeface_ utama & matematika (TNR, TeX Gyre Termes, XITS, EB Garamond, Libertinus, LMR)
+- Pilihan _font/typeface_ _sans_ (LMS, Alegreya, Noto, Calibri, Aptos)
+- Pilihan _font/typeface_ _mono_ (LMM, Cascadia, Consolas, JetBrains, Fira)
+- Jarak _indent_ (bisa diatur sendiri)
+- Jenis huruf untuk _link_ URL (tetap _monospace_ seperti yang disarankan atau roman)
+- _Microtype_
+- _Daftar Lampiran_ untuk menampung lampiran alih-alih ada di Daftar Isi
+- Format judul lampiran (sebaris atau dua baris)
+- Format penomoran lampiran (ABCDE atau 12345)
+- Format nomor halaman lampiran (lanjutkan, mulai dari 1, romawi kecil, atau halaman per lampiran)
 
-> Setelan bawaan yang digunakan adalah:
+Pengaturan di atas dapat Anda lakukan dengan membaca panduan [Penyetelan Dasar _Template_](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/wiki/Penyetelan-Dasar-Template).
+
+## Daftar Isi
+
+Daftar isi sudah langsung digunakan pada _template_ Makalah, Artikel Ilmiah, dan Makalah Lanjutan (Skripsi). Namun, Daftar Isi tidak dimunculkan pada _template_ Lembar Jawaban dan Buku Tugas.
+
+Untuk memunculkan Daftar Isi, hilangkan _comment_ (tanda persen yang menghalangi di depan) pada bagian `\tableofcontents` di _file_ `main.tex`. Bagian tersebut berada di bawah `\begin{document}`.
+
+```latex
+% Daftar Isi
+\tableofcontents
+```
+
+## Daftar Gambar, Daftar Tabel, Daftar Kode
+
+Daftar sisipan langsung digunakan hanya pada _template_ Makalah Lanjutan (Skripsi). Daftar sisipan dapat dimunculkan pada _template_ Makalah. Daftar sisipan tidak tersedia untuk _template_ Artikel, Lembar Jawaban, dan Buku Tugas.
+
+Daftar Gambar dan Tabel dapat dimunculkan dengan menghilangkan _comment_ (tanda persen yang menghalangi di depan) pada bagian `\listoffigures` dan `\listoftables` di `main.tex`---boleh salah satu atau keduanya sesuai keperluan. Kodenya sudah dijajarkan dan berada setelah Daftar Isi `\tableofcontents`
+
+```latex
+% Daftar Gambar
+\listoffigures
+    
+% Daftar Tabel
+\listoftables
+    
+% Daftar Kode/Listings
+%\lstlistoflistings
+```
+
+> [!IMPORTANT]
+> Khusus Daftar Kode, Anda harus memuat _package_ `listings` terlebih dulu. Buka _file_ `main.tex`, temukan kode bagian ini dan muat _package_-nya dengan membuang _comment_ menjadi seperti ini:
+>
+> ```latex
+> %===========================================%
+> %     Package yang Aman untuk Dimatikan     %
+> %===========================================%
 > 
-> - _Serif_: **Times New Roman**
-> - _Sans-Serif_: **Latin Modern Sans**
-> - _Monospace_: **Latin Modern Mono**
-> - _Math_: **XITS Math**
-
-Setelan ini tersedia di `main.tex` pada bagian kode berikut:
-
-```tex
-%========================%
-% FONT & FONT SELECTIONS %
-%========================%
-
-\usepackage[T1]{fontenc}
-\usepackage{fontspec}
-
-% Serif/Main Font --------------------------- %
-%\setmainfont{Latin Modern Roman}             % LM (ada di TeXLive)
-\setmainfont{Times New Roman}[Ligatures=Rare] % TNR + Ligature
-%\setmainfont{TeX Gyre Termes}                % Alternatif Mirip TNR (ada di TeXLive)
-%\setmainfont{XITS}                           % Alternatif Mirip TNR (ada di TeXLive)
-
-% Sans-Serif ----------------------------------------- %
-\setsansfont{Latin Modern Sans}[Scale=MatchLowercase]  % LM (ada di TeXLive)
-%\setsansfont{Alegreya Sans}[Scale=MatchLowercase]     % Alegreya (ada di TeXLive)
-%\setsansfont{Noto Sans}[Scale=MatchLowercase]         % Noto
-%\setsansfont{Calibri}[Scale=MatchUppercase]           % Calibri
-
-% Monospace ----------------------------------------------- % 
-\setmonofont{Latin Modern Mono Light}[Scale=MatchLowercase] % LM (ada di TeXLive)
-%\setmonofont{Courier New}[Scale=MatchLowercase] % Courier New (Windows < 10)
-%\setmonofont{Cascadia Code Light}[              % Cascadia Code (Windows >= 10)
-%    BoldFont={Cascadia Code Bold},
-%    ItalicFont={Cascadia Code Light Italic},
-%    BoldItalicFont={Cascadia Code Bold Italic},
-%    Scale=MatchLowercase
-%]
-%\setmonofont{Fira Code Light}[                  % Fira Code
-%    BoldFont={Fira Code Medium},
-%    Contextuals=Alternate,
-%    Scale=MatchLowercase
-%]
-%\setmonofont{JetBrains Mono Thin}[              % JetBrains Mono
-%    Contextuals={Alternate},
-%    BoldFont={JetBrains Mono Bold},
-%    BoldItalicFont={JetBrains Mono Bold Italic},
-%    ItalicFont={JetBrains Mono Thin Italic},
-%    Scale=MatchLowercase
-%]
-
-% Font Matematika -------------- %
-%\setmathfont{Latin Modern Math} % Samaan dgn Latin Modern
-\setmathfont{XITS Math}          % Samaan dgn Times/TNR
-```
-
-Kode di atas terdiri dari setelan _font_ utama/serif, _font sans-serif_, _font monospace_, dan _font_ matematika.
-
-### _Serif_ (sebagai _Font_ Utama)
-
-- **Times New Roman**. TNR adalah _typeface/font_ yang digunakan secara _default_ pada _template_ ini. Untuk memilih Times New Roman, buat kodenya menjadi seperti ini.
-
-  ```tex
-  % Serif/Main Font --------------------------- %
-  %\setmainfont{Latin Modern Roman}             % LM (ada di TeXLive)
-  \setmainfont{Times New Roman}[Ligatures=Rare] % TNR + Ligature
-  %\setmainfont{TeX Gyre Termes}                % Alternatif Mirip TNR (ada di TeXLive)
-  %\setmainfont{XITS}                           % Alternatif Mirip TNR (ada di TeXLive)
-
-  ```
-> [!CAUTION]
-> Beberapa layanan LaTeX _online_ tidak memiliki _typeface/font_ Times New Roman yang seharusnya, yang menyebabkan _ligature_-nya tidak bekerja. Saat ini, layanan LaTeX _online_ yang memiliki TNR ber-_ligature_ adalah **TeX Page**.
+> % --- Sisipan Kode Program [On/Off] ---
+> %
+> %     Environment yang terpengaruh:
+> %     - lstlisting --- Kode program berbentuk blok (codeblock)
+> %     - lstcode --- lstlisting yang terintegrasi tcolorbox
+> %
+> %     Perintah yang terpengaruh:
+> %     - lstinline --- Kode sebaris
+> %     - inlinesnippet --- Kode sebaris berwarna seperti
+> %                         markdown
+> %
+> \usepackage{listings}
+> ```
 > 
-> <p align="center">
-> <img width="60%" src="https://github.com/user-attachments/assets/d11a798f-bf9d-41b3-8d89-1f74b8597b48" />
-> </p>
-> 
-> Jika hasil kompilasinya menunjukkan huruf `fi` yang bertabrakan (seperti gambar di atas), sebaiknya Anda ganti dengan _typeface/font_ alternatif yang serupa.
+> Setelahnya Daftar Kode baru bisa dimunculkan.
+>
+> ```latex
+> % Daftar Kode/Listings
+> \lstlistoflistings
+> ```
 
-- **Computer Modern Roman**. CMR adalah _typeface/font_ _default_-nya LaTeX (yang masih murni). Untuk memilih Computer Modern Roman, berikan tanda `%` pada semua _typeface/font_ yang tersedia sehingga kodenya menjadi seperti ini.
+## Ucapan Terima Kasih
 
-  ```tex
-  % Serif/Main Font --------------------------- %
-  %\setmainfont{Latin Modern Roman}             % LM (ada di TeXLive)
-  %\setmainfont{Times New Roman}[Ligatures=Rare] % TNR + Ligature
-  %\setmainfont{TeX Gyre Termes}                % Alternatif Mirip TNR (ada di TeXLive)
-  %\setmainfont{XITS}                           % Alternatif Mirip TNR (ada di TeXLive)
+Ucapan terima kasih ditujukan sebagai bentuk transparansi akademik, etika, dan apresiasi atas bantuan yang Anda terima selama proses penyusunan karya tulis. Ucapan terima kasih tidak hanya dibatasi pada bantuan teknis laboratorium atau pengumpulan data lapangan saja. Anda boleh berterima kasih atas bantuan non-penelitian, asalkan bantuan tersebut berdampak langsung pada penyelesaian makalah Anda.
 
-  ```
+Ucapan terima kasih akan muncul sebagai bagian tersendiri setelah bagian akhir artikel atau bab tersendiri setelah bab akhir makalah. Untuk memunculkannya, hilangkan _comment_ (tanda persen yang menghalangi di depan) pada bagian `\input{section/ucapan-terima-kasih.tex}` atau `\include{section/ucapan-terima-kasih.tex}`.
 
-- **Latin Modern Roman**. ![Static Badge](https://img.shields.io/badge/Computer%20Modern%20Roman-m?style=flat-square&label=Alternatif&color=black) 
-Untuk memilih Latin Modern Roman, buatlah kodenya menjadi seperti ini.
+Makalah dan Makalah Lanjutan (Skripsi)
 
-  ```tex
-  % Serif/Main Font --------------------------- %
-  \setmainfont{Latin Modern Roman}             % LM (ada di TeXLive)
-  %\setmainfont{Times New Roman}[Ligatures=Rare] % TNR + Ligature
-  %\setmainfont{TeX Gyre Termes}                % Alternatif Mirip TNR (ada di TeXLive)
-  %\setmainfont{XITS}                           % Alternatif Mirip TNR (ada di TeXLive)
-
-  ```
-
-- **TeX Gyre Termes**. ![Static Badge](https://img.shields.io/badge/Times%20New%20Roman-m?style=flat-square&label=Alternatif&color=black) 
-Untuk memilih TeX Gyre Termes, buatlah kodenya menjadi seperti ini.
-
-  ```tex
-  % Serif/Main Font --------------------------- %
-  %\setmainfont{Latin Modern Roman}             % LM (ada di TeXLive)
-  %\setmainfont{Times New Roman}[Ligatures=Rare] % TNR + Ligature
-  \setmainfont{TeX Gyre Termes}                % Alternatif Mirip TNR (ada di TeXLive)
-  %\setmainfont{XITS}                           % Alternatif Mirip TNR (ada di TeXLive)
-
-  ```
-
-- **XITS**. ![Static Badge](https://img.shields.io/badge/Times%20New%20Roman-m?style=flat-square&label=Alternatif&color=black) 
-Untuk memilih XITS, buatlah kodenya menjadi seperti ini.
-
-  ```tex
-  % Serif/Main Font --------------------------- %
-  %\setmainfont{Latin Modern Roman}             % LM (ada di TeXLive)
-  %\setmainfont{Times New Roman}[Ligatures=Rare] % TNR + Ligature
-  %\setmainfont{TeX Gyre Termes}                % Alternatif Mirip TNR (ada di TeXLive)
-  \setmainfont{XITS}                           % Alternatif Mirip TNR (ada di TeXLive)
-
-  ```
-
-### _Sans-Serif_
-
-- **Computer Modern Sans** adalah _typeface/font_ yang digunakan pada LaTeX murni. Untuk memilih Computer Modern Sans, berikan tanda `%` pada semua pilihannya sehingga kodenya menjadi seperti ini.
-
-  ```tex
-  % Sans-Serif ----------------------------------------- %
-  %\setsansfont{Latin Modern Sans}[Scale=MatchLowercase]  % LM (ada di TeXLive)
-  %\setsansfont{Alegreya Sans}[Scale=MatchLowercase]     % Alegreya (ada di TeXLive)
-  %\setsansfont{Noto Sans}[Scale=MatchLowercase]         % Noto
-  %\setsansfont{Calibri}[Scale=MatchUppercase]           % Calibri
-  ```
-
-- **Latin Modern Sans** ![Static Badge](https://img.shields.io/badge/Computer%20Modern%20Sans-m?style=flat-square&label=Alternatif&color=black) 
-LMS adalah _typeface/font_ yang digunakan secara _default_ pada _template_ ini. Untuk memilih Latin Modern Sans, buat kodenya menjadi seperti ini.
-
-  ```tex
-  % Sans-Serif ----------------------------------------- %
-  \setsansfont{Latin Modern Sans}[Scale=MatchLowercase]  % LM (ada di TeXLive)
-  %\setsansfont{Alegreya Sans}[Scale=MatchLowercase]     % Alegreya (ada di TeXLive)
-  %\setsansfont{Noto Sans}[Scale=MatchLowercase]         % Noto
-  %\setsansfont{Calibri}[Scale=MatchUppercase]           % Calibri
-  ```
-
-- **Alegreya Sans**. Untuk memilih Alegreya Sans, buat kodenya menjadi seperti ini.
-
-  ```tex
-  % Sans-Serif ----------------------------------------- %
-  %\setsansfont{Latin Modern Sans}[Scale=MatchLowercase]  % LM (ada di TeXLive)
-  \setsansfont{Alegreya Sans}[Scale=MatchLowercase]     % Alegreya (ada di TeXLive)
-  %\setsansfont{Noto Sans}[Scale=MatchLowercase]         % Noto
-  %\setsansfont{Calibri}[Scale=MatchUppercase]           % Calibri
-  ```
-
-- **Noto Sans**. Untuk memilih Noto Sans, buat kodenya menjadi seperti ini.
-
-  ```tex
-  % Sans-Serif ----------------------------------------- %
-  %\setsansfont{Latin Modern Sans}[Scale=MatchLowercase]  % LM (ada di TeXLive)
-  %\setsansfont{Alegreya Sans}[Scale=MatchLowercase]     % Alegreya (ada di TeXLive)
-  \setsansfont{Noto Sans}[Scale=MatchLowercase]         % Noto
-  %\setsansfont{Calibri}[Scale=MatchUppercase]           % Calibri
-  ```
-
-- **Calibri**. Untuk memilih Calibri, buat kodenya menjadi seperti ini.
-
-  ```tex
-  % Sans-Serif ----------------------------------------- %
-  %\setsansfont{Latin Modern Sans}[Scale=MatchLowercase]  % LM (ada di TeXLive)
-  %\setsansfont{Alegreya Sans}[Scale=MatchLowercase]     % Alegreya (ada di TeXLive)
-  %\setsansfont{Noto Sans}[Scale=MatchLowercase]         % Noto
-  \setsansfont{Calibri}[Scale=MatchUppercase]           % Calibri
-  ```
-
-### _Monospace_
-
-- **Computer Modern Mono** adalah _typeface/font_ bawaan LaTeX murni. Untuk memilih Computer Modern Mono, berikan tanda `%` pada semua pilihannya sehingga kodenya menjadi seperti ini.
-
-  ```tex
-  % Monospace ----------------------------------------------- % 
-  %\setmonofont{Latin Modern Mono Light}[Scale=MatchLowercase] % LM (ada di TeXLive)
-  %\setmonofont{Courier New}[Scale=MatchLowercase] % Courier New (Windows < 10)
-  %\setmonofont{Cascadia Code Light}[              % Cascadia Code (Windows >= 10)
-  %    BoldFont={Cascadia Code Bold},
-  %    ItalicFont={Cascadia Code Light Italic},
-  %    BoldItalicFont={Cascadia Code Bold Italic},
-  %    Scale=MatchLowercase
-  %]
-  %\setmonofont{Fira Code Light}[                  % Fira Code
-  %    BoldFont={Fira Code Medium},
-  %    Contextuals=Alternate,
-  %    Scale=MatchLowercase
-  %]
-  %\setmonofont{JetBrains Mono Thin}[              % JetBrains Mono
-  %    Contextuals={Alternate},
-  %    BoldFont={JetBrains Mono Bold},
-  %    BoldItalicFont={JetBrains Mono Bold Italic},
-  %    ItalicFont={JetBrains Mono Thin Italic},
-  %    Scale=MatchLowercase
-  %]
-  ```
-
-- **Latin Modern Mono** ![Static Badge](https://img.shields.io/badge/Computer%20Modern%20Mono-m?style=flat-square&label=Alternatif&color=black) 
-LMM adalah _typeface/font_ yang digunakan sebagai _default_ di _template_ ini. Untuk memilih Latin Modern Mono, buat kodenya menjadi seperti ini.
-
-  ```tex
-  % Monospace ----------------------------------------------- % 
-  \setmonofont{Latin Modern Mono Light}[Scale=MatchLowercase] % LM (ada di TeXLive)
-  %\setmonofont{Courier New}[Scale=MatchLowercase] % Courier New (Windows < 10)
-  %\setmonofont{Cascadia Code Light}[              % Cascadia Code (Windows >= 10)
-  %    BoldFont={Cascadia Code Bold},
-  %    ItalicFont={Cascadia Code Light Italic},
-  %    BoldItalicFont={Cascadia Code Bold Italic},
-  %    Scale=MatchLowercase
-  %]
-  %\setmonofont{Fira Code Light}[                  % Fira Code
-  %    BoldFont={Fira Code Medium},
-  %    Contextuals=Alternate,
-  %    Scale=MatchLowercase
-  %]
-  %\setmonofont{JetBrains Mono Thin}[              % JetBrains Mono
-  %    Contextuals={Alternate},
-  %    BoldFont={JetBrains Mono Bold},
-  %    BoldItalicFont={JetBrains Mono Bold Italic},
-  %    ItalicFont={JetBrains Mono Thin Italic},
-  %    Scale=MatchLowercase
-  %]
-  ```
-
-- **Courier New** umumnya tersedia di Windows. Untuk memilih Cascadia Code, buat kodenya menjadi seperti ini.
-
-  ```tex
-  % Monospace ----------------------------------------------- % 
-  %\setmonofont{Latin Modern Mono Light}[Scale=MatchLowercase] % LM (ada di TeXLive)
-  \setmonofont{Courier New}[Scale=MatchLowercase] % Courier New (Windows < 10)
-  %\setmonofont{Cascadia Code Light}[              % Cascadia Code (Windows >= 10)
-  %    BoldFont={Cascadia Code Bold},
-  %    ItalicFont={Cascadia Code Light Italic},
-  %    BoldItalicFont={Cascadia Code Bold Italic},
-  %    Scale=MatchLowercase
-  %]
-  %\setmonofont{Fira Code Light}[                  % Fira Code
-  %    BoldFont={Fira Code Medium},
-  %    Contextuals=Alternate,
-  %    Scale=MatchLowercase
-  %]
-  %\setmonofont{JetBrains Mono Thin}[              % JetBrains Mono
-  %    Contextuals={Alternate},
-  %    BoldFont={JetBrains Mono Bold},
-  %    BoldItalicFont={JetBrains Mono Bold Italic},
-  %    ItalicFont={JetBrains Mono Thin Italic},
-  %    Scale=MatchLowercase
-  %]
-  ```
-
-- **Cascadia Code** umumnya tersedia di Windows 10 dan sebarunya. Untuk memilih Cascadia Code, buat kodenya menjadi seperti ini.
-
-  ```tex
-  % Monospace ----------------------------------------------- % 
-  %\setmonofont{Latin Modern Mono Light}[Scale=MatchLowercase] % LM (ada di TeXLive)
-  %\setmonofont{Courier New}[Scale=MatchLowercase] % Courier New (Windows < 10)
-  \setmonofont{Cascadia Code Light}[              % Cascadia Code (Windows >= 10)
-      BoldFont={Cascadia Code Bold},
-      ItalicFont={Cascadia Code Light Italic},
-      BoldItalicFont={Cascadia Code Bold Italic},
-      Scale=MatchLowercase
-  ]
-  %\setmonofont{Fira Code Light}[                  % Fira Code
-  %    BoldFont={Fira Code Medium},
-  %    Contextuals=Alternate,
-  %    Scale=MatchLowercase
-  %]
-  %\setmonofont{JetBrains Mono Thin}[              % JetBrains Mono
-  %    Contextuals={Alternate},
-  %    BoldFont={JetBrains Mono Bold},
-  %    BoldItalicFont={JetBrains Mono Bold Italic},
-  %    ItalicFont={JetBrains Mono Thin Italic},
-  %    Scale=MatchLowercase
-  %]
-  ```
-
-- **Fira Code**. Untuk memilih Fira Code, buat kodenya menjadi seperti ini.
-
-  ```tex
-  % Monospace ----------------------------------------------- % 
-  %\setmonofont{Latin Modern Mono Light}[Scale=MatchLowercase] % LM (ada di TeXLive)
-  %\setmonofont{Courier New}[Scale=MatchLowercase] % Courier New (Windows < 10)
-  %\setmonofont{Cascadia Code Light}[              % Cascadia Code (Windows >= 10)
-  %    BoldFont={Cascadia Code Bold},
-  %    ItalicFont={Cascadia Code Light Italic},
-  %    BoldItalicFont={Cascadia Code Bold Italic},
-  %    Scale=MatchLowercase
-  %]
-  \setmonofont{Fira Code Light}[                  % Fira Code
-      BoldFont={Fira Code Medium},
-      Contextuals=Alternate,
-      Scale=MatchLowercase
-  ]
-  %\setmonofont{JetBrains Mono Thin}[              % JetBrains Mono
-  %    Contextuals={Alternate},
-  %    BoldFont={JetBrains Mono Bold},
-  %    BoldItalicFont={JetBrains Mono Bold Italic},
-  %    ItalicFont={JetBrains Mono Thin Italic},
-  %    Scale=MatchLowercase
-  %]
-  ```
-
-- **JetBrains Mono**. Untuk memilih JetBrains Mono, buat kodenya menjadi seperti ini.
-
-  ```tex
-  % Monospace ----------------------------------------------- % 
-  %\setmonofont{Latin Modern Mono Light}[Scale=MatchLowercase] % LM (ada di TeXLive)
-  %\setmonofont{Courier New}[Scale=MatchLowercase] % Courier New (Windows < 10)
-  %\setmonofont{Cascadia Code Light}[              % Cascadia Code (Windows >= 10)
-  %    BoldFont={Cascadia Code Bold},
-  %    ItalicFont={Cascadia Code Light Italic},
-  %    BoldItalicFont={Cascadia Code Bold Italic},
-  %    Scale=MatchLowercase
-  %]
-  %\setmonofont{Fira Code Light}[                  % Fira Code
-  %    BoldFont={Fira Code Medium},
-  %    Contextuals=Alternate,
-  %    Scale=MatchLowercase
-  %]
-  \setmonofont{JetBrains Mono Thin}[              % JetBrains Mono
-      Contextuals={Alternate},
-      BoldFont={JetBrains Mono Bold},
-      BoldItalicFont={JetBrains Mono Bold Italic},
-      ItalicFont={JetBrains Mono Thin Italic},
-      Scale=MatchLowercase
-  ]
-  ```
-
-### Matematika (_Math_)
-
-- **Computer Modern Roman** adalah _typeface/font_ yang digunakan pada LaTeX murni. Untuk memilih Computer Modern Roman, berikan tanda `%` pada semua pilihannya sehingga kodenya menjadi seperti ini.
-
-  ```tex
-  % Font Matematika -------------- %
-  %\setmathfont{Latin Modern Math} % Samaan dgn Latin Modern
-  %\setmathfont{XITS Math}          % Samaan dgn Times/TNR
-  ```
-
-- **Latin Modern Roman** ![Static Badge](https://img.shields.io/badge/Computer%20Modern%20Roman-m?style=flat-square&label=Alternatif&color=black) 
-LMR adalah _typeface/font_ yang digunakan secara _default_ pada _template_ ini. Untuk memilih Latin Modern Roman, buatlah kodenya menjadi seperti ini.
-
-  ```tex
-  % Font Matematika -------------- %
-  \setmathfont{Latin Modern Math} % Samaan dgn Latin Modern
-  %\setmathfont{XITS Math}          % Samaan dgn Times/TNR
-  ```
-
-- **XITS Math**. ![Static Badge](https://img.shields.io/badge/Times%20New%20Roman-m?style=flat-square&label=Kembaran&color=black) 
-Untuk memilih XITS Math, buatlah kodenya menjadi seperti ini.
-
-  ```tex
-  % Font Matematika -------------- %
-  %\setmathfont{Latin Modern Math} % Samaan dgn Latin Modern
-  \setmathfont{XITS Math}          % Samaan dgn Times/TNR
-  ```
-
-## Penomoran _Heading_ ![titlesec](https://img.shields.io/badge/titlesec-package?style=flat-square&logo=hackthebox&logoColor=white&color=darkslateblue)
-
-> Setelan bawaan yang digunakan adalah:
-> 
-> - _**Alphanumeric**_ untuk _template_ Lembar Jawaban Diskusi Tutorial, Buku Tugas Tutorial, Makalah, dan Artikel
-> - _**Multilevel**_ untuk _template_ Artikel Ilmiah
-
-Setelan ini tersedia di `main.tex` pada bagian kode seperti ini.
-
-```tex
-%============================%
-% FORMATTING TEKS & PARAGRAF %
-%============================%
-
-\usepackage{titlesec}
-
-% PILIH SATU ---------------------------------------------
-
-% Alphanumeric Numbering (biasa/besar)
-\input{preset/alphanumeric-numbering-heading.tex}
-%\input{preset/alphanumeric-numbering-heading-bigfirst.tex}
-
-% Multilevel Numbering (biasa/besar)
-%\input{preset/multilevel-numbering-heading.tex}
-%\input{preset/multilevel-numbering-heading-bigfirst.tex}
+```latex
+\include{section/ucapan-terima-kasih.tex}
 ```
 
-Ada juga yang sepert ini.
+Artikel
 
-```tex
-%============================%
-% FORMATTING TEKS & PARAGRAF %
-%============================%
-
-\usepackage{titlesec}
-
-% PILIH SATU ------------------------------------
-% Numbering Alphanumeric
-\input{preset/alphanumeric-numbering-heading.tex}
-% Numbering Multilevel Number
-%\input{preset/multilevel-numbering-heading.tex}
+```latex
+\input{section/ucapan-terima-kasih.tex}
 ```
 
-Atau juga seperti ini.
+Setelahnya, Anda bisa menuliskan isi ucapan terima kasih di _file_ `ucapan-terima-kasih.tex` (`section/ucapan-terima-kasih.tex`).
 
-```tex
-%============================%
-% FORMATTING TEKS & PARAGRAF %
-%============================%
+## Lampiran
 
-\usepackage{titlesec}
+Lampiran berfungsi untuk memuat data atau dokumen pendukung yang terlalu besar atau rinci jika dimasukkan ke dalam teks utama, sehingga pembahasan di dokumen isinya tetap padat dan mudah dibaca. Hal yang dilampirkan biasanya data mentah, instrumen penelitian, perizinan dan bukti, dokumentasi kegiatan, dan mungkin biodata penulis.
 
-% PILIH SATU ------------------------------------
-% Numbering Alphanumeric
-%\input{preset/alphanumeric-numbering-heading.tex}
-% Numbering Multilevel Number
-\input{preset/multilevel-numbering-heading.tex}
-% Numbering Hanya untuk Level Rendah
-%\input{preset/lowlevel-numbering-heading.tex}
+Lampiran langsung digunakan pada _template_ Makalah Lanjutan (Skripsi). Lampiran dapat ditampilkan dengan menghapus _comment_ atau disembunyikan dengan memberi _comment_ pada bagian `\input{section/lampiran.tex}` atau `\include{section/lampiran.tex}` di _file_ `main.tex`.
+
+Buku Tugas, Makalah, dan Makalah Lanjutan (Skripsi)
+
+```latex
+\include{section/lampiran.tex}
 ```
 
-Setiap _template_ memiliki kesediaan format penomoran yang berbeda-beda.
+Artikel dan Lembar Jawaban
 
-### _Alphanumeric Numbering_
-
-Penomoran _alphanumeric_ umumnya banyak dipakai pada karya tulis di Indonesia. Urutan jenis di setiap _level heading_ umumnya adalah `I, II, III` > `A, B, C` > `1, 2, 3` > `a, b, c` > `1), 2), 3)` > `a), b), c)` > `(1), (2), (3)` > `(a), (b), (c)`
-
-<img src="https://github.com/user-attachments/assets/d45f0a77-fb88-4075-bf6b-efea7be98e01" />
-
-Anda dapat memilih penomoran _alphanumeric_ dengan membuang tanda `%` pada `\input{preset/alphanumeric-numbering-heading.tex}`, sehingga kodenya menjadi seperti ini.
-
-```tex
-% PILIH SATU ---------------------------------------------
-
-% Alphanumeric Numbering (biasa/besar)
-\input{preset/alphanumeric-numbering-heading.tex}
-%\input{preset/alphanumeric-numbering-heading-bigfirst.tex}
-
-% Multilevel Numbering (biasa/besar)
-%\input{preset/multilevel-numbering-heading.tex}
-%\input{preset/multilevel-numbering-heading-bigfirst.tex}
+```latex
+\input{section/lampiran.tex}
 ```
 
-```tex
-% PILIH SATU ------------------------------------
-% Numbering Alphanumeric
-\input{preset/alphanumeric-numbering-heading.tex}
-% Numbering Multilevel Number
-%\input{preset/multilevel-numbering-heading.tex}
+Untuk mengisi lampiran, isilah di dalam _file_ `lampiran.tex` (`section/lampiran.tex`).
+
+## Glosarium
+
+Glosarium berfungsi sebagai daftar istilah khusus atau asing beserta artinya untuk memudahkan pembaca memahami makna kata-kata teknis yang digunakan, kira-kira seperti kamus yang sudah menyediakan artinya.
+
+Glosarium dapat digunakan dengan memuat _package_ `glossaries-extra`. Bukalah `main.tex`, temukan bagian kode ini, lalu hilangkan _comment_-nya.
+
+```latex
+% --- Glosarium [On/Off] ---
+\usepackage[automake, numberedsection=false, nopostdot, nonumberlist]{glossaries-extra}
 ```
-
-```tex
-% PILIH SATU ------------------------------------
-% Numbering Alphanumeric
-\input{preset/alphanumeric-numbering-heading.tex}
-% Numbering Multilevel Number
-%\input{preset/multilevel-numbering-heading.tex}
-% Numbering Hanya untuk Level Rendah
-%\input{preset/lowlevel-numbering-heading.tex}
-```
-
-### _Alphanuneric Numbering Big First_
-
-> [!NOTE]
-> Jenis penomoran ini hanya ada untuk _template_ Lembar Jawaban Diskusi Tutorial dan Buku Tugas Tutorial.
-
-Penomoran _alphanumeric big first_ hanyalah _alphanumeric_ dengan ukuran _font heading level_ 1 yang dibuat besar.
-
-<p align="center">
-<img width="33%" src="https://github.com/user-attachments/assets/1e0ce90e-a8f0-46d5-8f81-5bea987a4125" />
-</p>
-
-Anda dapat memilih penomoran _alphanumeric big first_ dengan membuang tanda `%` pada `\input{preset/alphanumeric-numbering-heading-bigfirst.tex}`, sehingga kodenya menjadi seperti ini.
-
-```tex
-% PILIH SATU ---------------------------------------------
-
-% Alphanumeric Numbering (biasa/besar)
-%\input{preset/alphanumeric-numbering-heading.tex}
-\input{preset/alphanumeric-numbering-heading-bigfirst.tex}
-
-% Multilevel Numbering (biasa/besar)
-%\input{preset/multilevel-numbering-heading.tex}
-%\input{preset/multilevel-numbering-heading-bigfirst.tex}
-```
-
-### _Multilevel Numbering_
-
-Penomoran _multilevel_ umumnya dipakai sebagai bawaan LaTeX. Urutan jenis di setiap _level heading_ disusun dengan angka tambahan, seperti `1, 2, 3` > `1.1, 1.2, 1.3` > `1.1.1, 1.1.2, 1.1.3` > `1.1.1.1, 1.1.1.2, 1.1.1.3` > dan seterusnya.
-
-<img src="https://github.com/user-attachments/assets/ecab5b68-3657-45a5-be7b-39a6b0687e9e" />
-
-Anda dapat memilih penomoran _multilevel_ dengan membuang tanda `%` pada `\input{preset/multilevel-numbering-heading.tex}`, sehingga kodenya menjadi seperti ini.
-
-```tex
-% PILIH SATU ---------------------------------------------
-
-% Alphanumeric Numbering (biasa/besar)
-%\input{preset/alphanumeric-numbering-heading.tex}
-%\input{preset/alphanumeric-numbering-heading-bigfirst.tex}
-
-% Multilevel Numbering (biasa/besar)
-\input{preset/multilevel-numbering-heading.tex}
-%\input{preset/multilevel-numbering-heading-bigfirst.tex}
-```
-
-```tex
-% PILIH SATU ------------------------------------
-% Numbering Alphanumeric
-%\input{preset/alphanumeric-numbering-heading.tex}
-% Numbering Multilevel Number
-\input{preset/multilevel-numbering-heading.tex}
-```
-
-```tex
-% PILIH SATU ------------------------------------
-% Numbering Alphanumeric
-%\input{preset/alphanumeric-numbering-heading.tex}
-% Numbering Multilevel Number
-\input{preset/multilevel-numbering-heading.tex}
-% Numbering Hanya untuk Level Rendah
-%\input{preset/lowlevel-numbering-heading.tex}
-```
-
-### _Multilevel Numbering Big First_
-
-> [!NOTE]
-> Jenis penomoran ini hanya ada untuk _template_ Lembar Jawaban Diskusi Tutorial dan Buku Tugas Tutorial.
-
-Penomoran _multilevel big first_ hanyalah _multilevel_ dengan ukuran _font heading level_ 1 yang dibuat besar.
-
-<p align="center">
-<img width="33%" src="https://github.com/user-attachments/assets/89d172e5-c8e7-441e-b8e5-b8d09eeb27ab" />
-</p>
-
-Anda dapat memilih penomoran _multilevel big first_ dengan membuang tanda `%` pada `\input{preset/multilevel-numbering-heading-bigfirst.tex}`, sehingga kodenya menjadi seperti ini.
-
-```tex
-% PILIH SATU ---------------------------------------------
-
-% Alphanumeric Numbering (biasa/besar)
-%\input{preset/alphanumeric-numbering-heading.tex}
-%\input{preset/alphanumeric-numbering-heading-bigfirst.tex}
-
-% Multilevel Numbering (biasa/besar)
-%\input{preset/multilevel-numbering-heading.tex}
-\input{preset/multilevel-numbering-heading-bigfirst.tex}
-```
-
-### _Low Level Numbering_
-
-> [!NOTE]
-> Penomoran _low level_ hanya tersedia untuk _template_ Artikel Ilmiah.
-
-Pada penomoran _low level_, semua _heading_ yang tidak berparagraf tidak memiliki nomor, sedangkan penomoran hanya dipakai untuk _heading_ berparagraf.
-
-<p align="center">
-<img width="33%" src="https://github.com/user-attachments/assets/43458238-55c9-40df-a39a-065264c97b85" />
-</p>
-
-Anda dapat memilih penomoran _low level_ dengan membuang tanda `%` pada `\input{preset/lowlevel-numbering-heading.tex}`, sehingga kodenya menjadi seperti ini.
-
-```tex
-% PILIH SATU ------------------------------------
-% Numbering Alphanumeric
-%\input{preset/alphanumeric-numbering-heading.tex}
-% Numbering Multilevel Number
-%\input{preset/multilevel-numbering-heading.tex}
-% Numbering Hanya untuk Level Rendah
-\input{preset/lowlevel-numbering-heading.tex}
-```
-
-
-
-## Bahasa Sitasi APA ![apacite](https://img.shields.io/badge/apacite-package?style=flat-square&logo=hackthebox&logoColor=white&color=olive)
-
-> Setelan bahasa APA bawaan yang digunakan adalah **Bahasa Campuran**.
-
-Setelan ini tersedia di `main.tex` pada bagian kode seperti ini.
-
-```
-% Bahasa APA 6
-%\input{preset/APA-bahasa-indonesia.tex}
-\input{preset/APA-bahasa-campuran.tex}
-```
-
-### Bahasa Inggris
-
-Gaya sitasi APA yang asli sebenarnya berbahasa Inggris. Untuk memakai APA Bahasa Inggris, berikan tanda `%` pada semua pilihan yang ada sehingga kodenya menjadi seperti ini.
-
-```
-% Bahasa APA 6
-%\input{preset/APA-bahasa-indonesia.tex}
-%\input{preset/APA-bahasa-campuran.tex}
-```
-
-### Bahasa Indonesia
-
-APA pada versi Bahasa Indonesia di _template_ ini akan menerjemahkan semua singkatan dan istilahnya.
-
-Perintah | Istilah Asli (EN) | Terjemahan (ID) | Keterangan
--- | -- | -- | --
-`\refname` / `\bibname` | References / Bibliography | Daftar Pustaka | Judul bagian atau bab referensi.
-`\bibnodate` | n.d. (no date) | t.t. | Singkatan untuk "tanpa tanggal".
-`\BIP` | in press | dalam proses terbit | Karya yang sudah diterima tapi belum naik cetak.
-`\bibmessage` | Message | Pesan | Untuk entri berupa pesan elektronik/komunikasi.
-`\bibcomputersoftware` | Computer software | Perangkat lunak | Kategori perangkat lunak komputer.
-`\bibprogramminglanguage` | Programming language | Bahasa pemrograman | Identitas bahasa pemrograman yang dipakai.
-|||
-`\BOthers` | et al. | dkk. | Singkatan dari "dan kawan-kawan".
-`\BIn` | In | Dalam | Digunakan untuk bab dalam buku kumpulan tulisan.
-`\BED` / `\BEDS` | Ed. / Eds. | Penyunt. | Singkatan untuk Penyunting (Editor).
-`\BTRANS` | Trans. | Penerj. | Singkatan untuk Penerjemah.
-`\BCHAIR` | Chair | Ketua | Biasanya untuk ketua simposium atau konferensi.
-|||
-`\BVOL` / `\BVOLS` | Vol. / Vols. | Jilid | Menunjukkan volume buku.
-`\BNUM` / `\BNUMS` | No. | No. | Menunjukkan nomor edisi jurnal.
-`\BEd` | ed. | ed. | Singkatan untuk "edisi".
-`\BCHAP` | chap. | bab | Menunjuk pada bab spesifik dalam buku.
-`\BPG` | p. | h. | Singkatan "halaman" (tunggal).
-`\BPGS` | pp. | hlm. | Singkatan "halaman" (jamak/rentang).
-|||
-`\BTR` | Tech. Rep. | Lap. Tek. | Singkatan dari Laporan Teknis.
-`\BPhD` | Doctoral dissertation | Disertasi doktor | Karya tulis akhir jenjang S3.
-`\BMTh` | Master's thesis | Tesis magister | Karya tulis akhir jenjang S2.
-`\BUMTh` | Unpub. master's thesis | Tesis magister tidak diterbitkan | Status jika tesis tidak masuk repositori publik.
-|||
-`\BAvailFrom` | Available from | Tersedia dari | Menunjukkan lokasi keberadaan dokumen.
-`\BRetrieved` | Retrieved ... from | Diakses ..., dari | Keterangan tanggal akses situs web.
-`\BRetrievedFrom` | Retrieved from | Diakses dari | Keterangan sumber tanpa tanggal akses.
-
-
-> [!NOTE]
-> Penerjemahan istilah dan singkatan APA dalam Bahasa Indonesia bersifat tidak sempurna. Contohnya bilangan ordinal pada `1st ed.`, `2nd ed.`, `3rd ed.`, `4th ed.` akan tetap tampil seperti itu.
-
-Untuk memakai APA Bahasa Indonesia, buatlah kodenya menjadi seperti ini.
-
-```
-% Bahasa APA 6
-\input{preset/APA-bahasa-indonesia.tex}
-%\input{preset/APA-bahasa-campuran.tex}
-```
-
-### Bahasa Campuran
-
-APA Bahasa Campuran pada _template_ ini hanya menerjemahkan istilah APA-nya saja, sedangkan singkatan akan dipertahankan dengan bahasa aslinya.
-
-Perintah | Istilah Asli (EN) | Terjemahan (ID) | Keterangan
--- | -- | -- | --
-`\refname` / `\bibname` | References / Bibliography | Daftar Pustaka | Judul bagian atau bab referensi.
-`\BIP` | in press | dalam proses terbit | Karya yang sudah diterima tapi belum naik cetak.
-`\bibmessage` | Message | Pesan | Untuk entri berupa pesan elektronik/komunikasi.
-`\bibcomputersoftware` | Computer software | Perangkat lunak | Kategori perangkat lunak komputer.
-`\bibprogramminglanguage` | Programming language | Bahasa pemrograman | Identitas bahasa pemrograman yang dipakai.
-|||
-`\BIn` | In | Dalam | Digunakan untuk bab dalam buku kumpulan tulisan.
-`\BCHAIR` | Chair | Ketua | Biasanya untuk ketua simposium atau konferensi.
-|||
-`\BPhD` | Doctoral dissertation | Disertasi doktor | Karya tulis akhir jenjang S3.
-`\BMTh` | Master's thesis | Tesis magister | Karya tulis akhir jenjang S2.
-`\BUMTh` | Unpub. master's thesis | Tesis magister tidak diterbitkan | Status jika tesis tidak masuk repositori publik.
-|||
-`\BAvailFrom` | Available from | Tersedia dari | Menunjukkan lokasi keberadaan dokumen.
-`\BRetrieved` | Retrieved ... from | Diakses ..., dari | Keterangan tanggal akses situs web.
-`\BRetrievedFrom` | Retrieved from | Diakses dari | Keterangan sumber tanpa tanggal akses.
-
-Untuk memakai APA Bahasa Campuran, buatlah kodenya menjadi seperti ini.
-
-```
-% Bahasa APA 6
-%\input{preset/APA-bahasa-indonesia.tex}
-\input{preset/APA-bahasa-campuran.tex}
-```
-
 
 ## _Compile Mark_
 
@@ -1007,7 +450,7 @@ Untuk memakai APA Bahasa Campuran, buatlah kodenya menjadi seperti ini.
 
 _Compile mark_ hanyalah sebuah tanda berupa tulisan `Di-compile dengan LaTeX pada <TANGGAL>` di bagian paling bawah pada halaman Daftar Pustaka/Referensi. Setelan ini ada di `main.tex` pada bagian dalam _environment_ `document`.
 
-```tex
+```latex
 \begin{document}
 
     ...
@@ -1019,93 +462,135 @@ _Compile mark_ hanyalah sebuah tanda berupa tulisan `Di-compile dengan LaTeX pad
 
 Untuk memunculkan _compile mark_-nya, buanglah tanda `%` di bagian tersebut sehingga kodenya menjadi seperti ini.
 
-```tex
+```latex
 % Compile Mark
 \vfill
 {\footnotesize\noindent Di-\textit{compile} dengan \LaTeX\ pada \tanggalLengkap}
 ```
 
 
-# Cara Penggunaan
+
+<h1 align="center">Cara Penggunaan</h1>
+<img src="https://github.com/user-attachments/assets/d7c36772-1f48-42e6-b410-c3dc7f7bb354" />
 
 ## Mengisi Informasi Penting sebagai Variabel di `variable.tex`
 
-Untuk _template_ **Lembar Jawaban Diskusi**, **Buku Tugas Tutorial**, **Makalah**, dan **Artikel**, bagian `variable.tex` yang perlu Anda isi adalah di _Normal Text Variable_ seperti ini.
+Isilah data-data penting yang dibutuhkan di dalam _file_ `variable.tex`. Isi variabel yang tersedia di antaranya seperti ini.
 
-```tex
-%======================%
-% NORMAL TEXT VARIABLE %
-%======================%
+```latex
+%===============================%
+%     IDENTITAS KARYA TULIS     %
+%===============================%
 
-\newcommand{\judul}{Tugas \skemaTutorial\ \tugasKe}
+% --- Judul ---
+%
+% Gunakan \judul di bawah ini untuk mengganti judul seperti:
+%  - Lembar Jawaban Tutorial Online
+%  - Tugas Tutorial Online 1
+% Menjadi judul apa pun yang Anda inginkan
+%
+\newcommand{\judul}{Judul Tulisan Anda yang Disarankan Tidak Terlalu Panjang, Maksimal 20 Kata Saja}
+\newcommand{\judulENG}{Title of Your Bachelor's Thesis Should Not Be Too Long, Maximum 20 Words Only}
+\newcommand{\judulSebaris}{\begingroup\def\\{ }\judul\endgroup}
 
-% Informasi Mata Kuliah, Sesi, Tugas, dan Tutor
-\newcommand{\skemaTutorial}{Tutorial \textit{Online}}
-\newcommand{\sesiKe}{3}
-\newcommand{\tugasKe}{1}
+% --- Keterangan Maksud atau Tujuan Penulisan Karya Tulis ---
+%
+% Gunakan \keteranganTujuanKarya di bawah ini untuk menulis 
+% pernyataan tujuan dari tulisan yang Anda susun ini.
+%
+% [Contoh] "Diajukan sebagai salah satu syarat untuk memperoleh
+%          gelar Sarjana Sains pada Program Studi ..."
+%
+\newcommand{\tujuanKarya}{Diajukan sebagai salah satu syarat untuk memperoleh gelar \gelarHarapan.}
+
+% --- Email Korespondensi ---
+%
+% Umumnya menggunakan NIM@ecampus. Anda dapat
+% menggantinya dengan e-mail lain jika dibolehkan.
+%
+\newcommand{\emailKorespondensi}{\nimMahasiswa @ecampus.ut.ac.id}
+
+% --- Tanggal dan Tahun ---
+%
+% Gunakan \today untuk tanggal lengkap saat ini.
+% Gunakan \the\year untuk tahun ini.
+%
 \newcommand{\tanggalLengkap}{\today}
 \newcommand{\tahun}{\the\year}
 
-\newcommand{\namaMataKuliah}{Pengendalian Berbasis Desktop}
-\newcommand{\kodeMataKuliah}{STSI9999}
-\newcommand{\KodeMataKuliah}{STSI-9999}
+% --- Tempat dan Tanggal Lengkap ---
+\newcommand{\tempatTanggal}{\daerahMahasiswa, \tanggalLengkap}
 
-\newcommand{\kodeKelas}{256}
 
-\newcommand{\namaTutorPengampu}{Revo Wibowo, S.Pd., M.Pd., M.Sc.}
 
-% Informasi Mahasiswa
+%=============================%
+%     IDENTITAS MAHASISWA     %
+%=============================%===============================%
+% Keterangan Fungsi Variabel
+% [Kosong]  : Semua
+% <-- ENG   : Dokumen Berbahasa Inggris
+% <-- LJM   : Lembar Jawaban
+% <-- BT    : Buku Tugas
+% <-- KTI   : Karya Tulis Ilmiah Sendiri
+% <-- KTIDB : Karya Tulis Ilmiah dengan Bimbingan Tutor/Dosen
+%=============================================================%
+
+% --- Nama & Nomor Induk ---
 \newcommand{\namaMahasiswa}{Yoeru Sandaru}
 \newcommand{\nimMahasiswa}{081298765432}
-\newcommand{\programStudi}{Sains Data}
-\newcommand{\kodeProgramStudi}{/257}
+
+% --- Gelar Akademik yang Ingin Disandang ---
+\newcommand{\gelarHarapan}{Sarjana Sains Data} % <-- KTIDB
+
+% --- Program Studi ---
+\newcommand{\prodi}{Sains Data}
+\newcommand{\prodiENG}{Data Science} % <-- ENG
+
+% --- Fakultas ---
 \newcommand{\fakultas}{Sains dan Teknologi}
-\newcommand{\kodeFakultas}{/127}
-\newcommand{\utDaerah}{UT Medan}
-\newcommand{\kodeUTDaerah}{/28}
-\newcommand{\perguruanTinggi}{Universitas Terbuka}
-```
+\newcommand{\fakultasENG}{Science and Technology} % <-- ENG
 
-Sedangkan pada _template_ **Artikel Ilmiah**, bagian `variable.tex` yang perlu diisi adalah di _Normal Text Variable_ seperti ini.
-
-```tex
-%======================%
-% NORMAL TEXT VARIABLE %
-%======================%
-
-\newcommand{\judul}{Judul Artikel Ilmiah dengan Maksimal Dua Belas Kata}
-
-% Informasi Waktu
-\newcommand{\tanggalLengkap}{\today}
-\newcommand{\tahun}{\the\year}
-
-% Informasi Mahasiswa
-\newcommand{\namaMahasiswa}{Yoeru Sandaru}
-\newcommand{\niMahasiswa}{081298765432}
-\newcommand{\programStudi}{Matematika}
-\newcommand{\fakultas}{Fakultas Sains dan Teknologi}
-\newcommand{\utDaerah}{UT Medan}
-\newcommand{\perguruanTinggi}{Universitas Terbuka}
+% --- Daerah ---
 \newcommand{\daerahMahasiswa}{Medan}
-\newcommand{\negaraMahasiswa}{Indonesia}
+\newcommand{\daerahKampus}{Medan}
+\newcommand{\negaraMahasiswa}{Indonesia} % <-- KTIDB
 
-\newcommand{\emailMahasiswa}{\niMahasiswa @ecampus.ut.ac.id} % Email E-Campus sesuai NIM
+% --- Perguruan Tinggi ---
+\newcommand{\kampus}{Universitas Terbuka}
+\newcommand{\kampusENG}{Indonesia Open University} % <-- ENG
 
-% Informasi Tutor/Dosen Pembimbing
-\newcommand{\namaDosen}{Revo Wibowo}
-\newcommand{\niDosen}{081298765432}
-\newcommand{\programStudiDosen}{Matematika}
-\newcommand{\fakultasDosen}{Fakultas Sains dan Teknologi}
-\newcommand{\utDaerahDosen}{UT Medan}
-\newcommand{\perguruanTinggiDosen}{Universitas Terbuka}
-\newcommand{\daerahDosen}{Medan}
-\newcommand{\negaraDosen}{Indonesia}
 
-\newcommand{\emailDosen}{bowo@ecampus.ut.ac.id}
+
+%===============================%
+%     IDENTITAS TUTOR/DOSEN     %
+%===============================%=============================%
+% Keterangan Fungsi Variabel
+% [Kosong]  : Semua
+% <-- ENG   : Dokumen Berbahasa Inggris
+% <-- LJM   : Lembar Jawaban
+% <-- BT    : Buku Tugas
+% <-- KTI   : Karya Tulis Ilmiah Sendiri
+% <-- KTIDB : Karya Tulis Ilmiah dengan Bimbingan Tutor/Dosen
+%=============================================================%
+
+% --- Nama & Nomor Induk ---
+\newcommand{\namaPembimbing}{Revo Wibowo, S.Pd., M.Pd., M.Sc.}
+\newcommand{\namaPembimbingPolos}{Revo Wibowo}
+\newcommand{\nipPembimbing}{012345678} % <-- KTIDB
+
+% --- Program Studi ---
+\newcommand{\prodiPembimbing}{Sains Data} % <-- KTIDB
+
+% --- Fakultas ---
+\newcommand{\fakultasPembimbing}{Sains dan Teknologi} % <-- KTIDB
+
+% --- Daerah ---
+\newcommand{\daerahPembimbing}{Medan} % <-- KTIDB
+\newcommand{\negaraPembimbing}{Indonesia} % <-- KTIDB
+
+% --- Perguruan Tinggi ---
+\newcommand{\kampusPembimbing}{Universitas Terbuka} % <-- KTIDB
 ```
-
-> [!NOTE]
-> Anda tidak perlu mengubah isi variabel `\judul` pada _template_ **Lembar Jawaban Diskusi** dan **Buku Tugas Tutorial**.
 
 > Format perintahnya adalah seperti ini.
 > ```tex
@@ -1125,17 +610,17 @@ Gantilah isian variabelnya sesuai dengan data Anda dan keperluan Anda, dimulai d
 > Pada _template_ Artikel Ilmiah, ada salah satu variabel yang memuat _email_ mahasiswa seperti ini
 > 
 > ```tex
-> \newcommand{\emailMahasiswa}{\niMahasiswa @ecampus.ut.ac.id} % Email E-Campus sesuai NIM
+> \newcommand{\emailKorespondensi}{\niMahasiswa @ecampus.ut.ac.id} % Email E-Campus sesuai NIM
 > ```
 > 
 > Isian bawaan di atas akan memakai akun _e-campus_ berdasarkan Nomor Induk Mahasiswa. Jika Anda memiliki _e-mail_ pribadi ataupun spesial, Anda dapat menggantinya menjadi seperti contoh ini.
 >
 > ```tex
-> \newcommand{\emailMahasiswa}{sandaruyoe13@gmail.com}
+> \newcommand{\emailKorespondensi}{sandaruyoe13@gmail.com}
 > ```
 >
 > ```tex
-> \newcommand{\emailMahasiswa}{yoe@ecampus.ut.ac.id}
+> \newcommand{\emailKorespondensi}{yoe@ecampus.ut.ac.id}
 > ```
 
 ## Mulai Menulis di _File_ `.tex` dalam _Folder_ `section`
