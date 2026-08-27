@@ -951,10 +951,106 @@ Tulis sarannya di sini.
 <details>
 <summary>Makalah Lanjutan (Skripsi)</summary>
 
+### _Makalah Lanjutan (Skripsi)_
+
+#### Abstrak Bermetadata Bahasa Indonesia
+
+Abstrak bermetada Bahasa Indonesia berada di _file_ `abstrak-id.tex` (`section/abstrak-id.tex`). Di dalamnya sudah diberi tanda batas aman supaya Anda tidak kebablasan atau tak sengaja mengubah penataan Abstrak ber-metadata. Isilah satu paragraf abstrak di dalam `\newcommand{\abstrak}{%` dan kata kuncinya di dalam `\newcommand{\kataKunci}{%`.
+
+```latex
+\chapter*{Abstrak}
+\addcontentsline{toc}{chapter}{Abstrak}
+
+% --- Isi Teks Abstrak Bahasa Indonesia ---
+%
+%     Tulis isi teks abstrak Anda dengan maksimal 250 kata
+%
+\newcommand{\abstrak}{%
+    Tulis abstrak Bahasa Indonesia di dalam sini.
+}
+
+% --- Kata Kunci ---
+%
+%     Maksimal 6 kata, diurutkan dari A sampai Z
+%
+\newcommand{\kataKunci}{%
+    Tulis kata kunci di dalam sini.
+}
+%------------------------ BATAS AMAN ------------------------
+```
+
+#### Abstrak Bermetadata Bahasa Inggris
+
+Abstrak bermetada Bahasa Inggris berada di _file_ `abstract-en.tex` (`section/abstract-en.tex`). Di dalamnya sudah ada tanda batas aman supaya Anda tidak kebablasan atau tak sengaja mengubah penataan Abstrak ber-metadata. Isilah satu paragraf abstrak di dalam `\newcommand{\abstrakENG}{%` dan kata kuncinya di dalam `\newcommand{\kataKunciENG}{%`.
+
+```latex
+\chapter*{\textit{Abstract}}
+\addcontentsline{toc}{chapter}{\textit{Abstract}}
+
+% --- Isi Teks Abstrak Bahasa Inggris ---
+%
+%     Tulis isi teks abstrak Anda dengan maksimal 250 kata
+%
+\newcommand{\abstrakENG}{%
+    Tulis abstrak Bahasa Inggris di dalam sini.
+}
+
+% --- Kata Kunci ---
+%
+%     Maksimal 6 kata, diurutkan dari A sampai Z
+%
+\newcommand{\kataKunciENG}{%
+    Tulis kata kunci di dalam sini.
+}
+%------------------------ BATAS AMAN ------------------------
+```
+
+#### Lembar Pernyataan (Persetujuan, Bebas Plagiasi, Penggunaan AI, Dll.)
+
+> [!NOTE]
+> 
+> Contoh lembar pernyataan diperoleh dari MKKI4450 Lampiran 2 Panduan TAPS: Skema Skripsi yang mungkin kurang ideal untuk langsung digunakan. Ubahlah isinya hingga memuat hal-hal yang perlu dinyatakan dengan transparan, misalnya:
+>
+> - Persetujuan publikasi yang mempersilakan hak kepada kampus atau institusi untuk mengunggah dan mempublikasikan karya tulis ilmiah ke perpustakaan digital.
+>
+> - Janji bahwa data, angka, atau hasil uji yang ditampilkan benar-benar nyata dan bukan hasil manipulasi---dilengkapi dengan pernyataan bahwa penulis siap menanggung segala akibat hukum jika di kemudian hari ditemukan kesalahan fatal atau pemalsuan data.
+>
+> - Pernyataan bahwa penelitian dibuat murni untuk kepentingan akademik atau ilmiah, serta penjelasan bahwa isi penelitian tidak mendapat pengaruh atau tekanan dari pihak sponsor yang dapat merusak objektivitas.
+>
+> - Pernyataan bahwa responden mau terlibat penelitian atas dasar kemauan sendiri tanpa paksaan dan dibolehkan untuk keluar kapan saja; ditambah pula dengan pernyataan peneliti bahwa data responden akan disamarkan demi menjaga privasi.
+>
+> - Pernyataan pemanfaatan akal imitasi (AI). Jika memakainya, diusahakan menyebutkan alat AI/LLM yang digunakan, versi/model, dan kontribusinya dengan jujur (misalnya menggunakan AI untuk membantu proses parafrase, menyusun _outline_ yang perlu dibahas, serta bercurah pikiran untuk meminta saran revisi setelah dokumen hampir selesai guna menyempurnakannya sebelum diserahkan).
+
+#### Kata Pengantar
+
+#### Pendahuluan (Bab 1)
+
+#### Landasan Teori, Kajian Teori, atau Kajian Pustaka (Bab 2)
+
+#### Metode (Bab 3)
+
+#### Hasil dan Pembahasan (Bab 4)
+
+#### Penutup (Bab 5)
+
 </details>
 
 <details>
 <summary>Artikel Ilmiah</summary>
+
+### _Artikel Ilmiah_
+
+#### Abstrak
+
+#### Abstrak Bahasa Inggris (Jika Diwajibkan)
+
+#### Pendahuluan (Bagian 1)
+
+#### Metode atau Kerangka Pikir (Bagian 2)
+
+#### Hasil dan Pembahasan (Bagian 3)
+
+#### Simpulan/Kesimpulan (Bagian 4)
 
 </details>
 
