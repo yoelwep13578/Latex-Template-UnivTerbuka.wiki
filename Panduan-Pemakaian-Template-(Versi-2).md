@@ -623,9 +623,345 @@ Gantilah isian variabelnya sesuai dengan data Anda dan keperluan Anda, dimulai d
 > \newcommand{\emailKorespondensi}{yoe@ecampus.ut.ac.id}
 > ```
 
+
 ## Mulai Menulis di _File_ `.tex` dalam _Folder_ `section`
 
-### Abstrak (Artikel Ilmiah)
+<details>
+<summary>Lembar Jawaban</summary>
+
+### _Lembar Jawaban_
+
+#### Soal
+
+Tulislah soal di dalam _file_ `soal.tex` (`section/soal.tex`) setelah _heading 1_ `\section{Soal}`.
+
+```latex
+% --- Soal ---
+%
+%     Perintah \Soal digunakan agar dapat diterjemah 
+%     saat mengganti bahasa ke Bahasa Indonesia atau 
+%     Bahasa Inggris
+%
+%     \Soal
+%     Soal <--> Questions
+%
+\section{\Soal}
+
+%======================================================%
+%                  TULIS SOAL DI SINI                  %
+%                                                      %
+%          Mulailah menulis dari \subsection           %
+%      \subsection > \subsubsection > \paragraph       %
+%      > \subparagraph                                 %
+%                                                      %
+% Jangan Lupa untuk Menghapus Contoh Soal di Bawah Ini %
+%======================================================%
+
+Tulis dari sini.
+```
+
+#### Jawaban
+
+Tulislah jawaban Anda di dalam _file_ `jawaban.tex` (`section/jawaban.tex`) setelah _heading 1_ `\section{Jawaban}`.
+
+```latex
+% --- Jawaban ---
+%
+%     Perintah \Jawaban digunakan agar dapat diterjemah 
+%     saat mengganti bahasa ke Bahasa Indonesia atau 
+%     Bahasa Inggris
+%
+%     \Jawaban
+%     Jawaban <--> Answers
+%
+\section{\Jawaban}
+
+%=========================================================%
+%                  TULIS JAWABAN DI SINI                  %
+%                                                         %
+%            Mulailah menulis dari \subsection            %
+%        \subsection > \subsubsection > \paragraph        %
+%        > \subparagraph                                  %
+%                                                         %
+% Jangan Lupa untuk Menghapus Contoh Jawaban di Bawah Ini %
+%=========================================================%
+
+Tulis dari sini.
+```
+
+</details>
+
+<details>
+<summary>Buku Tugas</summary>
+
+### _Buku Tugas_
+
+#### Soal
+
+Tulis soalnya di dalam _file_ `soal.tex` (`section/soal.tex`) setelah _heading 1_ `\chapter{Soal}`.
+
+```latex
+% --- Soal ---
+%
+%     Perintah \Soal digunakan agar dapat diterjemah 
+%     saat mengganti bahasa ke Bahasa Indonesia atau 
+%     Bahasa Inggris
+%
+%     \Soal
+%     Soal <--> Questions
+%
+\chapter{\Soal}
+
+%======================================================%
+%                  TULIS SOAL DI SINI                  %
+%                                                      %
+%            Mulailah menulis dari \section            %
+%      \section > \subsection > \subsubsection         %
+%      > \paragraph > \subparagraph                    %
+%                                                      %
+% Jangan Lupa untuk Menghapus Contoh Soal di Bawah Ini %
+%======================================================%
+
+Tulis dari sini.
+```
+
+#### Jawaban
+
+Tulis jawaban Anda di dalam _file_ `jawaban.tex` (`section/jawaban.tex`) setelah _heading 1_ `\chapter{Jawaban}`.
+
+```latex
+% --- Soal ---
+%
+%     Perintah \Soal digunakan agar dapat diterjemah 
+%     saat mengganti bahasa ke Bahasa Indonesia atau 
+%     Bahasa Inggris
+%
+%     \Soal
+%     Soal <--> Questions
+%
+\chapter{\Soal}
+
+%======================================================%
+%                  TULIS SOAL DI SINI                  %
+%                                                      %
+%            Mulailah menulis dari \section            %
+%      \section > \subsection > \subsubsection         %
+%      > \paragraph > \subparagraph                    %
+%                                                      %
+% Jangan Lupa untuk Menghapus Contoh Soal di Bawah Ini %
+%======================================================%
+
+Tulis dari sini.
+```
+
+</details>
+
+<details>
+<summary>Makalah</summary>
+
+### _Makalah_
+
+#### Kata Pengantar
+
+Terdapat contoh isi kata pengantar dalam _file_ `kata-pengantar.tex` (`section/kata-pengantar.tex`). Disarankan Anda menggantinya dengan bahasa dan ungkapan Anda sendiri.
+
+```latex
+% --- Kata Pengantar ---
+%
+%     Kata Pengantar <--> Preface
+%
+\chapter*{\KataPengantar}
+\addcontentsline{toc}{chapter}{\KataPengantar}
+
+%=========================================================%
+%               TULIS KATA PENGANTAR DI SINI              %
+% Jangan Lupa untuk Menghapus Contoh Tulisan di Bawah Ini %
+%                                                         %
+% [TIP] Sebaiknya jangan dibiasakan menulis gelar atau    %
+% jabatan dari nama orang yang dicantumkan di Kata        %
+% Pengantar. Penulisan yang tanpa mengurangi rasa hormat  %
+% adalah dengan menyebutkan perannya.                     %
+%                                                         %
+% Contohnya "Gustin Galunggung, selaku profesor yang      %
+% mengampu mata kuliah ... dan memberi bimbingan ..."     %
+%=========================================================%
+
+Tulis isi kata pengantar di sini.
+
+% --- Tempat, Tanggal, dan Penulis ---
+\vfill
+\hfill\begin{tabular}{@{}c@{}} 
+    \daerahMahasiswa, \tanggalLengkap \vspace{.2cm} \\
+    \vspace*{2.1cm} \\ % <-- Setinggi Meterai Rp10.000
+    \namaMahasiswa
+\end{tabular}
+\vfill
+```
+
+> [!CAUTION]
+>
+> Jangan mengubah atau menghapus kode bagian ini karena digunakan untuk memunculkan daerah, tanggal, dan nama di akhir.
+>
+> ```latex
+> % --- Tempat, Tanggal, dan Penulis ---
+> \vfill
+> \hfill\begin{tabular}{@{}c@{}} 
+>     \daerahMahasiswa, \tanggalLengkap \vspace{.2cm} \\
+>     \vspace*{2.1cm} \\ % <-- Setinggi Meterai Rp10.000
+>     \namaMahasiswa
+> \end{tabular}
+> \vfill
+> ```
+
+#### Pendahuluan (Bab 1)
+
+Isilah pendahuluan dalam _file_ `pendahuluan.tex` (`section/pendahuluan`). Di dalamnya sudah disiapkan tiga subbab `\section` ini:
+
+- Latar Belakang (`\section{Latar Belakang}`)
+- Rumusan Masalah (`\section{Rumusan Masalah}`)
+- Tujuan (`\section{Tujuan}`)
+
+Anda bisa mengganti nama subbab dalam `\section` tersebut atau menambah subbab lain (misalnya Manfaat) dengan membuat `\section` baru.
+
+```latex
+% --- Pendahuluan ---
+%
+%     Pendahuluan <--> Introduction
+%
+\chapter{Pendahuluan}
+
+%=========================================================%
+%              TULIS ISI PENDAHULUAN DI SINI              %
+% Jangan Lupa untuk Menghapus Contoh Tulisan di Bawah Ini %
+%=========================================================%
+
+\section{Latar Belakang}
+
+Tulis isi latar belakang di sini.
+
+\section{Rumusan Masalah}
+
+Tulis isi rumusan masalah di sini.
+
+\section{Tujuan}
+
+Tulis tujuan penulisan makalah di sini.
+```
+
+#### Kajian Teori, Kajian Pustaka, atau Landasan Teori (Bab 2)
+
+Tulislah isi kajian teori, kajian pustaka, atau landasan teori di _file_ `kajian-teori.tex` (`section/kajian-teori.tex`).
+
+```latex
+% --- Kajian Teori, Kajian Pustaka, Metode, Kerangka Pikir ---
+%
+%     Pilihlah judul untuk Bab 2 sesuai kebutuhan
+%
+%     Kajian Teori <--> Theoretical Framework
+%     Kajian Pustaka <--> Literature Review
+%
+%     Kerangka Pikir <--> Conceptual Framework,
+%                         Theoretical and Conceptual Framework
+%
+%     Metode <--> Method
+%     Metode Penelitian <--> Research Method
+%     Metodologi <--> Methodology
+%     Metodologi Penelitian <--> Research Methodology
+%
+\chapter{Kajian Teori}
+
+%=========================================================%
+%                TULIS KAJIAN TEORI DI SINI               %
+% Jangan Lupa untuk Menghapus Contoh Tulisan di Bawah Ini %
+%=========================================================%
+
+Tulis kajian teori, kajian pustaka, landasan teori, atau teori penguatnya dari sini.
+```
+
+Judul bab yang dipakai adalah Kajian Teori. Anda bisa mengganti nama subbabnya dengan mengubah nama `Kajian Teori` dari `\chapter{Kajian Teori}` dengan "Kajian Pustaka", "Landasan Teori", atau lainnya.
+
+#### Pembahasan (Bab 3)
+
+Tulislah isi bab pembahasan di _file_ `pembahasan.tex` (`section/pembahasan.tex`).
+
+```latex
+% --- Pembahasan ---
+%
+%     Pilihlah judul sesuai kebutuhan
+%
+%     Pembahasan <--> Discussion
+%     Hasil dan Pembahasan <--> Results and Discussion
+%     Hasil Temuan dan Pembahasan <--> Findings & Discussion
+%
+\chapter{Pembahasan}
+
+%=========================================================%
+%               TULIS ISI PEMBAHASAN DI SINI              %
+% Jangan Lupa untuk Menghapus Contoh Tulisan di Bawah Ini %
+%=========================================================%
+
+Tulis pembahasan dari sini.
+```
+
+Judul bab yang dipakai adalah Pembahasan. Anda bisa mengganti nama subbabnya dengan mengubah nama `Pembahasan` dari `\chapter{Pembahasan}` dengan "Hasil dan Pembahasan" atau "Hasil Temuan dan Pembahasan".
+
+#### Penutup (Bab 4)
+
+Tulislah isi penutup di _file_ `penutup.tex` (`section/penutup.tex`). Dalamnya sudah disiapkan subbab `\section` Kesimpulan dan Saran. Anda bisa mengganti nama subjudul, menghapus, atau menambah sesuai keperluan.
+
+```latex
+% --- Penutup ---
+%
+%     Penutup <--> Closure
+%
+\chapter{Penutup}
+
+%=========================================================%
+%                  TULIS PENUTUP DI SINI                  %
+% Jangan Lupa untuk Menghapus Contoh Tulisan di Bawah Ini %
+%=========================================================%
+
+\section{Kesimpulan}
+
+Tulis isi kesimpulan di sini.
+
+\section{Saran}
+
+Tulis sarannya di sini.
+```
+
+> Subbab Saran biasanya bersifat opsional (boleh ada atau tidak). Jika benar-benar tidak memerlukan subbab Saran, hapuslah subbab Kesimpulan (`\section{Kesimpulan}`) dan langsung tulis isi kesimpulannya di dalam bab.
+>
+> ```latex
+> % --- Penutup ---
+> %
+> %     Penutup <--> Closure
+> %
+> \chapter{Penutup}
+> 
+> %=========================================================%
+> %                  TULIS PENUTUP DI SINI                  %
+> % Jangan Lupa untuk Menghapus Contoh Tulisan di Bawah Ini %
+> %=========================================================%
+> 
+> Tulis penutup (kesimpulan) dari sini.
+> ```
+</details>
+
+<details>
+<summary>Makalah Lanjutan (Skripsi)</summary>
+
+</details>
+
+<details>
+<summary>Artikel Ilmiah</summary>
+
+</details>
+
+
+
+
+### Abstrak
 
 Bagian Abstrak berada di `section/abstrak.tex` dengan isi seperti ini.
 
