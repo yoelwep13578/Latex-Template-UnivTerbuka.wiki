@@ -802,7 +802,12 @@ Tulis isi kata pengantar di sini.
 \vfill
 ```
 
-> [!CAUTION]
+> <picture>
+> <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/1546f3ef-29bf-40ff-93ca-3398fff61168" />
+> <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/2664c121-d79f-4183-b679-d5fb326188b3" />
+> <img width="16" />
+> </picture>
+> Caution
 >
 > Jangan mengubah atau menghapus kode bagian ini karena digunakan untuk memunculkan daerah, tanggal, dan nama di akhir.
 >
@@ -1011,7 +1016,12 @@ Abstrak bermetada Bahasa Inggris berada di _file_ `abstract-en.tex` (`section/ab
 
 #### Lembar Pernyataan (Persetujuan, Bebas Plagiasi, Penggunaan AI, Dll.)
 
-> [!NOTE]
+> <picture>
+> <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/e56df807-3841-4c26-868d-9886b6b1fd0b" />
+> <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/9cfe7a43-02f9-41b3-80dd-ba5c5881ff53" />
+> <img width="16" />
+> </picture>
+> Note
 > 
 > Contoh lembar pernyataan diperoleh dari MKKI4450 Lampiran 2 Panduan TAPS: Skema Skripsi yang berisi pernyataan bebas plagiasi. Mungkin saja kurang ideal untuk langsung digunakan, disarankan isinya diubah hingga ikut memuat hal-hal yang perlu dinyatakan dengan transparan selain masalah plagiasi, misalnya:
 >
@@ -1058,7 +1068,12 @@ Tulis isi kata pengantar di sini.
 \vfill
 ```
 
-> [!CAUTION]
+> <picture>
+> <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/1546f3ef-29bf-40ff-93ca-3398fff61168" />
+> <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/2664c121-d79f-4183-b679-d5fb326188b3" />
+> <img width="16" />
+> </picture>
+> Caution
 >
 > Jangan hapus bagian kode ini karena digunakan untuk memunculkan tempat, tanggal, bidang penandatanganan, dan nama penulis.
 >
@@ -1163,7 +1178,12 @@ Uraikan rangka pemikirannya di sini.
 Tuliskan kesimpulan atau jawaban sementara di sini.
 ```
 
-> [!NOTE]
+> <picture>
+> <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/e56df807-3841-4c26-868d-9886b6b1fd0b" />
+> <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/9cfe7a43-02f9-41b3-80dd-ba5c5881ff53" />
+> <img width="16" />
+> </picture>
+> Note
 >
 > Jika penelitiannya bukan menggunakan metode kuantitatif (memakai perhitungan angka), Anda bisa membuang subjudul `\section{Hipotesis}` beserta teks di dalamnya.
 
@@ -1322,7 +1342,12 @@ Uraikan saran di sini.
 
 #### Lampiran
 
-> [!NOTE]
+> <picture>
+> <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/e56df807-3841-4c26-868d-9886b6b1fd0b" />
+> <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/9cfe7a43-02f9-41b3-80dd-ba5c5881ff53" />
+> <img width="16" />
+> </picture>
+> Note
 > 
 > _Template_ ini langsung memunculkan bab lampiran. Jika penelitiannya tidak mengandung data dari hasil terjun ke lapangan, pameran surat perizinan, atau memang tidak membutuhkan lampiran, Anda bisa menyembunyikan Lampiran dengan memberi _comment_ `\include{section/lampiran.tex}` di _file_ `main.tex`.
 >
@@ -1365,232 +1390,142 @@ Tulis dan tambahkan lampiran ke dalam _file_ `lampiran.tex` (`section/lampiran.t
 
 #### Abstrak
 
+Abstrak dapat diisi di dalam _file_ `abstrak.tex` (`section/abstrak.tex`).
+
+```latex
+%==========================%
+%     BAHASA INDONESIA     %
+%==========================%
+
+% --- Isi Teks Abstrak Bahasa Indonesia ---
+%
+%     Tulis isi teks abstrak Anda dengan maksimal 250 kata
+%
+\newcommand{\abstrak}{%
+    Tulis isi abstrak di dalam sini.
+}
+
+% --- Kata Kunci ---
+%
+%     Maksimal 6 kata, diurutkan dari A sampai Z
+%
+\newcommand{\kataKunci}{Tulis kata kunci di dalam sini.}
+```
+
 #### Abstrak Bahasa Inggris (Jika Diwajibkan)
+
+Jika diwajibkan memakai abstrak Bahasa Inggris, hilangkan _comment_ pada `\newcommand{\abstrakENG}` dan `\newcommand{\kataKunciENG}`, kemudian lanjutkan menulis isi abstrak sampai batas aman.
+
+```latex
+%========================%
+%     BAHASA INGGRIS     %
+%========================%
+
+% --- Isi Teks Abstrak Bahasa Inggris ---
+%
+%     Tulis isi teks abstrak Anda dengan maksimal 250 kata
+%
+\newcommand{\abstrakENG}{%
+    Tulislah abstrak Bahasa Inggris di dalam sini.
+}
+
+% --- Kata Kunci ---
+%
+%     Maksimal 6 kata, diurutkan dari A sampai Z
+%
+\newcommand{\kataKunciENG}{analysis, appropriateness, article, e-commerce, qualitative}
+
+%------------------------ BATAS AMAN ------------------------
+```
 
 #### Pendahuluan (Bagian 1)
 
+Isilah bagian pendahuluan di dalam _file_ `pendahuluan.tex` (`section/pendahuluan.tex`).
+
+```latex
+\section{Pendahuluan}
+%======================================================%
+%               TULIS PENDAHULUAN DI SINI              %
+%                                                      %
+%          Mulailah menulis dari \subsection           %
+%      \subsection > \subsubsection > \paragraph       %
+%      > \subparagraph                                 %
+%                                                      %
+%   Jangan Lupa untuk Menghapus Contoh di Bawah Ini    %
+%======================================================%
+
+Tulis isi pendahuluan dari sini.
+```
+
 #### Metode atau Kerangka Pikir (Bagian 2)
+
+Metode atau kerangka pikir dapat diisi di dalam _file_ `metode-kerangka-pikir.tex` (`section/metode-kerangka-pikir.tex`). Nama bagian kedua dapat Anda pilih sendiri antara Metode atau Kerangka Pikir. Jika ingin menggunakan Kerangka Pikir, gantilah `Metode` pada bagian `\section{Metode}` dengan Kerangka Pikir.
+
+```latex
+%
+% Tulisan "Metode" dapat diganti menjadi "Kerangka Pikir"
+%
+\section{Metode}
+%======================================================%
+%       TULIS METODE ATAU KERANGKA PIKIR DI SINI       %
+%                                                      %
+%          Mulailah menulis dari \subsection           %
+%      \subsection > \subsubsection > \paragraph       %
+%      > \subparagraph                                 %
+%                                                      %
+% Jangan Lupa untuk Menghapus Contoh Soal di Bawah Ini %
+%======================================================%
+
+Tulis metode atau kerangka pikir dari sini.
+```
 
 #### Hasil dan Pembahasan (Bagian 3)
 
+Isilah bagian hasil dan pembahasan di _file_ `hasil-dan-pembahasan.tex` (`section/hasil-dan-pembahasan.tex`). _File_ ini memiliki contoh subbagian untuk gambaran pada jenis karya tulisnya. Jika karya tulis berkaitan dengan Metode Penelitian, isinya biasanya ditemani dengan subbagian `\subsection` Hasil dan subbagian `\subsection` Pembahasan. 
+
+Jika karya tulisnya konseptual yang mengandalkan Kerangka Pikir, nama bagian `\section` dapat diganti menjadi Pembahasan, lalu subbagiannya adalah jawaban atas rumusan masalah dari bagian Pendahuluan.
+
+```latex
+\section{Hasil dan Pembahasan}
+%======================================================%
+%          TULIS HASIL DAN PEMBAHASAN DI SINI          %
+%                                                      %
+%          Mulailah menulis dari \subsection           %
+%      \subsection > \subsubsection > \paragraph       %
+%      > \subparagraph                                 %
+%                                                      %
+% Jangan Lupa untuk Menghapus Contoh Soal di Bawah Ini %
+%======================================================%
+
+Tulis hasil dan pembahasannya dari sini.
+```
+
 #### Simpulan/Kesimpulan (Bagian 4)
+
+Tulislah isi bagian kesimpulan di dalam _file_ `simpulan.tex` (`section/simpulan.tex`). Nama bagian 4 yang dipakai ini adalah Kesimpulan dan Saran. Anda bisa menggantinya menjadi Simpulan, Kesimpulan, atau lainnya dengan mengganti tulisan `Kesimpulan dan Saran` pada kode `\section{Kesimpulan dan Saran}`.
+
+```latex
+%
+% "Simpulan dan Saran" dapat diganti menjadi "Simpulan dan Rekomendasi",
+% "Simpulan", atau "Kesimpulan"
+%
+\section{Simpulan dan Saran}
+%======================================================%
+%        TULIS SIMPULAN DAN/ATAU SARAN DI SINI         %
+%                                                      %
+%          Mulailah menulis dari \subsection           %
+%      \subsection > \subsubsection > \paragraph       %
+%      > \subparagraph                                 %
+%                                                      %
+% Jangan Lupa untuk Menghapus Contoh Soal di Bawah Ini %
+%======================================================%
+
+Tulis isi kesimpulan dan saran dari sini.
+```
 
 </details>
 
 
-
-
-### Abstrak
-
-Bagian Abstrak berada di `section/abstrak.tex` dengan isi seperti ini.
-
-```tex
-\begin{abstract}
-    \itshape\noindent\normalsize
-    % Tulis Abstrak Bahasa Indonesia di Sini
-    Abstrak merupakan rangkuman dari isi tulisan dalam format yang sangat singkat, terdiri dari satu paragraf dengan jumlah kata 150--200 kata. Abstrak memberikan informasi yang jelas tentang isi artikel dengan menunjukkan hasil utama yang diperoleh beserta kesimpulannya. Abstrak bukan ringkasan dari isi artikel sehingga tidak memuat tabel, gambar, dan daftar pustaka.
-    
-    \vspace{\baselineskip}\normalfont\noindent\footnotesize
-    % Tulis Kata Kuncinya di Sini
-    \textbf{Kata Kunci}: Tiga sampai lima kata kunci yang ditulis dengan huruf kecil dan berurut sesuai abjad
-\end{abstract}
-
-%=================================%
-%      ABSTRAK BAHASA INGGRIS     %
-% Dapat digunakan jika diperlukan %
-%=================================%
-
-%\begin{otherlanguage}{english}
-%\begin{abstract}
-%    \itshape\noindent\normalsize
-%    % Tulis Abstrak Bahasa Inggris di Sini
-%    An abstract is a summary of the content of a paper in a very concise format, consisting of one paragraph with 150-200 words. The abstract provides clear information about the content of the article by presenting the main results obtained and their conclusions. The abstract is not a summary of the content of the article, so it does not include tables, figures, or references.
-%    
-%    \vspace{\baselineskip}\normalfont\itshape\noindent\footnotesize
-%    % Tulis Kata Kuncinya di Sini
-%    \textbf{Keywords}: Three to five keywords written in lowercase letters and listed in alphabetical order
-%\end{abstract}
-%\end{otherlanguage}
-```
-
-#### Satu Abstrak: Bahasa Indonesia
-
-<p align="center">
-<img width="70%" src="https://github.com/user-attachments/assets/6a977461-2311-4cd5-87a5-4985e7c186ff" />
-</p>
-
-Untuk menulis satu abstrak saja, cukup tulis saja mengikuti format ini.
-
-```tex
-\begin{abstract}
-    \itshape\noindent\normalsize
-    % Tulis Abstrak Bahasa Indonesia di Sini
-    Tulis abstraknya di sini.
-    
-    \vspace{\baselineskip}\normalfont\noindent\footnotesize
-    % Tulis Kata Kuncinya di Sini
-    \textbf{Kata Kunci}: Tulis kata kunci di sini.
-\end{abstract}
-```
-
-#### Dua Abstrak: Bahasa Indonesia dan Bahasa Inggris
-
-<p align="center">
-<img width="70%" src="https://github.com/user-attachments/assets/ebeb4079-ceb2-4ed2-a265-0db4159d5301" />
-</p>
-
-Untuk memakai dua abstrak (Bahasa Indonesia dan Bahasa Inggris), buanglah tanda `%` pada bagian yang memuat abstrak Bahasa Inggris sehingga kodenya menjadi seperti ini.
-
-```tex
-%=================================%
-%      ABSTRAK BAHASA INGGRIS     %
-% Dapat digunakan jika diperlukan %
-%=================================%
-
-\begin{otherlanguage}{english}
-\begin{abstract}
-    \itshape\noindent\normalsize
-    % Tulis Abstrak Bahasa Inggris di Sini
-    An abstract is a summary of the content of a paper in a very concise format, consisting of one paragraph with 150-200 words. The abstract provides clear information about the content of the article by presenting the main results obtained and their conclusions. The abstract is not a summary of the content of the article, so it does not include tables, figures, or references.
-    
-    \vspace{\baselineskip}\normalfont\itshape\noindent\footnotesize
-    % Tulis Kata Kuncinya di Sini
-    \textbf{Keywords}: Three to five keywords written in lowercase letters and listed in alphabetical order
-\end{abstract}
-\end{otherlanguage}
-```
-
-Tulislah isi abstrak berbahasa Inggris dengan mengikuti format seperti ini.
-
-```tex
-%=================================%
-%      ABSTRAK BAHASA INGGRIS     %
-% Dapat digunakan jika diperlukan %
-%=================================%
-
-\begin{otherlanguage}{english}
-\begin{abstract}
-    \itshape\noindent\normalsize
-    % Tulis Abstrak Bahasa Inggris di Sini
-    Tulis abstrak berbahasa Inggris di sini.
-    
-    \vspace{\baselineskip}\normalfont\itshape\noindent\footnotesize
-    % Tulis Kata Kuncinya di Sini
-    \textbf{Keywords}: Tulis kata kunci berbahasa Inggris di sini.
-\end{abstract}
-\end{otherlanguage}
-```
-
-
-### Kata Pengantar (Makalah)
-
-Bagian Kata Pengantar berada di `section/kata-pengantar.tex` dengan isian seperti ini.
-
-```tex
-\chapter*{Kata Pengantar}
-
-%=========================================================%
-%               TULIS KATA PENGANTAR DI SINI              %
-% Jangan Lupa untuk Menghapus Contoh Tulisan di Bawah Ini %
-%=========================================================%
-
-Puji syukur kehadirat Tuhan Yang Maha Esa atas rahmat dan karunia-Nya, sehingga penulis dapat menyelesaikan makalah dengan judul ``\judul'' ini dengan baik dan tepat waktu. Makalah ini disusun untuk memenuhi tugas ke-\tugasKe\ mata kuliah \namaMataKuliah.
-
-Penyusunan makalah ini tidak lepas dari bimbingan dan bantuan dari berbagai pihak. Oleh karena itu, pada kesempatan ini penulis ingin mengucapkan terima kasih yang sebesar-besarnya kepada:
-
-\begin{enumerate}[]
-    \item \namaTutorPengampu, selaku tutor mata kuliah \namaMataKuliah yang telah memberikan materidan arahan selama proses penyusunan makalah ini.
-    \item Orang tua dan keluarga yang selalu memberikan dukungan moral dan material.
-    \item Teman-teman komunitas Prodi \programStudi\  yang telah bekerja sama,  memberi saran, dan berbagi ilmu.
-    \item Semua pihak yang tidak dapat penulis sebutkan satu per satu, atas kontribusi dan dukungannya.
-\end{enumerate}
-
-Penulis menyadari bahwa makalah ini masih jauh dari sempurna. Oleh karena itu, kritik dan saran yang membangun dari pembaca sangat penulis harapkan demi perbaikan di masa mendatang. Semoga makalah ini dapat memberikan manfaat serta wawasan bagi pembaca.
-
-\vfill
-\hfill \daearhMahasiswa, \tanggalLengkap
-
-\linesskip{1}
-
-\hfill \namaMahasiswa
-\vfill
-```
-
-Tulislah isi kata pengantar dengan mengikuti format seperti ini.
-
-```tex
-\chapter*{Kata Pengantar}
-
-%=========================================================%
-%               TULIS KATA PENGANTAR DI SINI              %
-% Jangan Lupa untuk Menghapus Contoh Tulisan di Bawah Ini %
-%=========================================================%
-
-Tulis di sini.
-
-\vfill
-\hfill \daearhMahasiswa, \tanggalLengkap
-
-\linesskip{1}
-
-\hfill \namaMahasiswa
-\vfill
-```
-
-> [!CAUTION]
-> Jangan hapus bagian akhir ini karena digunakan untuk menampilkan nama kota, tanggal, dan nama Anda.
-> 
-> ```tex
-> \vfill
-> \hfill \daearhMahasiswa, \tanggalLengkap
-> 
-> \linesskip{1}
-> 
-> \hfill \namaMahasiswa
-> \vfill
-> ```
-
-
-### Pendahuluan, Kajian Teori, Pembahasan, Penutup, dan Bagian Lainnya
-
-Untuk bagian-bagian ini, Anda hanya perlu menulis isi tulisan Anda di bawah bagian petunjuk seperti ini.
-
-```tex
-%============================================================%
-%               TULIS ISI <NAMA BAGIAN> DI SINI              %
-%   Jangan Lupa untuk Menghapus Contoh Tulisan di Bawah Ini  %
-%============================================================%
-
-Tulis di sini.
-
-```
-
-> [!TIP]
-> Untuk _template_ **Makalah**, ada kalanya makalah bagian kedua memakai **Kajian Pustaka**, **Kerangka Pikir**, atau **Metode** alih-alih **Kajian Teori**. Nama bagian tersebut berada di baris 1 seperti ini.
-> 
-> ```tex
-> \chapter{Kajian Teori}
-> ```
-> 
-> Anda dapat mengganti `Kajian Teori` dengan nama lain sesuai keperluan.
-
-> [!TIP]
-> Untuk _template_ **Artikel**, ada kalanya makalah bagian kedua memakai **Kajian Pustaka**, **Kerangka Pikir**, atau **Metode** alih-alih **Kajian Teori**. Nama bagian tersebut berada di baris 1 seperti ini.
-> 
-> ```tex
-> \section{Kajian Teori}
-> ```
-> 
-> Anda dapat mengganti `Kajian Teori` dengan nama lain sesuai keperluan.
-
-> [!TIP]
-> Untuk _template_ **Artikel Ilmiah**, ada kalanya bagian kedua memakai nama **Kerangka Pikir**, **Kajian Pustaka**, **Kajian Teori**, atau lainnya alih-alih **Metode**. Nama bagian tersebut berada di baris 1 seperti ini.
-> 
-> ```tex
-> \section{Metode}
-> ```
-> 
-> Anda dapat mengganti `Metode` dengan nama lain sesuai keperluan.
 
 <p align="center">
 <img width="250" alt="Kucing Pasir Proyek" src="https://github.com/user-attachments/assets/336a366c-9603-40de-8e9b-50e223eca2c7" />
