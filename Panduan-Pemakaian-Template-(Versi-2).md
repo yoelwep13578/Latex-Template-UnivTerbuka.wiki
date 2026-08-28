@@ -109,9 +109,13 @@ variable.tex ## Penyimpan data penting
 
   - `kajian-teori.tex` adalah bagian Kajian Teori atau Kajian Pustaka. Tulislah isi kajian teori/pustaka di _file_ ini. Anda juga bisa mengganti namanya menjadi Kajian Pustaka dengan mengubah `\chapter{Kajian Teori}` menjadi `\chapter{Kajian Pustaka}` jika diperlukan.
 
+  - `metode.tex` adalah bagian Pembahasan. Tulislah isi metode di _file_ ini.
+
   - `pembahasan.tex` adalah bagian Pembahasan. Tulislah isi pembahasan di _file_ ini.
 
   - `penutup.tex` adalah bagian Penutup. Tulislah isi penutup di _file_ ini.
+
+  - `ucapan-terima-kasih.tex` adalah bagian Ucapan Terima Kasih atas bantuan yang Anda terima selama proses penyusunan karya tulis ilmiah. Tulislah isi ucapan terima kasih di _file_ ini.
 
   - `lampiran.tex` adalah bagian Lampiran. Lampiran dapat dipakai untuk memuat data atau dokumen pendukung yang terlalu panjang atau detail jika dimasukkan ke dalam teks utama.
 
@@ -146,7 +150,7 @@ variable.tex ## Penyimpan data penting
      > % --------------------------------------
      > ```
 
-  - `lembar-pernyataan-anti-plagiasi` adalah bagian Lembar Pernyataan untuk menunjukkan bahwa karya tulis ini ditulis oleh Anda (baik sebagai penulis atau rangkap kerja juga sebagai peneliti) serta tidak plagiat. Tidak plagiat bukan berarti 0% karena sesungguhnya penulis dituntut menggunakan sumber referensi, dan itu artinya tidak 100% original. Originalitas hanyalah banyak pencolongan yang sulit dideteksi. Anda boleh mengubah atau menulis kembali lembar pernyataan bebas plagiasi sesuai kebutuhan di _file_ ini.
+  - `lembar-pernyataan.tex` adalah bagian Lembar Pernyataan untuk menunjukkan bahwa karya tulis ini ditulis oleh Anda (baik sebagai penulis atau rangkap kerja juga sebagai peneliti) serta tidak plagiat. Tidak plagiat bukan berarti 0% karena sesungguhnya penulis dituntut menggunakan sumber referensi, dan itu artinya tidak 100% original. Originalitas hanyalah banyak pencolongan yang sulit dideteksi. Anda boleh mengubah atau menulis kembali lembar pernyataan bebas plagiasi sesuai kebutuhan di _file_ ini.
 
      > Jika ada tempat tanggal lahir, nama, dan nomor induk yang diharuskan tulis tangan, Anda bisa mengubah pengisian otomatisnya menjadi titik-titik dengan membuka _comment_ (tanda persen yang menghalangi di depan) `\renewcommand` kode ini:
      >
@@ -173,7 +177,7 @@ variable.tex ## Penyimpan data penting
 
   - `hasil-dan-pembahasan.tex` adalah bagian Hasil dan Pembahasan. Tulislah isinya di _file_ ini.
 
-  - `kesimpulan-dan-saran.tex` adalah bagian yang mirip dengan Penutup. Tulislah isinya di _file_ ini. Anda juga bisa mengganti namanya menjadi Penutup dengan mengubah `Kesimpulan dan Saran` pada bagian `\chapter{Kesimpulan dan Saran}` jika diperlukan.
+  - `penutup.tex` adalah bagian Penutup yang dinamai dengan bab Kesimpulan dan Saran. Tulislah isinya di _file_ ini. Anda juga bisa mengganti namanya menjadi Penutup dengan mengubah `Kesimpulan dan Saran` pada bagian `\chapter{Kesimpulan dan Saran}` jika diperlukan.
 
   - `lampiran.tex` adalah bagian Lampiran. Lampiran dapat dipakai untuk memuat data atau dokumen pendukung yang terlalu panjang atau detail jika dimasukkan ke dalam teks utama.
 
@@ -1009,7 +1013,7 @@ Abstrak bermetada Bahasa Inggris berada di _file_ `abstract-en.tex` (`section/ab
 
 > [!NOTE]
 > 
-> Contoh lembar pernyataan diperoleh dari MKKI4450 Lampiran 2 Panduan TAPS: Skema Skripsi yang mungkin kurang ideal untuk langsung digunakan. Ubahlah isinya hingga memuat hal-hal yang perlu dinyatakan dengan transparan, misalnya:
+> Contoh lembar pernyataan diperoleh dari MKKI4450 Lampiran 2 Panduan TAPS: Skema Skripsi yang berisi pernyataan bebas plagiasi. Mungkin saja kurang ideal untuk langsung digunakan, disarankan isinya diubah hingga ikut memuat hal-hal yang perlu dinyatakan dengan transparan selain masalah plagiasi, misalnya:
 >
 > - Persetujuan publikasi yang mempersilakan hak kepada kampus atau institusi untuk mengunggah dan mempublikasikan karya tulis ilmiah ke perpustakaan digital.
 >
@@ -1023,15 +1027,334 @@ Abstrak bermetada Bahasa Inggris berada di _file_ `abstract-en.tex` (`section/ab
 
 #### Kata Pengantar
 
+Isilah kata pengantar di dalam _file_ `kata-pengantar.tex` (`section/kata-pengantar.tex`). Tersedia contoh kata pengantar di dalamnya yang bisa dijadikan dasar untuk menulis dengan kata-kata Anda sendiri.
+
+```latex
+\chapter*{Kata Pengantar}
+\addcontentsline{toc}{chapter}{Kata Pengantar}
+
+%=========================================================%
+%               TULIS KATA PENGANTAR DI SINI              %
+% Jangan Lupa untuk Menghapus Contoh Tulisan di Bawah Ini %
+%                                                         %
+% [TIP] Sebaiknya jangan dibiasakan menulis gelar atau    %
+% jabatan dari nama orang yang dicantumkan di Kata        %
+% Pengantar. Penulisan yang tanpa mengurangi rasa hormat  %
+% adalah dengan menyebutkan perannya.                     %
+%                                                         %
+% Contohnya "Gustin Galunggung, selaku profesor yang      %
+% mengampu mata kuliah ... dan memberi bimbingan ..."     %
+%=========================================================%
+
+Tulis isi kata pengantar di sini.
+
+% --- Tempat, Tanggal, dan Penulis ---
+\vfill
+\hfill\begin{tabular}{@{}c@{}} 
+    \daerahMahasiswa, \tanggalLengkap \vspace{.2cm} \\
+    \vspace*{2.1cm} \\ % <-- Setinggi Meterai Rp10.000
+    \namaMahasiswa
+\end{tabular}
+\vfill
+```
+
+> [!CAUTION]
+>
+> Jangan hapus bagian kode ini karena digunakan untuk memunculkan tempat, tanggal, bidang penandatanganan, dan nama penulis.
+>
+> ```latex
+> % --- Tempat, Tanggal, dan Penulis ---
+> \vfill
+> \hfill\begin{tabular}{@{}c@{}} 
+>     \daerahMahasiswa, \tanggalLengkap \vspace{.2cm} \\
+>     \vspace*{2.1cm} \\ % <-- Setinggi Meterai Rp10.000
+>     \namaMahasiswa
+> \end{tabular}
+> \vfill
+> ```
+
 #### Pendahuluan (Bab 1)
+
+Isilah bab pendahuluan di dalam _file_ `pendahuluan.tex` (`section/pendahuluan.tex`). Dalamnya sudah disiapkan subbab `\section` Latar Belakang, Rumusan Masalah, Tujuan Penelitian, dan Manfaat Penelitian. Anda bisa mengganti atau mengurangi subbab `\section` sesuai keperluan.
+
+```latex
+\chapter{Pendahuluan}
+
+%=========================================================%
+%              TULIS ISI PENDAHULUAN DI SINI              %
+% Jangan Lupa untuk Menghapus Contoh Tulisan di Bawah Ini %
+%          (Termasuk Panduan di Setiap Subbabnya)         %
+% Contoh Teks Dapat Di-comment dengan Tanda "%" di Depan  %
+%   jika Ingin Mempertahankan Panduan di Dalam File Ini   %
+%=========================================================%
+
+% --- Latar Belakang Masalah ---
+\section{Latar Belakang}
+
+Tulis latar belakang masalah di sini.
+
+
+
+% --- Rumusan Masalah ---
+\section{Rumusan Masalah}
+
+Tulis rumusan masalahnya di sini.
+
+
+
+% --- Tujuan Penelitian ---
+\section{Tujuan Penelitian}
+
+Tulis tujuan penelitian di sini.
+
+
+
+% --- Manfaat Penelitian ---
+\section{Manfaat Penelitian}
+
+Tulis manfaat penelitian di sini.
+```
 
 #### Landasan Teori, Kajian Teori, atau Kajian Pustaka (Bab 2)
 
+Tulislah landasan teori, kajian teori, atau kajian pustaka di _file_ `landasan-teori.tex` (`section/landasan-teori.tex`). Nama bab `\chapter` yang digunakan adalah Landasan Teori (`\chapter{Landasan Teori}`). Jika kebutuhannya berbeda, Anda bisa mengganti nama bab `Landasan Teori` dengan Kajian Teori, Kajian Pustaka, atau lainnya.
+
+Bab Landasan Teori sudah tersedia subbab Kajian Teori, Penelitian Terdahulu, dan Kerangka Berpikir. Anda bisa mengubah, menambah, atau mengurangi subbab `\section` sesuai keperluan.
+
+```latex
+\chapter{Landasan Teori}
+
+%=========================================================%
+%              TULIS LANDASAN TEORI DI SINI               %
+% Jangan Lupa untuk Menghapus Contoh Tulisan di Bawah Ini %
+%          (Termasuk Panduan di Setiap Subbabnya)         %
+% Contoh Teks Dapat Di-comment dengan Tanda "%" di Depan  %
+%   jika Ingin Mempertahankan Panduan di Dalam File Ini   %
+%=========================================================%
+
+% --- Tinjauan Pustaka atau Kajian Teori ---
+\section{Kajian Teori}
+
+Paparkan teori-teori, konsep, atau hukum dasar yang melandasi topik penelitian di sini.
+
+
+
+% --- Penelitian Terdahulu atau Kajian Komparasi Jurnal ---
+\section{Penelitian Terdahulu yang Relevan}
+
+Sajikan ulasan terhadap penelitian-penelitian sejenis di sini.
+
+
+
+% --- Kerangka Berpikir ---
+\section{Kerangka Berpikir}
+
+Uraikan rangka pemikirannya di sini.
+
+
+
+% --- Hipotesis ---
+%
+%     Dapat digunakan jika diperlukan dalam penelitian
+%     kuantitatif
+%
+\section{Hipotesis Penelitian (Jika Diperlukan)}
+
+Tuliskan kesimpulan atau jawaban sementara di sini.
+```
+
+> [!NOTE]
+>
+> Jika penelitiannya bukan menggunakan metode kuantitatif (memakai perhitungan angka), Anda bisa membuang subjudul `\section{Hipotesis}` beserta teks di dalamnya.
+
 #### Metode (Bab 3)
+
+Isilah metode penelitian di dalam _file_ `metode.tex` (`section/metode.tex`). Bab Metode Penelitian memiliki subjudul `\section` Pendekatan Penelitian, Jenis Penelitian, Metode Penelitian, Lokasi dan Waktu Penelitian, Teknik Pengumpulan Data, serta Teknik Analisis Data. Aturlah subjudulnya sesuai kebutuhan.
+
+```latex
+\chapter{Metodologi Penelitian}
+
+%=========================================================%
+%             TULIS METODE PENELITIAN DI SINI             %
+% Jangan Lupa untuk Menghapus Contoh Tulisan di Bawah Ini %
+%          (Termasuk Panduan di Setiap Subbabnya)         %
+% Contoh Teks Dapat Di-comment dengan Tanda "%" di Depan  %
+%   jika Ingin Mempertahankan Panduan di Dalam File Ini   %
+%=========================================================%
+
+% --- Pendekatan Penelitian ---
+%
+%     Dapat digabung dengan subbab berikutnya menjadi
+%     "Pendekatan dan Jenis Penelitian" agar lebih
+%     efisien jika mau. Jangan lupa menghapus atau
+%     memberi comment pada \section{Jenis Penelitian}
+%     bila memutuskan untuk menggabung keduanya.
+%
+\section{Pendekatan Penelitian}
+
+Uraikan pendekatan penelitian yang digunakan di sini.
+
+
+
+% --- Jenis Penelitian ---
+%
+%     Dapat dihapus bila ingin digabung ke subbab sebelumnya.
+%
+\section{Jenis Penelitian}
+
+Jabarkan jenis penelitiannya di sini.
+
+
+
+% --- Metode Penelitian ---
+\section{Metode Penelitian}
+
+Tulis metode penelitian yang dipakai di sini.
+
+
+
+% --- Lokasi dan Waktu Penelitian ---
+\section{Lokasi dan Waktu Penelitian}
+
+Deskripsikan lokasi dan waktu penelitian di sini.
+
+
+
+% --- Teknik Pengumpulan Data ---
+%
+%     Judul dapat diganti menjadi "Populasi, Sampel, dan Teknik
+%     Pengumpulan" jika mau.
+%
+%     Bila berkaitan dengan teknik komputer, Teknik Pengumpulan
+%     Data dapat disesuaikan menjadi "Teknik Pengumpulan
+%     Kebutuhan"
+%
+\section{Teknik Pengumpulan Data}
+
+Tulis teknik pengumpulan data yang dipakai di sini.
+
+
+
+% --- Teknik Analisis Data ---
+\section{Teknik Analisis Data}
+
+Tulis teknik analisis data yang digunakan di sini.
+```
 
 #### Hasil dan Pembahasan (Bab 4)
 
+Isilah hasil dan pembahasan di dalam _file_ `metode.tex` (`section/metode.tex`). Bab Hasil dan Pembahasan ini menggunakan 3 subbab untuk memisahkan gambaran umum, penyajian data, dan pembahasan---yang berbeda dari contoh di dalam MKKI4450 Lampiran 2: TAPS Skema Skripsi. Jika penggunaan 3 subbab ini kurang disukai oleh pembimbing, Anda bisa membuang subbab `\section{Penyajian Hasil Penelitian}` beserta isinya.
+
+```latex
+% --- Hasil dan Pembahasan ---
+\chapter{Hasil Penelitian dan Pembahasan}
+
+%=========================================================%
+%          TULIS ISI HASIL DAN PEMBAHASAN DI SINI         %
+% Jangan Lupa untuk Menghapus Contoh Tulisan di Bawah Ini %
+%          (Termasuk Panduan di Setiap Subbabnya)         %
+% Contoh Teks Dapat Di-comment dengan Tanda "%" di Depan  %
+%   jika Ingin Mempertahankan Panduan di Dalam File Ini   %
+%=========================================================%
+
+%------------------------ IMBAUAN ------------------------%
+% Di bawah ini menggunakan tiga subbab, yang disarankan   %
+% untuk memisah gambaran umum, penyajian data, dan        %
+% bahasan. Jika pembimbing Anda kurang menyukai ini, Anda %
+% dapat membuang subbab "Penyajian Hasil Penelitian" di   %
+% bawah ini.                                              %
+%---------------------------------------------------------%
+
+% --- Gambaran Umum ---
+\section{Gambaran Umum Subjek dan Objek Penelitian}
+
+Jelaskan karakteristik objek penelitian di sini.
+
+
+
+% --- Penyajian Hasil ---
+\section{Penyajian Hasil Penelitian}
+
+Sajikan data-data temuan ilmiah yang telah dikumpulkan di sini.
+
+
+
+% --- Pembahasan ---
+\section{Pembahasan}
+
+Isi pembahasannya di sini.
+```
+
 #### Penutup (Bab 5)
+
+Tulis isi bab penutup di dalam _file_ `penutup.tex` (`section/penutup.tex`). Nama bab yang digunakan adalah Kesimpulan dan Saran, seperti yang dicontohkan dalam MKKI4450 Lampiran 2: TAPS Skema Skripsi. Jika kurang suka, Anda bisa mengganti namanya menjadi Penutup (`\chapter{Penutup}`).
+
+```latex
+\chapter{Kesimpulan dan Saran}
+
+%=========================================================%
+%                  TULIS PENUTUP DI SINI                  %
+% Jangan Lupa untuk Menghapus Contoh Tulisan di Bawah Ini %
+%          (Termasuk Panduan di Setiap Subbabnya)         %
+% Contoh Teks Dapat Di-comment dengan Tanda "%" di Depan  %
+%   jika Ingin Mempertahankan Panduan di Dalam File Ini   %
+%=========================================================%
+
+%------------------------ IMBAUAN ------------------------%
+% Dilarang keras memunculkan sitasi baru (seperti Menurut %
+% Gustin (2026)...). Bab ini adalah paparan milik penulis %
+% sehingga tidak boleh ada pemikiran orang lain yang      %
+% diselipkan di sini.                                     %
+%---------------------------------------------------------%
+
+% --- Kesimpulan ---
+\section{Kesimpulan}
+
+Sajikan kesimpulan penelitian di sini.
+
+
+
+% --- Saran ---
+\section{Saran}
+
+Uraikan saran di sini.
+```
+
+#### Lampiran
+
+> [!NOTE]
+> 
+> _Template_ ini langsung memunculkan bab lampiran. Jika penelitiannya tidak mengandung data dari hasil terjun ke lapangan, pameran surat perizinan, atau memang tidak membutuhkan lampiran, Anda bisa menyembunyikan Lampiran dengan memberi _comment_ `\include{section/lampiran.tex}` di _file_ `main.tex`.
+>
+> ```latex
+> % Lampiran
+> %\include{section/lampiran.tex}
+> ```
+
+Tulis dan tambahkan lampiran ke dalam _file_ `lampiran.tex` (`section/lampiran.tex`). Bab Lampiran 1, Lampiran 2, dan seterusnya bisa Anda buat sendiri dengan menggunakan `\chapter`.
+
+```latex
+\appendix
+
+%===========================================================%
+%             TULIS & TAMBAHKAN LAMPIRAN DI SINI            %
+%                                                           %
+%   Gunakan \chapter disertai nama lampiran untuk membuat   %
+%      judul utama Lampiran A B C atau Lampiran 1 2 3.      %
+%                                                           %
+% \section dan \subsection dapat digunakan untuk lampiran   %
+% lain yang lebih terperinci di bawah judul Lampiran utama. %
+%                                                           %
+% [Contoh] \chapter{Dokumentasi dan Bukti Pendukung}        %
+%                                                           %
+%          \section{Foto-foto Kegiatan Penelitian}          %
+%          ...                                              %
+%          \section{Transkrip Wawancara}                    %
+%          ...                                              %
+%===========================================================%
+
+\chapter{Nama Lampiran}
+```
 
 </details>
 
