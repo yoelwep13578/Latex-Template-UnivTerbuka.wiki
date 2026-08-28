@@ -14,6 +14,62 @@ Heading Satu Tampil Seperti Ini
 
 
 
+## _Alternative Align Style_
+
+> <picture>
+> <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/e56df807-3841-4c26-868d-9886b6b1fd0b" />
+> <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/9cfe7a43-02f9-41b3-80dd-ba5c5881ff53" />
+> <img width="16" />
+> </picture>
+> Note
+>
+> Catatan tampil seperti ini
+
+
+
+> <picture>
+> <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/44b1542b-034f-4bcf-97da-fcc36a3abcf4" />
+> <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/eff1c47d-c3bf-401d-bbba-2981a2bbdbb0" />
+> <img width="16" />
+> </picture>
+> Tip
+>
+> Tip tampil seperti ini
+
+
+
+> <picture>
+> <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/5dce93ec-a5f7-40b3-b525-93ecd233c9b9" />
+> <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/8df30e2f-9044-46fe-a0fd-356c60681ed9" />
+> <img width="16" />
+> </picture>
+> Warning
+>
+> Peringatan tampil seperti ini
+
+
+
+> <picture>
+> <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/1546f3ef-29bf-40ff-93ca-3398fff61168" />
+> <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/2664c121-d79f-4183-b679-d5fb326188b3" />
+> <img width="16" />
+> </picture>
+> Caution
+>
+> Perhatian tampil seperti ini
+
+
+
+> <picture>
+> <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/c2dc88cd-9a65-4e9a-983b-e3b05af750d9" />
+> <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/5a8e6092-e65e-4023-aa24-a54d5b57b191" />
+> <img width="16" />
+> </picture>
+> Important
+>
+> Info penting tampil seperti ini
+
+
 ### Pemrograman & Makro
 ![etoolbox](https://img.shields.io/badge/etoolbox-package?style=flat-square&logo=hackthebox&logoColor=white&color=mediumblue)
 ![kvoptions](https://img.shields.io/badge/kvoptions-package?style=flat-square&logo=hackthebox&logoColor=white&color=navy)
