@@ -109,7 +109,7 @@ variable.tex ## Penyimpan data penting
 
   - `kajian-teori.tex` adalah bagian Kajian Teori atau Kajian Pustaka. Tulislah isi kajian teori/pustaka di _file_ ini. Anda juga bisa mengganti namanya menjadi Kajian Pustaka dengan mengubah `\chapter{Kajian Teori}` menjadi `\chapter{Kajian Pustaka}` jika diperlukan.
 
-  - `metode.tex` adalah bagian Pembahasan. Tulislah isi metode di _file_ ini.
+  - `metode.tex` adalah bagian metode. Tulislah isi metode di _file_ ini.
 
   - `pembahasan.tex` adalah bagian Pembahasan. Tulislah isi pembahasan di _file_ ini.
 
@@ -236,7 +236,7 @@ variable.tex ## Penyimpan data penting
   - 10 pt untuk kata kunci dalam abstrak, kode dalam `lstcode`, dan nomor halaman
 - _Citation Style_: APA 6th (dibantu dengan BibTeX dan `apacite`)
 
-### _Lembar Jawaban, Buku Tugas, Makalah, dan Makalah_
+### _Lembar Jawaban, Buku Tugas, dan Makalah_
 
 - Ukuran Kertas: A4
 - Ukuran Margin: 3 cm semua sisi (kiri, bawah, kanan, atas)
@@ -353,7 +353,7 @@ Untuk memunculkan Daftar Isi, hilangkan _comment_ (tanda persen yang menghalangi
 
 ## Daftar Gambar, Daftar Tabel, Daftar Kode
 
-Daftar sisipan langsung digunakan hanya pada _template_ Makalah Lanjutan (Skripsi). Daftar sisipan dapat dimunculkan pada _template_ Makalah. Daftar sisipan tidak tersedia untuk _template_ Artikel, Lembar Jawaban, dan Buku Tugas.
+Daftar sisipan langsung digunakan hanya pada _template_ Makalah Lanjutan (Skripsi). Daftar sisipan dapat dimunculkan pada _template_ Makalah. Daftar sisipan dapat dipakai pula untuk _template_ Lembar Jawaban dan Buku Tugas jika sisipan gambar, tabel, atau kode ada 5 atau lebih. Daftar sisipan tidak disarankan untuk Artikel Ilmiah.
 
 Daftar Gambar dan Tabel dapat dimunculkan dengan menghilangkan _comment_ (tanda persen yang menghalangi di depan) pada bagian `\listoffigures` dan `\listoftables` di `main.tex`---boleh salah satu atau keduanya sesuai keperluan. Kodenya sudah dijajarkan dan berada setelah Daftar Isi `\tableofcontents`
 
@@ -369,7 +369,7 @@ Daftar Gambar dan Tabel dapat dimunculkan dengan menghilangkan _comment_ (tanda 
 ```
 
 > [!IMPORTANT]
-> Khusus Daftar Kode, Anda harus memuat _package_ `listings` terlebih dulu. Buka _file_ `main.tex`, temukan kode bagian ini dan muat _package_-nya dengan membuang _comment_ menjadi seperti ini:
+> Khusus Daftar Kode, Anda harus memuat _package_ `listings` terlebih dulu. Buka _file_ `main.tex`, temukan kode bagian ini dan muat _package_-nya dengan membuang _comment_ `\usepackage{listings}` menjadi seperti ini:
 >
 > ```latex
 > %===========================================%
@@ -395,6 +395,59 @@ Daftar Gambar dan Tabel dapat dimunculkan dengan menghilangkan _comment_ (tanda 
 > ```latex
 > % Daftar Kode/Listings
 > \lstlistoflistings
+> ```
+
+## Ragam Konfigurasi Bab Makalah
+
+| Jenis                     | Jumlah Bab | Daftar Bab                                           |
+|:--------------------------|:----------:|:-----------------------------------------------------|
+| Makalah Sederhana         | 3 | Pendahuluan, Pembahasan, Penutup                              |
+| Makalah Analitis          | 4 | Pendahuluan, Kajian Pustaka/Kajian Teori, Pembahasan, Penutup |
+| Makalah Penelitian Biasa  | 4 | Pendahuluan, Metode, Temuan/Pembahasan, Penutup               |
+| Makalah Penelitian Formal | 5 | Pendahuluan, Kajian Pustaka, Metode, Pembahasan, Penutup      |
+
+_Template_ makalah ini menggunakan 4 bab dengan jenis Makalah Analitis, yang lumrah digunakan sebagai syarat penuntasan tugas mata kuliah wajib umum karena mengandalkan teori tambahan. _Template_ makalah juga menyediakan _file_ tambahan untuk bab Metode jika sewaktu-waktu dibutuhkan, baik untuk ditukarkan dengan Kajian Teori/Kajian Pustaka maupun dipakai bersamaan.
+
+Aturlah bab-bab mana saja yang ingin Anda gunakan. Pengaturan bab ini berada di _file_ `main.tex`.  Hilangkan _comment_ (tanda persen yang menghalangi di depan) pada `\include` bab yang ingin dimunculkan. Berikan _comment_ (tanda persen di depan) kepada `\include` bab yang tidak ingin dipakai.
+
+> 3 Bab
+>
+> ```latex
+> \include{section/pendahuluan.tex}
+> %\include{section/kajian-teori.tex}
+> %\include{section/metode.tex}
+> \include{section/pembahasan.tex}
+> \include{section/penutup.tex}
+> ```
+
+> 4 Bab dengan Kajian Teori/Kajian Pustaka
+>
+> ```latex
+> \include{section/pendahuluan.tex}
+> \include{section/kajian-teori.tex}
+> %\include{section/metode.tex}
+> \include{section/pembahasan.tex}
+> \include{section/penutup.tex}
+> ```
+
+> 4 Bab dengan Metode
+>
+> ```latex
+> \include{section/pendahuluan.tex}
+> %\include{section/kajian-teori.tex}
+> \include{section/metode.tex}
+> \include{section/pembahasan.tex}
+> \include{section/penutup.tex}
+> ```
+
+> 5 Bab
+>
+> ```latex
+> \include{section/pendahuluan.tex}
+> \include{section/kajian-teori.tex}
+> \include{section/metode.tex}
+> \include{section/pembahasan.tex}
+> \include{section/penutup.tex}
 > ```
 
 ## Ucapan Terima Kasih
@@ -822,7 +875,7 @@ Tulis isi kata pengantar di sini.
 > \vfill
 > ```
 
-#### Pendahuluan (Bab 1)
+#### Pendahuluan
 
 Isilah pendahuluan dalam _file_ `pendahuluan.tex` (`section/pendahuluan`). Di dalamnya sudah disiapkan tiga subbab `\section` ini:
 
@@ -857,7 +910,16 @@ Tulis isi rumusan masalah di sini.
 Tulis tujuan penulisan makalah di sini.
 ```
 
-#### Kajian Teori, Kajian Pustaka, atau Landasan Teori (Bab 2)
+#### Kajian Teori, Kajian Pustaka, atau Landasan Teori
+
+> <picture>
+> <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/e56df807-3841-4c26-868d-9886b6b1fd0b" />
+> <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/9cfe7a43-02f9-41b3-80dd-ba5c5881ff53" />
+> <img width="16" />
+> </picture>
+> Note
+>
+> Bab ini termasuk dalam pilihan [ragam konfigurasi bab makalah](#Ragam-Konfigurasi-Bab-Makalah). Isilah _file_ bab ini jika Anda sudah menggunakannya. Abaikan _file_ bab ini jika Anda tidak menggunakannya.
 
 Tulislah isi kajian teori, kajian pustaka, atau landasan teori di _file_ `kajian-teori.tex` (`section/kajian-teori.tex`).
 
@@ -889,7 +951,40 @@ Tulis kajian teori, kajian pustaka, landasan teori, atau teori penguatnya dari s
 
 Judul bab yang dipakai adalah Kajian Teori. Anda bisa mengganti nama subbabnya dengan mengubah nama `Kajian Teori` dari `\chapter{Kajian Teori}` dengan "Kajian Pustaka", "Landasan Teori", atau lainnya.
 
-#### Pembahasan (Bab 3)
+#### Metode
+
+> <picture>
+> <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/e56df807-3841-4c26-868d-9886b6b1fd0b" />
+> <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/9cfe7a43-02f9-41b3-80dd-ba5c5881ff53" />
+> <img width="16" />
+> </picture>
+> Note
+>
+> Bab ini termasuk dalam pilihan [ragam konfigurasi bab makalah](#Ragam-Konfigurasi-Bab-Makalah). Isilah _file_ bab ini jika Anda sudah menggunakannya. Abaikan _file_ bab ini jika Anda tidak menggunakannya.
+
+Isilah bab metode di _file_ `metode.tex` (`section/metode.tex`).
+
+```latex
+% --- Metode ---
+%
+%     Pilihlah judul sesuai kebutuhan
+%
+%     Metode <--> Method
+%     Metode Penelitian <--> Research Method
+%     Metodologi <--> Methodology
+%     Metodologi Penelitian <--> Research Methodology
+%
+\chapter{Metode}
+
+%=========================================================%
+%                   TULIS METODE DI SINI                  %
+% Jangan Lupa untuk Menghapus Contoh Tulisan di Bawah Ini %
+%=========================================================%
+
+Tulis isi metode di sini.
+```
+
+#### Pembahasan
 
 Tulislah isi bab pembahasan di _file_ `pembahasan.tex` (`section/pembahasan.tex`).
 
@@ -914,7 +1009,7 @@ Tulis pembahasan dari sini.
 
 Judul bab yang dipakai adalah Pembahasan. Anda bisa mengganti nama subbabnya dengan mengubah nama `Pembahasan` dari `\chapter{Pembahasan}` dengan "Hasil dan Pembahasan" atau "Hasil Temuan dan Pembahasan".
 
-#### Penutup (Bab 4)
+#### Penutup
 
 Tulislah isi penutup di _file_ `penutup.tex` (`section/penutup.tex`). Dalamnya sudah disiapkan subbab `\section` Kesimpulan dan Saran. Anda bisa mengganti nama subjudul, menghapus, atau menambah sesuai keperluan.
 
