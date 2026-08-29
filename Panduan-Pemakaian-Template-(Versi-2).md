@@ -109,7 +109,7 @@ variable.tex ## Penyimpan data penting
 
   - `kajian-teori.tex` adalah bagian Kajian Teori atau Kajian Pustaka. Tulislah isi kajian teori/pustaka di _file_ ini. Anda juga bisa mengganti namanya menjadi Kajian Pustaka dengan mengubah `\chapter{Kajian Teori}` menjadi `\chapter{Kajian Pustaka}` jika diperlukan.
 
-  - `metode.tex` adalah bagian metode. Tulislah isi metode di _file_ ini.
+  - `metode.tex` adalah bagian Metode. Tulislah isi metode di _file_ ini.
 
   - `pembahasan.tex` adalah bagian Pembahasan. Tulislah isi pembahasan di _file_ ini.
 
@@ -405,6 +405,9 @@ Daftar Gambar dan Tabel dapat dimunculkan dengan menghilangkan _comment_ (tanda 
 | Makalah Analitis          | 4 | Pendahuluan, Kajian Pustaka/Kajian Teori, Pembahasan, Penutup |
 | Makalah Penelitian Biasa  | 4 | Pendahuluan, Metode, Temuan/Pembahasan, Penutup               |
 | Makalah Penelitian Formal | 5 | Pendahuluan, Kajian Pustaka, Metode, Pembahasan, Penutup      |
+
+> [!NOTE]
+> Konfigurasi 5 bab pada template Makalah ini berbeda dari template Makalah Lanjutan (Skripsi). Makalah Lanjutan dilengkapi rangkaian halaman peresmian (lembar pengesahan, lembar pernyataan, abstrak bermetadata, dsb.) yang tidak dimiliki Makalah biasa, serta halaman sampulnya dirancang untuk bisa menyesuaikan gaya selingkung Universitas Terbuka dan gaya selingkung standar bila digunakan sebagai basis oleh institusi lain. Template Makalah dibuat untuk kebutuhan tugas yang lebih umum.
 
 _Template_ makalah ini menggunakan 4 bab dengan jenis Makalah Analitis, yang lumrah digunakan sebagai syarat penuntasan tugas mata kuliah wajib umum karena mengandalkan teori tambahan. _Template_ makalah juga menyediakan _file_ tambahan untuk bab Metode jika sewaktu-waktu dibutuhkan, baik untuk ditukarkan dengan Kajian Teori/Kajian Pustaka maupun dipakai bersamaan.
 
@@ -746,6 +749,10 @@ Tulislah jawaban Anda di dalam _file_ `jawaban.tex` (`section/jawaban.tex`) sete
 Tulis dari sini.
 ```
 
+#### Lampiran
+
+Jika ingin memakai Lampiran, bacalah panduan [pengaktifan bagian Lampiran](#lampiran) dan ikuti langkah-langkahnya.
+
 </details>
 
 <details>
@@ -810,6 +817,10 @@ Tulis jawaban Anda di dalam _file_ `jawaban.tex` (`section/jawaban.tex`) setelah
 
 Tulis dari sini.
 ```
+
+#### Lampiran
+
+Jika ingin memakai Lampiran, silakan baca panduan [pengaktifan bagian Lampiran](#lampiran) dan ikuti langkah-langkahnya.
 
 </details>
 
@@ -1050,6 +1061,15 @@ Tulis sarannya di sini.
 > 
 > Tulis penutup (kesimpulan) dari sini.
 > ```
+
+#### Ucapan Terima Kasih
+
+Jika ingin menggunakan bab Ucapan Terima Kasih, bacalah panduan [pengaktifan bagian Ucapan Terima Kasih](#ucapan-terima-kasih) dan ikuti langkah-langkahnya.
+
+#### Lampiran
+
+Jika ingin memakai bab Lampiran, silakan baca panduan [pengaktifan bagian Lampiran](#lampiran) dan ikuti langkah-langkahnya.
+
 </details>
 
 <details>
@@ -1358,7 +1378,7 @@ Tulis teknik analisis data yang digunakan di sini.
 
 #### Hasil dan Pembahasan (Bab 4)
 
-Isilah hasil dan pembahasan di dalam _file_ `metode.tex` (`section/metode.tex`). Bab Hasil dan Pembahasan ini menggunakan 3 subbab untuk memisahkan gambaran umum, penyajian data, dan pembahasan---yang berbeda dari contoh di dalam MKKI4450 Lampiran 2: TAPS Skema Skripsi. Jika penggunaan 3 subbab ini kurang disukai oleh pembimbing, Anda bisa membuang subbab `\section{Penyajian Hasil Penelitian}` beserta isinya.
+Isilah hasil dan pembahasan di dalam _file_ `hasil-dan-pembahasan.tex` (`section/hasil-dan-pembahasan.tex`). Bab Hasil dan Pembahasan ini menggunakan 3 subbab untuk memisahkan gambaran umum, penyajian data, dan pembahasan---yang berbeda dari contoh di dalam MKKI4450 Lampiran 2: TAPS Skema Skripsi. Jika penggunaan 3 subbab ini kurang disukai oleh pembimbing, Anda bisa membuang subbab `\section{Penyajian Hasil Penelitian}` beserta isinya.
 
 ```latex
 % --- Hasil dan Pembahasan ---
@@ -1434,6 +1454,10 @@ Sajikan kesimpulan penelitian di sini.
 
 Uraikan saran di sini.
 ```
+
+#### Ucapan Terima Kasih
+
+Jika ingin menggunakan bab Ucapan Terima Kasih, silakan baca panduan [pengaktifan bagian Ucapan Terima Kasih](#ucapan-terima-kasih) dan ikuti langkah-langkahnya.
 
 #### Lampiran
 
@@ -1617,6 +1641,10 @@ Tulislah isi bagian kesimpulan di dalam _file_ `simpulan.tex` (`section/simpulan
 
 Tulis isi kesimpulan dan saran dari sini.
 ```
+
+#### Ucapan Terima Kasih
+
+Jika ingin menggunakan bab Ucapan Terima Kasih, bacalah panduan [pengaktifan bagian Ucapan Terima Kasih](#ucapan-terima-kasih) dan ikuti langkah-langkahnya.
 
 </details>
 
