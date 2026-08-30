@@ -18,7 +18,7 @@ Metode ini sangat disarankan bagi pemula karena tidak memerlukan ruang penyimpan
 Overleaf merupakan layanan yang paling populer di dunia. Overleaf memiliki fitur kolaborasi _real-time_ untuk merevisi maupun menyaksikan perubahan dokumennya secara bersamaan.
 
 > [!NOTE]
-> Perlu diperhatikan bahwa akun gratisan memiliki batasan waktu kompilasi (_compile timeout_). Dokumen yang terlalu besar atau kompleks berpotensi gagal diproses akibat pembatasan ini.
+> Perlu diperhatikan bahwa akun gratisan memiliki batasan waktu kompilasi (_compile timeout_) 10 detik. Dokumen yang terlalu besar atau kompleks berpotensi gagal diproses akibat pembatasan ini.
 
 ### _[TeX Page](https://texpage.com)_
 
@@ -221,31 +221,24 @@ Setelah VS Code terinstal, silakan pasang _extension_ LaTeX Workspace.
 
 
 
-<h1 align="center">
-<picture>
-<source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
-<img align="center" height="64pt" src="https://github.com/user-attachments/assets/c64ff792-0b25-40e0-bd22-fb418434a8ca" />
-</picture>
-Memperoleh <i>Template</i>
-<picture>
-<source srcset="https://github.com/user-attachments/assets/2e77e475-90ff-45a9-88fd-93459bd456b6" media="(prefers-color-scheme: dark)" />
-<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eda1c879-88f4-45e0-946a-7a2945e102ff" />
-</picture>
-</h1>
+<h1 align="center">Memperoleh <i>Template</i></h1>
+<img src="https://github.com/user-attachments/assets/4a50057e-43bb-4b40-a32f-03786282663e" />
 
 
-## Macam-macam _Template_
 
-Pada pembaruan **Versi 2**, template telah disederhanakan menjadi 4 rumpun utama yang dapat dipilih sesuai kebutuhan tugas Anda:
+## Macam-Macam _Template_
 
-- **Artikel**. _Template_ untuk menyusun artikel biasa maupun artikel ilmiah.
+Pada pembaruan **Versi 2**, _template_ telah disederhanakan menjadi 5 rumpun utama yang dapat dipilih sesuai kebutuhan tugas Anda:
+
+- **Artikel Ilmiah**. _Template_ untuk menyusun tugas akhir artikel ilmiah. Bisa jika dipakai untuk tugas artikel biasa, seperti yang disuruh dalam mata kuliah wajib umum.
 - **Makalah**. _Template_ untuk menyusun makalah, sebagai makalah biasa atau makalah untuk penugasan.
+- **Makalah Lanjutan (Skripsi)** untuk menyusun tugas akhir skripsi.
 - **Lembar Jawaban**. _Template_ yang berisi soal jawab dalam bentuk lembar jawaban (seperti artikel).
 - **Buku Tugas**. _Template_ yang berisi soal jawab dalam bentuk seperti buku (ada halaman sampul dan seperti makalah).
 
 ## Struktur Direktori Proyek
 
-Berbeda dengan berkas konvensional yang disimpan dalam satu file tunggal, proyek LaTeX terdiri atas kumpulan aset yang terorganisasi. Pastikan Anda mengekstrak berkas template ke dalam sebuah _folder_ khusus seperti struktur di bawah ini:
+Berbeda dengan berkas konvensional yang disimpan dalam satu file tunggal, proyek LaTeX terdiri atas kumpulan bahan yang terorganisasi. Pastikan Anda mengekstrak berkas _template_ ke dalam sebuah _folder_ khusus seperti struktur di bawah ini:
 
 ```
 🗁 Nama Tugas Anda
@@ -289,23 +282,16 @@ Berbeda dengan berkas konvensional yang disimpan dalam satu file tunggal, proyek
 
 
 
-<h1 align="center">
-<picture>
-<source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
-<img align="center" height="64pt" src="https://github.com/user-attachments/assets/c64ff792-0b25-40e0-bd22-fb418434a8ca" />
-</picture>
-Menyiapkan <i>Template</i> ke <i>LaTeX Editor</i>
-<picture>
-<source srcset="https://github.com/user-attachments/assets/2e77e475-90ff-45a9-88fd-93459bd456b6" media="(prefers-color-scheme: dark)" />
-<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eda1c879-88f4-45e0-946a-7a2945e102ff" />
-</picture>
-</h1>
+<h1 align="center">Menyiapkan <i>Template</i> ke <i>LaTeX Editor</i></h1>
+<img src="https://github.com/user-attachments/assets/9ba6ca7f-1098-4057-af44-b9a29e9150be" />
+
+
 
 Setelah Anda memperoleh _template_ ini dan telah ditempatkan di direktori yang mudah dijangkau, sekarang Anda siapkan _template_-nya ke _LaTeX editor_ agar bisa digunakan untuk menulis dokumen seperti yang Anda inginkan. Proses penyiapan ini dibagi menjadi dua jenis, yaitu untuk [metode _compile_ lewat layanan _online_](#%EF%B8%8F-metode-online-tanpa-instalasi) dan [metode _compile offline_/mandiri](#%EF%B8%8F-metode-offline-instalasi-mandiri) dengan seperangkat keperluan yang telah Anda instal.
 
 ## Metode _Online_
 
-### Overleaf
+### _Overleaf_
 
 1. Silakan kunjungi https://overleaf.com lalu _signin/login_ dengan menggunakan _e-mail_, akun Google, ORCID, atau dengan akun _e-campus_.
 
@@ -336,7 +322,7 @@ Setelah Anda memperoleh _template_ ini dan telah ditempatkan di direktori yang m
 
 4. Klik _**Recompile**_ untuk melihat hasilnya.
 
-### TeX Page
+### _TeX Page_
 
 1. Kunjungi https://texpage.com lalu _sign in/login_ dengan _e-mail_, akun Google, akun Facebook, atau dengan akun VK.
 
@@ -349,7 +335,7 @@ Setelah Anda memperoleh _template_ ini dan telah ditempatkan di direktori yang m
    <img src="https://github.com/user-attachments/assets/9858297c-ece1-4f0f-881c-b80f5bd32b00" />
    </details>
 
-4. Upload template_-nya ke TeX Page. Silakan klik **_icon upload_** <u>🢁</u> (di _sidebar_ kiri bagian atas) lalu _upload_ semua _file_ dan _folder_ di dalam _folder template_ yang Anda miliki di komputer ke TeX Page dengan _drag-n-drop_ ke kotak _drop_.
+4. Upload _template_-nya ke TeX Page. Silakan klik **_icon upload_** <u>🢁</u> (di _sidebar_ kiri bagian atas) lalu _upload_ semua _file_ dan _folder_ di dalam _folder template_ yang Anda miliki di komputer ke TeX Page dengan _drag-n-drop_ ke kotak _drop_.
 
    <details>
    <summary>Klik untuk melihat gambar</summary>
@@ -379,7 +365,7 @@ Setelah Anda memperoleh _template_ ini dan telah ditempatkan di direktori yang m
 > [!IMPORTANT]
 > Pastikan Anda telah menginstal [distribusi LaTeX](#distribusi-latex). Dokumen LaTeX tidak dapat di-_compile_ tanpa distribusi LaTeX.
 
-### TeX Studio
+### _TeX Studio_
 
 TeX Studio umumnya sudah memiliki setelan bawaan agar proses _build/compile_ berurutan menjadi: pdfLaTeX/xeLaTeX/LuaLaTeX ⟶ BibTeX ⟶ pdfLaTeX/xeLaTeX/LuaLaTeX (2 kali) ⟶ _PDF Viewer_. 
 
@@ -399,13 +385,13 @@ TeX Studio umumnya sudah memiliki setelan bawaan agar proses _build/compile_ ber
 > % !TeX program = lualatex
 > ```
 
-3. _Compile_ dokumennya dengan menekan `F5` di _keyboard_ atau mengeklik tombol <img align="center" height="16pt" alt="2 segitiga kanan hijau" src="https://github.com/user-attachments/assets/2adb6680-8698-4660-9537-e3cbc719991a" />.
+3. _Compile_ dokumennya dengan menekan `F5` di _keyboard_ atau mengeklik tombol <img height="16pt" alt="2 segitiga kanan hijau" src="https://github.com/user-attachments/assets/2adb6680-8698-4660-9537-e3cbc719991a" />.
 > [!NOTE]
 > Jika PDF-nya tidak tampil di bagian sebelah kanan, Anda perlu me-_reload/refresh PDF viewer_ dengan mengeklik _**simbol kertas**_ (di sebelah kanan dari simbol kotak merah).
 
 <img src="https://github.com/user-attachments/assets/8016f641-3298-4ca1-9375-999d826415aa" />
 
-### TeX Maker
+### _TeX Maker_
 
 TeX Maker perlu disetel terlebih dahulu agar:
 - Mesin _compiler_ memakai `LuaLaTeX`
@@ -419,15 +405,23 @@ Untuk menyetelnya, bukalah TeX Maker dan ikuti beberapa langkah berikut:
 3. Pada bagian _Quick Build Commands_, pilihlah _**User**_
 4. Buatkan urutan proses _compile_-nya dengan memilih salah satu cara ini:
    - Cara 1: Salin dan _paste_ perintah di bawah ini.
-     ```
-     lualatex -interaction=nonstopmode %.tex|bibtex %.aux|lualatex -interaction=nonstopmode %.tex|lualatex -interaction=nonstopmode %.tex
-     ```
+
+     > Jika mau memakai `pdflatex`
+     >
+     > ```
+     > pdflatex -interaction=nonstopmode %.tex|bibtex %.aux|pdflatex -interaction=nonstopmode %.tex|pdflatex -interaction=nonstopmode %.tex
+     > ```
+
+     > Jika mau memakai `lualatex`
+     > 
+     > ```
+     > lualatex -interaction=nonstopmode %.tex|bibtex %.aux|lualatex -interaction=nonstopmode %.tex|lualatex -interaction=nonstopmode %.tex
+     > ```
      
      <img width="600" src="https://github.com/user-attachments/assets/1530c14e-9329-4a89-9465-af71d8439fa5" />
 
-    - Cara 2: Klik tombol _**Wizard**_ pada pilihan _User_, lalu tambahkan prosesnya satu-satu, mulai dari LuaLaTeX, BibTeX, LuaLaTeX, LuaLaTeX, dan PDF Viewer.
+    - Cara 2: Klik tombol _**Wizard**_ pada pilihan _User_, lalu tambahkan prosesnya satu-satu, mulai dari PDFLaTeX, BibTeX, PDFLaTeX, PDFLaTeX, dan PDF Viewer. Jika ingin memakai LuaLaTeX, prosesnya bisa dibuat menjadi LuaLaTeX, BibTeX, LuaLaTeX, LuaLaTeX, dan PDF Viewer
 
-      
       <img width="520" src="https://github.com/user-attachments/assets/39818c16-e623-435f-b21d-b621a2049bb7" />
 
       Setelahnya, klik **OK**
@@ -449,6 +443,10 @@ Setelahnya, Anda bisa coba _compile_ dokumennya dengan menekan `F1` di _keyboard
 > - Di bagian _toolbar_ atas, klik ▶ di dekat tulisan _View PDF_.
 
 <img alt="image" src="https://github.com/user-attachments/assets/b8cf30de-2205-4657-919c-17d3cde79d0f" />
+
+<p align="center">
+<img width="250" alt="Kucing Pasir Proyek" src="https://github.com/user-attachments/assets/336a366c-9603-40de-8e9b-50e223eca2c7" />
+</p>
 
 ---
 
