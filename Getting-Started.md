@@ -1,16 +1,9 @@
 Sebelum mulai menulis dokumen, Anda harus menentukan metode pengerjaan yang akan digunakan. Terdapat dua cara utama untuk menggunakan LaTeX: Metode _Online_ (_Cloud-Based_) atau Metode _Offline_ (_Local Installation_).
 
-<h1 align="center">
-<picture>
-<source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
-<img align="center" height="64pt" src="https://github.com/user-attachments/assets/c64ff792-0b25-40e0-bd22-fb418434a8ca" />
-</picture>
-Menentukan Metode Kompilasi
-<picture>
-<source srcset="https://github.com/user-attachments/assets/2e77e475-90ff-45a9-88fd-93459bd456b6" media="(prefers-color-scheme: dark)" />
-<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eda1c879-88f4-45e0-946a-7a2945e102ff" />
-</picture>
-</h1>
+<h1 align="center">Menentukan Metode Kompilasi</h1>
+<img src="https://github.com/user-attachments/assets/553ceeac-fbf8-458e-9c6f-7e3acbc133a1" />
+
+
 
 ## Metode _Online_ (Tanpa Instalasi)
 
