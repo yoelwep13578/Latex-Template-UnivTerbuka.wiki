@@ -103,7 +103,7 @@ _Command_/perintah LaTeX diawali dengan tanda garis miring terbalik (_backslash_
 
 ### _Environment (Lingkungan)_
 
-Blok kode _environment_ LaTeX diawali dengan \begin{...} dan diakhiri dengan \end{...}. _Environment_ digunakan untuk mengatur format pada area yang lebih luas, seperti saat membuat daftar poin (`itemize`), tabel (`table`, `tabular`, `tblr`, `talltblr`, `longtblr`), gambar (`figure`),  atau penulisan rumus matematika yang panjang (`align` dan `equation`).
+Blok kode _environment_ LaTeX diawali dengan `\begin{...}` dan diakhiri dengan `\end{...}`. _Environment_ digunakan untuk mengatur format pada area yang lebih luas, seperti saat membuat daftar poin (`itemize`), tabel (`table`, `tabular`, `tblr`, `talltblr`, `longtblr`), gambar (`figure`),  atau penulisan rumus matematika yang panjang (`align` dan `equation`).
 
 > Perintah _Environment_ Langsung
 >
