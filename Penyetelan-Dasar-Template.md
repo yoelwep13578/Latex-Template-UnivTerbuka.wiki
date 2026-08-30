@@ -1291,3 +1291,9 @@ Perintah | Istilah Asli (EN) | Terjemahan (ID) | Keterangan
 `\BAvailFrom` | Available from | Tersedia dari | Menunjukkan lokasi keberadaan dokumen.
 `\BRetrieved` | Retrieved ... from | Diakses ..., dari | Keterangan tanggal akses situs web.
 `\BRetrievedFrom` | Retrieved from | Diakses dari | Keterangan sumber tanpa tanggal akses.
+
+
+
+<p align="center">
+<img width="250" alt="Kucing Pasir Proyek" src="https://github.com/user-attachments/assets/336a366c-9603-40de-8e9b-50e223eca2c7" />
+</p>
