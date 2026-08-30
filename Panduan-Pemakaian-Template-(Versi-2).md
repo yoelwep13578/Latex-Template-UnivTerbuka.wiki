@@ -281,39 +281,100 @@ variable.tex ## Penyimpan data penting
 
 ## _Package_ yang Digunakan
 
+### _Selalu Dipakai_
+ 
 | _Package_ | Keterangan | Sumber |
 |---|---|---|
-| `geometry` | Mengatur tata letak halaman (_margin_, _paper size_, dsb.). | [CTAN](https://www.ctan.org/pkg/geometry) / [GitHub](https://github.com/ho-ho-ho/geometry) |
-| `hyperref` | Membuat _hyperlink_ dalam dokumen (_TOC_, referensi, _URL_). | [CTAN](https://www.ctan.org/pkg/hyperref) / [GitHub](https://github.com/latex3/hyperref) |
-| `apacite` | Paket untuk gaya sitasi dan daftar pustaka APA. | [CTAN](https://www.ctan.org/pkg/apacite) |
-| `babel` | Memungkinkan penyesuaian bahasa dalam dokumen LaTeX. | [CTAN](https://www.ctan.org/pkg/babel) |
+| `geometry` | Mengatur tata letak halaman (_margin_, _paper size_, dsb.). | [CTAN](https://www.ctan.org/pkg/geometry) |
+| `pdflscape` | Mendukung halaman berorientasi _landscape_ dalam dokumen _portrait_. | [CTAN](https://www.ctan.org/pkg/pdflscape) |
+| `hyperref` | Membuat _hyperlink_ dalam dokumen (_TOC_, referensi, _URL_). | [CTAN](https://www.ctan.org/pkg/hyperref) |
+| `babel` | Penyesuaian bahasa dalam dokumen LaTeX. | [CTAN](https://www.ctan.org/pkg/babel) |
 | `graphicx` | Menyertakan gambar dalam berbagai format (`jpg`, `png`, `pdf`). | [CTAN](https://www.ctan.org/pkg/graphicx) |
-| `xcolor` | Menyediakan fungsi untuk menggunakan warna dalam dokumen. | [CTAN](https://www.ctan.org/pkg/xcolor) / [GitHub](https://github.com/latex3/xcolor) |
-| `amsmath` | Kumpulan alat untuk penulisan persamaan matematika yang canggih. | [CTAN](https://www.ctan.org/pkg/amsmath) |
+| `xcolor` | Menyediakan fungsi untuk menggunakan warna dalam dokumen. | [CTAN](https://www.ctan.org/pkg/xcolor) |
+| `adjustbox` | Mengatur posisi/perataan gambar (dipakai dengan opsi `export`). | [CTAN](https://www.ctan.org/pkg/adjustbox) |
+| `amsmath` | Kumpulan alat untuk penulisan persamaan matematika. | [CTAN](https://www.ctan.org/pkg/amsmath) |
 | `amsthm` | Menyediakan lingkungan untuk teorema, definisi, dan sejenisnya. | [CTAN](https://www.ctan.org/pkg/amsthm) |
 | `amssymb` | Koleksi simbol matematika tambahan. | [CTAN](https://www.ctan.org/pkg/amssymb) |
-| `xfrac` | Membuat pecahan diagonal (`xfrac`) yang lebih elegan. | [CTAN](https://www.ctan.org/pkg/xfrac) |
-| `unicode-math` | Menggunakan _font Unicode_ untuk matematika. | [CTAN](https://www.ctan.org/pkg/unicode-math) / [GitHub](https://github.com/wspr/unicode-math) |
-| `float` | Mengontrol penempatan objek _float_ (gambar, tabel) dengan lebih presisi. | [CTAN](https://www.ctan.org/pkg/float) |
+| `xfrac` | Membuat pecahan diagonal. | [CTAN](https://www.ctan.org/pkg/xfrac) |
+| `multirow` | Menggabungkan beberapa baris dalam satu sel tabel. | [CTAN](https://www.ctan.org/pkg/multirow) |
 | `tabularray` | Cara modern dan fleksibel untuk membuat tabel yang kompleks. | [CTAN](https://www.ctan.org/pkg/tabularray) |
-| `fontenc` | Mengatur _encoding font_, biasanya `T1` untuk _font_ Latin. | [CTAN](https://www.ctan.org/pkg/fontenc) |
-| `fontspec` | Menggunakan _font_ sistem yang terinstal (seperti _TrueType_ atau _OpenType_). | [CTAN](https://www.ctan.org/pkg/fontspec) |
-| `listings` | Menyertakan kode sumber dengan _syntax highlighting_. | [CTAN](https://www.ctan.org/pkg/listings) / [GitHub](https://github.com/latex3/listings) |
-| `lstfiracode` | Paket untuk penyesuaian `listings` agar menggunakan font Fira Code. | [CTAN](https://www.ctan.org/pkg/lstfiracode) |
-| `parskip` | Menambah spasi antar-paragraf, namun menghilangkan _indent_ bawaan LaTeX. | [CTAN](https://www.ctan.org/pkg/parskip) |
-| `setspace` | Mengatur spasi baris teks (single, double, 1.5). | [CTAN](https://www.ctan.org/pkg/setspace) |
-| `caption` | Menyesuaikan tampilan _caption_ untuk gambar dan tabel. | [CTAN](https://www.ctan.org/pkg/caption) |
-| `titlesec` | Mengatur _format_ judul bagian (_section, subsection_) dengan lebih detail. | [CTAN](https://www.ctan.org/pkg/titlesec) |
-| `tocloft` | Memodifikasi daftar isi, daftar gambar, dan daftar tabel. | [CTAN](https://www.ctan.org/pkg/tocloft) |
+| `codehigh` | Pewarnaan sintaks kode dan penyediaan `\fakeverb` untuk digunakan di dalam tabel `tabularray`. | [CTAN](https://www.ctan.org/pkg/codehigh) |
+| `titlesec` | Mengatur _format_ judul bagian (_chapter, section, subsection_) dengan lebih detail. | [CTAN](https://www.ctan.org/pkg/titlesec) |
+| `titletoc` | Menyesuaikan tampilan entri pada Daftar Isi. | [CTAN](https://www.ctan.org/pkg/titletoc) |
+| `fancyhdr` | Membuat _header_ dan _footer_ yang _customizable_. | [CTAN](https://www.ctan.org/pkg/fancyhdr) |
+| `lastpage` | Mengetahui nomor halaman terakhir dari dokumen. | [CTAN](https://www.ctan.org/pkg/lastpage) |
+| `setspace` | Mengatur spasi baris teks (_single_, _double_, 1,5). | [CTAN](https://www.ctan.org/pkg/setspace) |
 | `enumitem` | Mengontrol tata letak _item_ dalam daftar (`itemize`, `enumerate`). | [CTAN](https://www.ctan.org/pkg/enumitem) |
-| `fancyhdr` | Membuat _header_ dan _footer_ yang _customizable_. | [CTAN](https://www.ctan.org/pkg/fancyhdr) / [GitHub](https://github.com/latex3/fancyhdr) |
-| `lastpage` | Digunakan untuk mengetahui nomor halaman terakhir dari dokumen. | [CTAN](https://www.ctan.org/pkg/lastpage) |
-| `tcolorbox` | Membuat _box_ dan _frame_ dengan teks di dalamnya. | [CTAN](https://ctan.org/pkg/tcolorbox) |
-
+| `parskip` | Menambah spasi antar-paragraf, menghilangkan _indent_ bawaan LaTeX. | [CTAN](https://www.ctan.org/pkg/parskip) |
+| `caption` | Menyesuaikan tampilan _caption_ gambar dan tabel (opsi `font=small`). | [CTAN](https://www.ctan.org/pkg/caption) |
+| `float` | Mengontrol penempatan objek _float_ (gambar, tabel) dengan lebih presisi. | [CTAN](https://www.ctan.org/pkg/float) |
+| `apacite` | Gaya sitasi dan daftar pustaka APA (bawaan _template_). | [CTAN](https://www.ctan.org/pkg/apacite) |
+ 
 > [!NOTE]
-> Di versi _template_ saat ini, ada beberapa _package_ yang di-_comment_ karena kurang diperlukan, namun Anda tetap bisa memuat _package_ tersebut saat benar-benar diperlukan.
-> 
-> - `lstfiracode` tidak dimuat sejak adanya perubahan _typeface/font monospace_ bawaan menjadi Latin Modern Mono.
+> `apacite` adalah gaya selingkung referensi bawaan. _File_ `main.tex` juga menyediakan pilihan untuk gaya selingkung referensi IEEE (`cite` + `\bibliographystyle{ieeetr}`) yang nonaktif secara bawaan. Anda tinggal tukar saja bagian mana yang di-_comment_ jika ingin mengganti gaya sitasinya.
+ 
+### _Opsional (Nonaktif Bawaan)_
+ 
+_Package_ berikut sudah di-_comment_ di _file_ `main.tex` sejak awal agar tidak memberatkan _template_. Anda tinggal hilangkan _comment_-nya (tanda persen di depan) untuk mengaktifkan fitur yang dibutuhkan.
+ 
+| _Package_ | Fitur yang Aktif (dari _Package_ dan _Template_) | Sumber |
+|---|---|---|
+| `listings` | Sisipan kode program (_environment_ `lstlisting`, `lstcode`; perintah `lstinline`, `inlinesnippet`). | [CTAN](https://www.ctan.org/pkg/listings) |
+| `tcolorbox` | Kotak teks (`blockquote`, `textbox`, `theorembox`, `lemmabox`, `definitionbox`, `example`, dan `lstcode`). | [CTAN](https://www.ctan.org/pkg/tcolorbox) |
+| `glossaries-extra` | Glosarium/daftar istilah. | [CTAN](https://www.ctan.org/pkg/glossaries-extra) |
+ 
+### _Dipakai Tergantung Jenis Mesinnya (PDFLaTeX & LuaLaTeX)_
+ 
+Pilihan huruf (`mainfont`, `sansfont`, `monofont`) dimuat lewat _package_ yang berbeda tergantung mesin kompilasi yang Anda pakai. Panduan lengkap tentang tiap pilihan huruf ada di halaman [Penyetelan Dasar _Template_](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/wiki/Penyetelan-Dasar-Template).
+ 
+#### Untuk `pdflatex`
+ 
+`fontenc` (dengan `T1`) selalu dimuat, lalu salah satu _package_ berikut dipilih otomatis sesuai opsi `mainfont`/`sansfont`/`monofont` yang Anda tulis di _document class_.
+ 
+**Huruf Utama & Matematika** --- `mainfont`
+ 
+| Nilai `mainfont` | _Package_ yang Dimuat |
+|---|---|
+| `times` | `newtxtext` + `newtxmath` |
+| `tex-gyre-termes` | `tgtermes` + `newtxmath` |
+| `xits` | `newtxtext` + `newtxmath` (pengganti) |
+| `garamond` | `ebgaramond` + `newtxmath` |
+| `libertinus` | `libertine` + `libertinust1math` |
+| _(kosong)_ | `lmodern` |
+ 
+**Huruf _Sans Serif_** --- `sansfont`
+ 
+| Nilai `sansfont` | _Package_ yang Dimuat |
+|---|---|
+| `aptos` | `sourcesanspro` (pengganti) |
+| `calibri` | `carlito` (pengganti) |
+| `alegreya` | `AlegreyaSans` |
+| `noto` | `noto-sans` |
+| _(kosong)_ | Tidak ada _package_ tambahan |
+ 
+**Huruf _Monospace_** --- `monofont`
+ 
+| Nilai `monofont` | _Package_ yang Dimuat |
+|---|---|
+| `courier-new` | `courier` (pengganti) |
+| `consolas` | `inconsolata` (pengganti) |
+| `cascadia` | `cascadia-code` |
+| `fira` | `FiraMono` |
+| `jetbrains` | `beramono` (pengganti) |
+| _(kosong)_ | Tidak ada _package_ tambahan |
+ 
+> [!NOTE]
+> Beberapa huruf digantikan dengan _package_ yang paling mendekati saat memakai `pdflatex` (misalnya `times`/`xits` sama-sama jatuh ke New TX, `aptos` ke Source Sans Pro, `calibri` ke Carlito, `consolas` ke Inconsolata, `jetbrains` ke Bera Mono), sesuai tabel padanan yang lebih lengkap di halaman [Penyetelan Dasar _Template_](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/wiki/Penyetelan-Dasar-Template).
+ 
+#### Untuk `xelatex`/`lualatex`
+ 
+| _Package_ | Keterangan | Sumber |
+|---|---|---|
+| `fontspec` | Pembaca _font_ terinstal agar bisa memakai huruf sistem (`.otf`/`.ttf`) langsung lewat nama hurufnya. | [CTAN](https://www.ctan.org/pkg/fontspec) |
+| `unicode-math` | Menggunakan _font Unicode_ untuk matematika. | [CTAN](https://www.ctan.org/pkg/unicode-math) |
+ 
+> [!TIP]
+> Berbeda dari `pdflatex`, huruf yang dipilih di `xelatex`/`lualatex` (Times New Roman, XITS Math, EB Garamond, Aptos, Cascadia Code, dsb.) dimuat langsung sebagai huruf sistem (terinstal) lewat `\setmainfont`, `\setmathfont`, `\setsansfont`, dan `\setmonofont` dan tidak memakai _package_ CTAN terpisah seperti pada `pdflatex`. Karena itu, kualitas dan ketersediaan hurufnya bergantung pada apakah huruf tersebut sudah terpasang di komputer Anda. Panduan pemasangan huruf yang belum tersedia secara bawaan (seperti Aptos dan JetBrains Mono) ada di halaman [Penyetelan Dasar _Template_](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/wiki/Penyetelan-Dasar-Template).
 
 
 
@@ -353,7 +414,7 @@ Untuk memunculkan Daftar Isi, hilangkan _comment_ (tanda persen yang menghalangi
 
 ## Daftar Gambar, Daftar Tabel, Daftar Kode
 
-Daftar sisipan langsung digunakan hanya pada _template_ Makalah Lanjutan (Skripsi). Daftar sisipan dapat dimunculkan pada _template_ Makalah. Daftar sisipan dapat dipakai pula untuk _template_ Lembar Jawaban dan Buku Tugas jika sisipan gambar, tabel, atau kode ada 5 atau lebih. Daftar sisipan tidak disarankan untuk Artikel Ilmiah.
+Daftar sisipan langsung digunakan hanya pada _template_ Makalah Lanjutan (Skripsi). Daftar sisipan dapat dimunculkan pada _template_ Makalah. Daftar sisipan dapat dipakai pula untuk _template_ Lembar Jawaban dan Buku Tugas jika sisipan gambar, tabel, atau kode ada 5 atau lebih. Daftar sisipan kurang disarankan untuk Artikel Ilmiah.
 
 Daftar Gambar dan Tabel dapat dimunculkan dengan menghilangkan _comment_ (tanda persen yang menghalangi di depan) pada bagian `\listoffigures` dan `\listoftables` di `main.tex`---boleh salah satu atau keduanya sesuai keperluan. Kodenya sudah dijajarkan dan berada setelah Daftar Isi `\tableofcontents`
 
