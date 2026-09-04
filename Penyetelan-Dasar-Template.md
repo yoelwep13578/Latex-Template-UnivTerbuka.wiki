@@ -901,17 +901,9 @@ Huruf _monospace_ digunakan untuk menulis kode pemrograman (_source code_), _syn
 
 
 
-<h1 align="center">
-<picture>
-<source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
-<img align="center" height="64pt" src="https://github.com/user-attachments/assets/c64ff792-0b25-40e0-bd22-fb418434a8ca" />
-</picture>
-Penyetelan Tipografi
-<picture>
-<source srcset="https://github.com/user-attachments/assets/2e77e475-90ff-45a9-88fd-93459bd456b6" media="(prefers-color-scheme: dark)" />
-<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eda1c879-88f4-45e0-946a-7a2945e102ff" />
-</picture>
-</h1>
+<h1 align="center">Penyetelan Tipografi</h1>
+
+
 
 ## Jarak _Indent_ --- `indent`
 
@@ -1025,17 +1017,9 @@ Anda dapat melihat gambaran _microtype_ di bawah ini. Sebelah kiri tidak menggun
 
 
 
-<h1 align="center">
-<picture>
-<source srcset="https://github.com/user-attachments/assets/5163e579-165d-4279-9138-587780e08b34" media="(prefers-color-scheme: dark)" />
-<img align="center" height="64pt" src="https://github.com/user-attachments/assets/c64ff792-0b25-40e0-bd22-fb418434a8ca" />
-</picture>
-Penyetelan Lampiran
-<picture>
-<source srcset="https://github.com/user-attachments/assets/2e77e475-90ff-45a9-88fd-93459bd456b6" media="(prefers-color-scheme: dark)" />
-<img align="center" height="64pt" src="https://github.com/user-attachments/assets/eda1c879-88f4-45e0-946a-7a2945e102ff" />
-</picture>
-</h1>
+<h1 align="center">Penyetelan Lampiran</h1>
+
+
 
 ## Daftar Lampiran --- `listappendix`
 
@@ -1222,19 +1206,72 @@ Lampiran 4   Dokumentasi dan Perizinan . . . . . . . . . . . . . . . .  D-1
 
 
 
-<h1 align="center">Penyetelan Bahasa Istilah Sitasi & Referensi</h1>
+<h1 align="center">Sitasi & Referensi</h1>
 
 
 
-## Bahasa Inggris (Bawaan) --- Setelan `apa` Tidak Dipakai
+## Pemakaian Pengolah Bibliografi BibLaTeX --- `biblatex`
 
-Gaya sitasi APA yang asli sebenarnya berbahasa Inggris. 
+Selayaknya LaTeX yang menjadi penerus modern dari TeX, ada pula mesin pengolah `.bib` BibLaTeX yang lebih modern dan hampir ditujukan untuk menggantikan BibTeX. Sayangnya hanya _"hampir"_ karena pihak penerbit sudah sejak lama menggunakan BibTeX, serta tidak semuanya bersedia memasang BibLateX dan Biber. Aturan mengenai kapan saat yang pas untuk memakai BibLaTeX kira-kira seperti ini:
+
+> Anda dibolehkan memakai BibLaTeX jika karya tulisnya mulai dibuat dengan tangan Anda sendiri, dihasilkan dengan perangkat sendiri, dan hanya diserahkan dalam hasil jadinya saja (PDF). Akan tetapi, jangan coba-coba pakai BibLaTeX jika pada akhirnya Anda disuruh menyerahkan transkrip LaTeX untuk diterbitkan.
+
+> [!IMPORTANT]
+> BibLaTeX membutuhkan Biber sebagai _backend_ pemrosesnya. Pastikan Anda memiliki Biber di distribusi LaTeX dan mengatur di _LaTeX editor_ agar _bibliography manager_-nya memakai Biber.
 
 
 
-## Bahasa Campuran Inggris dan Indonesia --- `apa=campuran`
+## Pilihan Gaya Referensi --- `bibstyle`
 
-APA Bahasa Campuran pada _template_ ini hanya menerjemahkan istilah APA-nya saja, sedangkan singkatan akan dipertahankan dengan bahasa aslinya.
+Sebagian besar karya tulis biasanya menggunakan _APA style_, dengan edisi terbaru APA 7. Namun ada kalanya juga gaya selingkung yang masih setia dengan APA 6, termasuk Universitas Terbuka (berdasarkan pedoman MKKI4450). Pada _template_ ini, gaya sitasi dan referensi yang dipilih adalah APA 6. _Mengapa begitu?_ Karena APA 7 hanya bisa diperoleh dengan memakai BibLaTeX, serta _template_ ini tidak ditujukan untuk langsung menggunakan BibLaTeX sebagai bawaan.
+
+### _American Psychological Association 6th Edition_ --- `bibstyle=apa6`
+
+Format lawas yang dirilis tahun 2009 dan masih banyak dipakai meski sudah ada versi baru. APA 6 biasa dipakai untuk karya tulis yang berhubungan dengan ilmu sosial, psikologi, bisnis, dan pendidikan.
+
+**Contoh Hasil**
+
+<p align="center">
+<img alt="image" src="https://github.com/user-attachments/assets/8530ae9a-37f8-4b9b-8e49-0c28221808c8" />
+</p>
+
+### _American Psychological Association 7th Edition_ --- `bibstyle=apa`
+
+> [!NOTE]
+> APA 7 tidak bisa digunakan di `bibtex` karena tidak didukung oleh `apacite`. Jika memilih ini, gaya selingkung sitasi & referensinya akan memakai APA 6.
+
+Edisi yang terbaru sejak 2019 untuk menyederhanakan aturan dari APA 6 dan dibuat lebih sah untuk dipakai merujuk media di era digital.
+
+**Contoh Hasil**
+
+<p align="center">
+<img alt="image" src="https://github.com/user-attachments/assets/78a239ab-ce26-4b11-a11d-cad4d8ebc647" />
+</p>
+
+### _Institute of Electrical and Electronics Engineers_ --- `bibstyle=ieee`
+
+Gaya sitasi dan referensi yang dipakai untuk menulis karya tulis yang berhubungan dengan teknik dan teknologi, seperti teknik elektro, ilmu komputer, teknologi informasi, dan robotika.
+
+**Contoh Hasil**
+
+<p align="center">
+<img alt="image" src="https://github.com/user-attachments/assets/96f4a9fb-7982-4fcd-90e2-ca7d7fe16720" />
+</p>
+
+
+
+## Bahasa Istilah Sitasi & Referensi --- `biblang`
+
+### _Bahasa Inggris (Asli) --- Setelan_ `biblang` _Tidak Dipakai_
+
+Gaya sitasi yang asli sebenarnya berbahasa Inggris. 
+
+### _Bahasa Campuran Inggris dan Indonesia_ --- `biblang=campuran`
+
+Bahasa Campuran pada _template_ ini mempertahankan istilah yang lebih lumrah disebut dalam bahasa aslinya. Istilah _et al_ tetaplah _et al_, begitu pula untuk _Editor_, _Slide_, _Online_, _Podcast_, dan lainnya.
+
+<details>
+<summary>Tabel Terjemahan</summary>
 
 Perintah | Istilah Asli (EN) | Terjemahan (ID) | Keterangan
 -- | -- | -- | --
@@ -1255,11 +1292,14 @@ Perintah | Istilah Asli (EN) | Terjemahan (ID) | Keterangan
 `\BRetrieved` | Retrieved ... from | Diakses ..., dari | Keterangan tanggal akses situs web.
 `\BRetrievedFrom` | Retrieved from | Diakses dari | Keterangan sumber tanpa tanggal akses.
 
+</details>
 
+### _Bahasa Indonesia_ --- `biblang=indonesia`
 
-## Bahasa Indonesia --- `apa=indonesia`
+Versi Bahasa Indonesia di _template_ ini akan penggunakan padanan Bahasa Indonesia untuk semua singkatan dan istilahnya. Istilah _et al._ menjadi dkk., lalu _Editor_ menjadi Penyunting (disingkat menjadi penyunt.), _Slide_ menjadi Salindia, _Online_ menjadi Daring, _Podcast_ menjadi Siniar, dan seterusnya.
 
-APA pada versi Bahasa Indonesia di _template_ ini akan menerjemahkan hampir semua singkatan dan istilahnya. Penerjemahan istilah dan singkatan APA (BibTeX) dalam Bahasa Indonesia tidak sepenuhnya sempurna. Contohnya bilangan ordinal pada `1st ed.`, `2nd ed.`, `3rd ed.`, `4th ed.` akan tetap tampil seperti itu.
+<details>
+<summary>Tabel Terjemahan</summary>
 
 Perintah | Istilah Asli (EN) | Terjemahan (ID) | Keterangan
 -- | -- | -- | --
@@ -1291,6 +1331,8 @@ Perintah | Istilah Asli (EN) | Terjemahan (ID) | Keterangan
 `\BAvailFrom` | Available from | Tersedia dari | Menunjukkan lokasi keberadaan dokumen.
 `\BRetrieved` | Retrieved ... from | Diakses ..., dari | Keterangan tanggal akses situs web.
 `\BRetrievedFrom` | Retrieved from | Diakses dari | Keterangan sumber tanpa tanggal akses.
+
+</details>
 
 
 
