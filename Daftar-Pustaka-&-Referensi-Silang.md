@@ -1,6 +1,192 @@
-<h1 align="center">Mengenal BibTeX dan BibLaTeX</h1>
+<h1 align="center">Mengenal Sistem Manajemen Referensi</h1>
 
-BibTeX adalah sebuah sistem manajemen referensi yang memisahkan data sumber sitasi (disimpan dalam _file_ `.bib`) dengan tampilan sitasi yang ada di dalam dokumen. Keuntungannya adalah Anda cukup memasukkan data sekali (di dalam `reference.bib`), dan Anda bisa mengutipnya berkali-kali dengan format yang sama.
+LaTeX memakai sistem manajemen referensi untuk memisahkan data sumber sitasi (disimpan dalam _file_ `.bib`) dengan tampilan sitasi yang muncul di dalam dokumen. Data tersebut cukup dimasukkan di dalam _file_ `.bib` (`reference.bib`), lalu Anda dapat mengutipnya berkali-kali dengan format tampilan yang konsisten dan otomatis menyesuaikan diri (nomor urut, urutan abjad, dsb.) setiap kali dokumen di-_compile_ ulang.
+
+Ada dua mesin utama yang dapat memproses _file_ `.bib` tersebut, yaitu **BibTeX** dan **BibLaTeX**.
+
+## BibTeX (Mesin Klasik)
+
+BibTeX adalah program pemroses referensi yang sudah ada sejak lama dan menjadi standar bawaan LaTeX. Cara kerja yang terjadi saat memakai LaTeX murni kira-kira seperti ini:
+
+1. Anda menuliskan data pustaka di dalam `reference.bib` menggunakan _entry_ seperti `@article`, `@book`, dll.
+2. Di dokumen `.tex`, Anda memanggil paket gaya sitasi (`\bibliographystyle{...}`) dan lokasi _file_ pustaka (`\bibliography{...}`).
+3. Anda akan menjalankan program `bibtex` untuk memproses `.bib` menjadi daftar pustaka dan sitasi yang dapat ditampilkan mengutip.
+4. Anda menjalankan proses kompilasi dokumen dari `pdflatex`/`lualatex`--> `bibtex` --> `pdflatex`/`lualatex` (2x) agar sitasi, referensi silang, dan daftar pustaka bisa tampil dengan benar.
+
+*File* gaya tampilan yang dipakai BibTeX adalah `.bst` (_bibliography style_) untuk menentukan urutan _field_ serta format keluaran sitasi & referensi. Pada _template_ ini, _file citation style_ yang digunakan di antaranya `apacite`, `IEEEtran`, `IEEEtranN` (khusus `natbib`).
+
+## BibLaTeX (Mesin Modern)
+
+BibLaTeX adalah program yang lebih baru dan lebih fleksibel yang ditujukan untuk menggantikan BibTeX, umumnya dipasangkan dengan _backend_ Biber. Cara kerja yang terjadi di LaTeX murni adalah seperti ini:
+
+1. Anda menuliskan data pustaka di `reference.bib`. Sebagian besar _entry_ dan _field_ mirip BibTeX, tetapi ada beberapa yang menjadi tambahan (misalnya _entry_  `@online` atau _field_ `date` pengganti `year`/`month`/`day`).
+2. Di dokumen `.tex`, Anda memuat paket `\usepackage[style=..., backend=biber]{biblatex}` dan menuliskan `\addbibresource{reference.bib}`.
+3. Anda akan menjalankan `biber` (`bibtex` tidak akan dipakai) untuk memproses data pustaka.
+4. Anda menjalankan proses kompilasi dokumen dari `pdflatex`/`lualatex`--> `biber` --> `pdflatex`/`lualatex` (2x) seperti biasanya.
+
+BibLaTeX memerlukan `biber` sebagai program tambahan (harus tersedia di distribusi TeX Anda, umumnya sudah ada di TeX Live/MiKTeX modern). Anda perlu mempertimbangkan untuk kembali memakai BibTeX jika karya tulis Anda mau diterbitkan dengan menyerahkan transkrip LaTeX-nya.
+
+> [!IMPORTANT]
+> BibTeX klasik (dan gaya-gayanya seperti `apacite`, `IEEEtran`, `IEEEtranN`) berjalan lancar di pdfLaTeX maupun LuaLaTeX. BibLaTeX dengan Biber juga kompatibel dengan kedua mesin tersebut, namun beberapa gaya BibLaTeX (misalnya yang memakai simbol Unicode lanjutan) bekerja lebih optimal di LuaLaTeX.
+
+## Perbedaan BibTeX dan BibLaTeX
+
+| Aspek | BibTeX | BibLaTeX |
+|---|---|---|
+| Program pemroses | `bibtex` | `biber` |
+| Paket di _preamble_ | Tidak wajib (bawaan LaTeX) | `biblatex` |
+| Perintah daftar pustaka | `\bibliography{...}` | `\addbibresource{...}` dan `\printbibliography` |
+| _Field_ tanggal | `year`, `month`, `day` terpisah | Bisa disatukan sebagai `date={YYYY-MM-DD}` |
+
+## Cara Kompilasi Bib
+
+### _Cara Memakai BibTeX (termasuk_ `apacite`, `IEEEtran`, `IEEEtranN`_)_
+
+Gambaran umum saat memakai LaTeX murni biasanya melakukan hal berikut:
+
+1. Tulis data pustaka di `reference.bib`.
+2. Panggil `\bibliographystyle{NAMA_GAYA}` dan `\bibliography{reference}` di dokumen `.tex` (untuk `IEEEtranN`, tambahkan juga `\usepackage{natbib}` di _preamble_).
+3. Jalankan `pdflatex`/`xelatex`/`lualatex` sekali (untuk menghasilkan info sitasi awal).
+4. Jalankan `bibtex NAMA_FILE` (tanpa ekstensi `.tex`) untuk memproses `reference.bib`.
+5. Jalankan `pdflatex`/`xelatex`/`lualatex` dua kali lagi agar nomor sitasi dan daftar pustaka tampil benar.
+
+> Di _editor_ LaTeX modern, langkah 3-5 biasanya berjalan otomatis saat Anda menekan tombol "Compile"/"Recompile" beberapa kali, atau otomatis terdeteksi dari pengaturan proyek dokumennya.
+
+Pada _template_ ini, langkah 2 dapat disederhanakan dengan memasang setelan `bibstyle` untuk memilih gaya selingkung sitasi & referensi. Lanjutannya Anda hanya perlu menulis data pustaka dan memulai proses kompilasi dokumennya.
+
+### _Cara Memakai BibLaTeX (termasuk_ `biblatex-apa`, `biblatex-ieee`_)_
+
+> [!IMPORTANT]
+> Penyediaan BibLaTeX pada _template_ ini memerlukan mesin pemroses Biber, jadi pastikan dulu bahwa Biber sudah terpasang.
+> 
+> <details>
+> <summary>Cara instal Biber di MikTeX (Windows)</summary>
+> 
+> Biber sudah disediakan saat memasang MikTeX. Jika kurang yakin memiliki Biber, instal saja dengan cara berikut:
+> 
+> 1. Cari dan buka **MikTeX Console** (ada di _Start Menu_)
+> 2. Pada _sidebar_ kiri, pilih **_Packages_**
+> 3. Cari `biber` atau `biber-windows-x64` di pencarian
+> 4. Pilih _package_ tersebut lalu klik **_Install_** atau **_Update_**
+> </details>
+>
+> <details>
+> <summary>Cara instal Biber di TeXLive</summary>
+> 
+> Buka terminal dan jalankan perintah instalasi Biber melalui `tlmgr`
+> 
+> ```bash
+> tlmgr install biber
+> ```
+> </details>
+>
+> <details>
+> <summary>Cara instal Biber di distribusi Linux</summary>
+> 
+> Jika TeXLive diinstal melalui _package manager_ seperti `apt`, `pacman`, `dnf`, dan lainnya, disarankan memasang Biber dari _package manager_ Linux. Pemasangan cara ini tidak perlu dilakukan jika Biber yang terpasang dalam `tlmgr` bisa digunakan oleh _editor LaTeX_ Anda.
+> 
+> **Debian dan Turunannya**
+> ```bash
+> sudo apt install biber
+> ```
+>
+> **Arch**
+> ```bash
+> sudo pacman -S biber
+> ```
+>
+> **Fedora**
+> ```bash
+> sudo dnf install biber
+> ```
+>
+> **openSUSE**
+> ```bash
+> sudo zypper install biber
+> ```
+>
+> </details>
+
+Beberapa hal berikut perlu dilakukan saat memakai LaTeX murni:
+
+1. Tulis data pustaka di `reference.bib`.
+2. Panggil `\usepackage[style=apa, backend=biber]{biblatex}` (atau `style=ieee`) di preamble, lalu `\addbibresource{reference.bib}`.
+3. Tempatkan `\printbibliography` di lokasi daftar pustaka akan tampil.
+4. Jalankan `pdflatex`/`xelatex`/`lualatex` sekali.
+5. Jalankan `biber NAMA_FILE` (tanpa ekstensi `.tex`) untuk memproses `reference.bib`.
+6. Jalankan `pdflatex`/`xelatex`/`lualatex` dua kali lagi.
+
+> Di _editor_ LaTeX modern, langkah 3-5 biasanya berjalan otomatis saat Anda menekan tombol "_Compile_"/"_Recompile_" beberapa kali, atau otomatis terdeteksi dari pengaturan proyek dokumennya.
+
+Pada _template_ ini, langkah 2 dapat disederhanakan dengan memasang setelan `biblatex` dan `bibstyle` untuk memilih gaya selingkung sitasi & referensi yang sesuai untuk BibLaTeX. Selanjutnya Anda hanya perlu menulis data pustaka dan memulai proses kompilasi dokumennya.
+
+
+
+<h1 align="center">Gaya Selingkung dan Cara Menulis Bib</h1>
+
+## Gaya Selingkung Sitasi dan Referensi
+
+### _APA 6_
+
+Pada _template_ ini, APA 6 (`bibstyle=apa6`) dipilih sebagai setelan bawaan yang langsung menjalankan perintah ini di LaTeX murni:
+
+```latex
+\usepackage[natbibapa]{apacite}
+\bibliographystyle{apacite}
+
+\begin{document}
+    ...
+    \biblography{reference.bib}
+    ...
+\end{document}
+```
+
+Bagi yang mau menggunakan APA 6 dengan BibTeX di _template_ ini, tambahkan setelan `biblatex` di dalam _document class_ `artikelmakalah`. Setelan tersebut akan menjalankan perintah seperti ini:
+
+```latex
+\usepackage[backend=biber, style=apa6, natbib=true]{biblatex}
+\addbibresource{reference.bib}
+
+\begin{document}
+    ...
+    \printbiblography
+    ...
+\end{document}
+```
+
+### _APA 7_
+
+APA 7 hanya bisa digunakan dengan BibLaTeX. Untuk memakainya di _template_ ini, tambahkan setelan `biblatex` dan `bibstyle=apa` di dalam _document class_ `artikelmakalah`. Perintah yang berjalan atas setelan tersebut adalah seperti ini:
+
+```latex
+\usepackage[backend=biber, style=apa, natbib=true]{biblatex}
+\addbibresource{reference.bib}
+
+\begin{document}
+    ...
+    \printbiblography
+    ...
+\end{document}
+```
+
+### _IEEE_
+
+Untuk memakai IEEE di _template_ ini, tambahkan setelan `bibstyle=ieee` 
+
+Sementara untuk memakainya dengan BibLaTeX, tambahkan lagi `biblatex` sehingga Anda punya `biblatex` dan `bibstyle=ieee` di _document class_ `artikelmakalah`. Perintah yang dijalankan nanti adalah seperti ini:
+
+```latex
+\usepackage[backend=biber, style=ieee, sorting=none, natbib=true]{biblatex}
+\DeclareLanguageMapping{indonesian}{indonesian-ieee}
+\addbibresource{reference.bib}
+
+\begin{document}
+    ...
+    \printbiblography
+    ...
+\end{document}
+```
+
 
 ## Format Dasar
 
@@ -23,7 +209,7 @@ Atau
 - `FIELD` umumnya diisi dengan `author`, `year`, `title`, dll.
 - `ISIAN_FIELD` diisi sesuai _field_ yang berkenaan. Tanda pembatasnya dapat menggunakan `{}` atau `""`.
 
-## _Entry_
+## _Entry_ BibTeX
 
 Diperoleh dari https://www.bibtex.com/e/entry-types/, _entry_ jenis pustaka BibTeX yang tersedia di antaranya:
 
@@ -297,7 +483,90 @@ Dokumen yang belum diterbitkan secara resmi, seperti draf makalah atau naskah ya
 
 > Suresh, M. (2006). _Evolution: a revised theory_.
 
-## _Field_
+
+## _Entry_ BibLaTeX
+
+Beberapa gaya di atas (APA 7 dan IEEE bersamaan `biblatex`) menggunakan BibLaTeX, yang memiliki sejumlah _entry_ berbeda dari BibTeX klasik. Sebagian besar _entry_ BibTeX tetap dikenali BibLaTeX dengan nama yang sama (`@article`, `@book`, `@booklet`, `@inbook`, `@incollection`, `@proceedings`, `@inproceedings`, `@manual`, `@misc`, `@unpublished`), namun ada beberapa _entry_ yang **berganti nama** atau **digabung**. Tabel berikut merangkum bagian yang berbeda saja.
+
+| _Entry_ BibTeX | Padanan BibLaTeX | Keterangan |
+| --- | --- | --- |
+| `@techreport` | `@report` | Nama _entry_ berganti. _Field_ `institution` tetap dipakai; `type` dapat diisi jenis laporan seperti sebelumnya. |
+| `@mastersthesis` | `@thesis` dengan `type={mathesis}` | Kedua jenis tesis digabung menjadi satu _entry_ `@thesis`, dibedakan lewat _field_ `type`. |
+| `@phdthesis` | `@thesis` dengan `type={phdthesis}` | Sama seperti di atas, gunakan `type={phdthesis}`. |
+| _(tidak ada di BibTeX klasik)_ | `@online` | BibLaTeX menyediakan _entry_ khusus untuk sumber daring, sehingga situs _web_ tidak perlu lagi "dipaksakan" ke dalam `@misc`. |
+
+### `@report`
+
+**Wajib Ada**: `author`, `title`, `type`, `institution`, `year`/`date`
+
+**Opsional**: `number`, `location`, `month`, `note`
+
+```bibtex
+@report{CitekeyReport,
+  author      = {Bennett, Vicki and Bowman, Kate and Wright, Sarah},
+  title       = {Wasatch Solar Project Final Report},
+  type        = {techreport},
+  institution = {Salt Lake City Corporation},
+  location    = {Salt Lake City, UT},
+  number      = {DOE-SLC-6903-1},
+  date        = {2018-09}
+}
+```
+
+> Bennett, V., Bowman, K., & Wright, S. (2018). _Wasatch Solar Project Final Report_. Salt Lake City, UT: Salt Lake City Corporation.
+
+### `@thesis`
+
+**Wajib Ada**: `author`, `title`, `type`, `institution`, `year`/`date`
+
+**Opsional**: `location`, `note`
+
+`type` diisi salah satu dari: `mathesis` (tesis magister), `phdthesis` (disertasi doktor), atau teks bebas seperti `{Skripsi sarjana tidak diterbitkan}` untuk kebutuhan lokal seperti pada pedoman UT.
+
+```bibtex
+@thesis{sitinjak2006:analisis-saham,
+  author      = {Sitinjak, Mula Pandapotan},
+  title       = {Analisis Faktor yang Memengaruhi Harga Saham Industri Perbankan di {B}ursa {E}fek {J}akarta},
+  type        = {mathesis},
+  institution = {Universitas Terbuka},
+  date        = {2006}
+}
+```
+
+> Sitinjak, M. P. (2006). _Analisis faktor yang memengaruhi harga saham industri perbankan di Bursa Efek Jakarta_ (Tesis magister). Universitas Terbuka.
+
+```bibtex
+@thesis{dwipayana2017:parkir,
+  author      = {Dwipayana, I Made Murti Wangsa},
+  title       = {Analisis Karakteristik dan Kebutuhan Parkir di Kawasan Pariwisata {ITDC} {N}usa {D}ua},
+  type        = {Skripsi sarjana tidak diterbitkan},
+  institution = {Universitas Udayana},
+  date        = {2017}
+}
+```
+
+> Dwipayana, I. M. M. W. (2017). _Analisis karakteristik dan kebutuhan parkir di kawasan pariwisata ITDC Nusa Dua_ (Skripsi sarjana tidak diterbitkan). Universitas Udayana.
+
+### `@online`
+
+**Wajib Ada**: `author`/`editor` (jika ada), `title`, `year`/`date`, `url`
+
+**Opsional**: `urldate`, `note`
+
+```bibtex
+@online{soekatno-2021:konjungsi-dimana,
+  author  = {Soekatno, Revi},
+  title   = {Bagaimana penggunaan kata penghubung ``di mana''? Apakah ini baku?},
+  date    = {2021-05-11},
+  url     = {https://qr.ae/p2iXdi},
+  urldate = {2025-09-14}
+}
+```
+
+> Soekatno, R. (2021, May 11). _Bagaimana penggunaan kata penghubung "di mana"? Apakah ini baku?_. Retrieved September 14, 2025, from https://qr.ae/p2iXdi
+
+
+## _Field_ BibTeX
 
 | Field          | Kewajiban   | Keterangan                                     |
 | -------------- | ----------- | ---------------------------------------------- |
@@ -325,6 +594,21 @@ Dokumen yang belum diterbitkan secara resmi, seperti draf makalah atau naskah ya
 | `isbn`         | Non-standar | _International Standard Book Number_ (ISBN).   |
 | `urldate`      | Non-standar | Tanggal akses.                                 |
 | `url`          | Non-standar | _Link_ URL.                                    |
+
+## Padanan _Field_ BibTeX ke BibLaTeX
+
+Beberapa _field_ berganti nama saat berpindah dari BibTeX ke BibLaTeX. Tabel berikut hanya mencakup _field_ yang berbeda. _Field_ lain seperti `author`, `title`, `editor`, `publisher`, `volume`, `number`, `pages`, `series`, `edition`, `note`, `url`, `doi`, `isbn`, `issn` tetap memakai nama yang sama.
+
+| _Field_ BibTeX | Padanan BibLaTeX | Keterangan |
+| --- | --- | --- |
+| `year` + `month` + `day` | `date` | Digabung jadi satu _field_ berformat ISO `date={YYYY-MM-DD}`, `date={YYYY-MM}`, atau `date={YYYY}`. Boleh tetap menulis `year`/`month`/`day` terpisah jika lebih nyaman. BibLaTeX masih mengenalinya, namun `date` lebih disarankan karena mendukung rentang tanggal (`date={2020/2021}`). |
+| `address` | `location` | Nama _field_ berganti; isian dan cara penulisannya sama persis. |
+| `journal` | `journaltitle` | Nama _field_ berganti; isian dan cara penulisannya sama persis. |
+| `school` | `institution` | Berlaku khusus untuk _entry_ `@thesis` (padanan `@mastersthesis`/`@phdthesis`). |
+| `urldate` | `urldate` | Tetap sama namanya, namun format tanggal mengikuti aturan `date` (ISO), misalnya `urldate={2025-09-14}` alih-alih `urldate={September 14, 2025}`. |
+
+> [!NOTE]
+> _Field_ dengan nama sama (`author`, `title`, dst.) tetap mengikuti aturan pengisian yang telah dijelaskan di bagian **Contoh Isian _Field_** sebelumnya, misalnya cara menulis nama lembaga dengan `{{}}` atau menjaga huruf kapital judul dengan `{}` tetap berlaku sama persis di BibLaTeX.
 
 ## Contoh Isian _Field_
 
