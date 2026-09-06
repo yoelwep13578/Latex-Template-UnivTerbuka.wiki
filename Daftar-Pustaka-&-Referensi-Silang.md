@@ -128,7 +128,10 @@ Pada _template_ ini, langkah 2 dapat disederhanakan dengan memasang setelan `bib
 
 ### _APA 6_
 
-Pada _template_ ini, APA 6 (`bibstyle=apa6`) dipilih sebagai setelan bawaan yang langsung menjalankan perintah ini di LaTeX murni:
+Pada _template_ ini, APA 6 (`bibstyle=apa6`) dipilih sebagai setelan bawaan.
+
+<details>
+<summary>Perintah yang dijalankan di LaTeX murni</summary>
 
 ```latex
 \usepackage[natbibapa]{apacite}
@@ -136,12 +139,16 @@ Pada _template_ ini, APA 6 (`bibstyle=apa6`) dipilih sebagai setelan bawaan yang
 
 \begin{document}
     ...
-    \biblography{reference.bib}
+    \bibliography{reference.bib}
     ...
 \end{document}
 ```
+</details>
 
-Bagi yang mau menggunakan APA 6 dengan BibTeX di _template_ ini, tambahkan setelan `biblatex` di dalam _document class_ `artikelmakalah`. Setelan tersebut akan menjalankan perintah seperti ini:
+Bagi yang mau menggunakan APA 6 dengan BibTeX di _template_ ini, tambahkan setelan `biblatex` di dalam _document class_ `artikelmakalah`.
+
+<details>
+<summary>Perintah yang dijalankan di LaTeX murni</summary>
 
 ```latex
 \usepackage[backend=biber, style=apa6, natbib=true]{biblatex}
@@ -149,14 +156,18 @@ Bagi yang mau menggunakan APA 6 dengan BibTeX di _template_ ini, tambahkan setel
 
 \begin{document}
     ...
-    \printbiblography
+    \printbibliography
     ...
 \end{document}
 ```
+</details>
 
 ### _APA 7_
 
-APA 7 hanya bisa digunakan dengan BibLaTeX. Untuk memakainya di _template_ ini, tambahkan setelan `biblatex` dan `bibstyle=apa` di dalam _document class_ `artikelmakalah`. Perintah yang berjalan atas setelan tersebut adalah seperti ini:
+APA 7 hanya bisa digunakan dengan BibLaTeX. Untuk memakainya di _template_ ini, tambahkan setelan `biblatex` dan `bibstyle=apa` di dalam _document class_ `artikelmakalah`.
+
+<details>
+<summary>Perintah yang dijalankan di LaTeX murni</summary>
 
 ```latex
 \usepackage[backend=biber, style=apa, natbib=true]{biblatex}
@@ -164,16 +175,40 @@ APA 7 hanya bisa digunakan dengan BibLaTeX. Untuk memakainya di _template_ ini, 
 
 \begin{document}
     ...
-    \printbiblography
+    \printbibliography
     ...
 \end{document}
 ```
+</details>
 
 ### _IEEE_
 
-Untuk memakai IEEE di _template_ ini, tambahkan setelan `bibstyle=ieee` 
+Untuk memakai IEEE di _template_ ini, tambahkan setelan `bibstyle=ieee` di dalam _document class_ `artikelmakalah`.
 
-Sementara untuk memakainya dengan BibLaTeX, tambahkan lagi `biblatex` sehingga Anda punya `biblatex` dan `bibstyle=ieee` di _document class_ `artikelmakalah`. Perintah yang dijalankan nanti adalah seperti ini:
+<details>
+<summary>Perintah yang dijalankan di LaTeX murni</summary>
+
+```latex
+\usepackage[numbers, sort&compress]{natbib}
+\bibliographystyle{IEEEtranN}
+
+\begin{document}
+    ...
+    \bibliography{reference.bib}
+    ...
+\end{document}
+```
+</details>
+
+> [!NOTE]
+> Opsi `numbers` membuat `natbib` beralih dari sitasi _author-year_ (bawaan) ke sitasi nomor, sehingga `\citep{key}` menghasilkan `[1]` dan `\citet{key}` menghasilkan `Sucipto [1]`. Opsi `sort&compress` hanya untuk menggabung beberapa sitasi yang dipanggil dalam satu perintah (`[1]–[3]` alih-alih `[1], [2], [3]`). 
+>
+> Perintah `\citeyear{key}` terkecuali dari opsi `numbers` sehingga tetap menampilkan tahun.
+
+Sementara untuk memakainya dengan BibLaTeX, tambahkan lagi `biblatex` sehingga Anda punya `biblatex` dan `bibstyle=ieee` di _document class_ `artikelmakalah`. 
+
+<details>
+<summary>Perintah yang dijalankan di LaTeX murni</summary>
 
 ```latex
 \usepackage[backend=biber, style=ieee, sorting=none, natbib=true]{biblatex}
@@ -182,10 +217,11 @@ Sementara untuk memakainya dengan BibLaTeX, tambahkan lagi `biblatex` sehingga A
 
 \begin{document}
     ...
-    \printbiblography
+    \printbibliography
     ...
 \end{document}
 ```
+</details>
 
 
 ## Format Dasar
@@ -369,7 +405,7 @@ Prosiding konferensi.
 
 Panduan untuk mesin atau perangkat lunak, seperti yang disertakan saat pembelian untuk menjelaskan cara pengoperasian kepada pemilik baru.
 
-**Wajib Ada``: `title`
+**Wajib Ada**: `title`
 
 **Opsional**: `author`, `organization`, `address`, `edition`, `month`, `year`, `note`
 
@@ -521,7 +557,7 @@ Beberapa gaya di atas (APA 7 dan IEEE bersamaan `biblatex`) menggunakan BibLaTeX
 
 **Opsional**: `location`, `note`
 
-`type` diisi salah satu dari: `mathesis` (tesis magister), `phdthesis` (disertasi doktor), atau teks bebas seperti `{Skripsi sarjana tidak diterbitkan}` untuk kebutuhan lokal seperti pada pedoman UT.
+`type` diisi salah satu dari: `mathesis` (tesis magister), `phdthesis` (disertasi doktor), atau teks bebas seperti `{Skripsi sarjana tidak diterbitkan}` jika kebutuhannya berbeda.
 
 ```bibtex
 @thesis{sitinjak2006:analisis-saham,
