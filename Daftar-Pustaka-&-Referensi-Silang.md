@@ -122,7 +122,8 @@ Pada _template_ ini, langkah 2 dapat disederhanakan dengan memasang setelan `bib
 
 
 
-<h1 align="center">Gaya Selingkung dan Cara Menulis Bib</h1>
+<br><br><br><br><br>
+<h1 align="center">Gaya Selingkung, Bahasa, dan Cara Menulis Bib</h1>
 
 ## Gaya Selingkung Sitasi dan Referensi
 
@@ -198,12 +199,18 @@ Untuk memakai IEEE di _template_ ini, tambahkan setelan `bibstyle=ieee` di dalam
     ...
 \end{document}
 ```
-</details>
 
-> [!NOTE]
+> <picture>
+> <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/e56df807-3841-4c26-868d-9886b6b1fd0b" />
+> <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/9cfe7a43-02f9-41b3-80dd-ba5c5881ff53" />
+> <img width="16" />
+> </picture>
+> Note
+>
 > Opsi `numbers` membuat `natbib` beralih dari sitasi _author-year_ (bawaan) ke sitasi nomor, sehingga `\citep{key}` menghasilkan `[1]` dan `\citet{key}` menghasilkan `Sucipto [1]`. Opsi `sort&compress` hanya untuk menggabung beberapa sitasi yang dipanggil dalam satu perintah (`[1]–[3]` alih-alih `[1], [2], [3]`). 
 >
 > Perintah `\citeyear{key}` terkecuali dari opsi `numbers` sehingga tetap menampilkan tahun.
+</details>
 
 Sementara untuk memakainya dengan BibLaTeX, tambahkan lagi `biblatex` sehingga Anda punya `biblatex` dan `bibstyle=ieee` di _document class_ `artikelmakalah`. 
 
@@ -222,6 +229,22 @@ Sementara untuk memakainya dengan BibLaTeX, tambahkan lagi `biblatex` sehingga A
 \end{document}
 ```
 </details>
+
+
+## Bahasa Gaya Selingkung Sitasi & Referensi
+
+Setelah memilih gaya selingkung sitasi & referensi, ada situasi yang mengharuskan semua istilahnya menggunakan padanan Bahasa Indonesia. Pada BibTeX yang menggunakan `apacite` (APA 6) dan `IEEEtranN` (IEEE) di _template_ ini, bahasanya dapat Anda pilih menggunakan setelan `biblang` di _document class_ `artikelmakalah`. Pilihan yang tersedia di antaranya:
+
+- Bahasa Inggris (tidak pakai `biblang`) untuk memakai bahasa aslinya, mengingat APA dan IEEE adalah organisasi yang dinamai dalam bahasa Inggris pula.
+
+- Bahasa Campuran (`biblang=campuran`) untuk memakai Bahasa Indonesia, namun istilah Bahasa Inggris yang umum akan dipertahankan. Contohnya _et al., Editor (ed. / eds.), Online, Slide, Podcast,_ dan lainnya.
+
+- Bahasa Indonesia (`biblang=indonesia`) untuk memakai padanan Bahasa Indonesia. Istilah _et al._ akan diganti menjadi dkk., _Editor_ menjadi Penyunting (penyunt.), _Online_ menjadi Daring, _Slide_ menjadi Salindia, _Podcast_ menjadi Siniar, dan lainnya.
+
+Namun, bahasa pada BibLaTeX sepenuhnya dikendalikan dari setelan bahasa di `babel` (dalam _file_ `main.tex`). _Template_ ini menggunakan `indonesian` sebagai bawaannya.
+
+> [!NOTE]
+> Setelan `biblang` pada _document class_ untuk BibLaTeX akan diabaikan.
 
 
 ## Format Dasar
@@ -688,7 +711,7 @@ Tahun terbit dapat ditulis seperti `year={2026}`, namun cara yang lebih disarank
 
 ### _Month_
 
-Bulan terbitnya tulisan dapat ditulis dengan kode 3 huruf seperti jan, feb, mar, apr, may, jun, jul, aug, sep, oct, nov, dec. Nama bulan tersebut akan tampil dalam bahasa Inggris.
+Bulan terbitnya tulisan dapat ditulis dengan kode 3 huruf seperti jan, feb, mar, apr, may, jun, jul, aug, sep, oct, nov, dec.
 
 ```bibtex
 month=feb
@@ -696,7 +719,9 @@ month=feb
 
 > February
 
-Cara lainnya, buat `{}` lalu isikan dengan nama bulan sesuai bahasa yang Anda gunakan.
+> Februari
+
+Cara lain untuk menulis nama bulan adalah dengan membuat `{}` lalu diisikan dengan nama bulan sesuai bahasa yang Anda gunakan.
 
 ```bibtex
 month={February}
@@ -792,13 +817,12 @@ Bila dikaitkan dengan contoh _URL Date_ sebelumnya, maka hasilnya akan menjadi:
 
 
 
-
-
+<br><br><br><br><br>
 <h1 align="center">Mengelola Daftar Pustaka Bib</h1>
 
 ## Memperoleh Kode dari _Reference Manager_
 
-Cara yang cukup mudah adalah menggunakan aplikasi seperti Zotero, Mendeley, atau EndNote. Pada dasarnya, semua aplikasi tersebut dapat menyediakan BibTeX untuk sumber yang Anda tambahkan.
+Cara yang cukup mudah adalah menggunakan aplikasi seperti Zotero, Mendeley, atau EndNote. Pada dasarnya, semua aplikasi tersebut dapat menyediakan BibTeX untuk sumber yang Anda tambahkan. _Reference manager_ yang disarankan untuk LaTeX biasanya adalah Zotero karena kode `bib`-nya lebih mudah diambil.
 
 1. Pilih referensi yang Anda inginkan.
 2. Klik kanan atau gunakan menu Export.
@@ -823,7 +847,9 @@ Cara yang cukup mudah adalah menggunakan aplikasi seperti Zotero, Mendeley, atau
 
 ## Memperoleh Kode dari Sumber Publikasi
 
-Hampir semua penyedia jurnal (seperti Google Scholar, IEEE, ScienceDirect, ZoteroBib, doi2bib, Bibsonomy, BibTeX Search, Amazon, Nelson Beebe's collection, Citebay, SemanticScholar, ottobib, atau lainnya) menyediakan tombol "Cite" yang berisi salinan sitasi dengan berbagai _style_ dan juga BibTeX. Carilah opsi BibTeX untuk mendapatkan kode yang siap pakai, kemudian _paste_ ke dalam _file_ `reference.bib`.
+Hampir semua penyedia jurnal (seperti Google Scholar, IEEE, ScienceDirect, ZoteroBib, doi2bib, Bibsonomy, BibTeX Search, Amazon, Nelson Beebe's collection, Citebay, SemanticScholar, ottobib, atau lainnya) menyediakan tombol _"Cite"_ yang berisi salinan sitasi dengan berbagai _style_ dan juga BibTeX. 
+
+Carilah opsi BibTeX untuk mendapatkan kode yang siap pakai, kemudian _paste_ ke dalam _file_ `reference.bib`. Bagi yang menggunakan BibLaTeX namun tidak menemukan kode untuk BibLaTeX, pakai saja kode BibTeX dan sesuaikan sedikit pada _entry_ dan _field_-nya seperti yang sudah dijelaskan dalam [_Entry_ BibLaTeX](#entry-biblatex) dan [Padanan _Field_ BibTeX dan BibLaTeX](#padanan-field-bibtex-ke-biblatex).
 
 > [!NOTE]
 > Harap periksa lagi kode yang Anda peroleh dari penyedia sumber referensinya. Beberapa di antaranya mungkin tidak memiliki kode BibTeX yang seharusnya, entah itu salah _entry_, kurang lengkap, maupun isian _field_-nya yang tidak beres.
@@ -831,33 +857,60 @@ Hampir semua penyedia jurnal (seperti Google Scholar, IEEE, ScienceDirect, Zoter
 
 ## Menulis Secara Manual
 
-Ada kalanya Anda perlu sedikit memahami penulisan kode BibTeX secara manual, baik untuk menulisnya sendiri maupun untuk memperbaiki isian yang tidak lengkap dari sumber kodenya.
+Ada kalanya Anda perlu sedikit memahami penulisan kode BibTeX secara manual, baik untuk menulisnya sendiri maupun untuk memperbaiki isian yang tidak lengkap dari sumber kodenya. Contoh-contohnya bisa dilihat di bawah ini.
 
-### Buku
+### _Buku (Keseluruhan dan Sebagian)_
 
-Buku menggunakan _entry_ `@book`. Anda dapat menggunakan `@book` untuk setiap karya terbitan lengkap yang memiliki penerbit jelas. Dalam kebanyakan kasus, cukup isikan saja _field_ `author`, `title`, `year`, `publisher`, dan `address` agar BibTeX dapat menghasilkan kutipan yang benar.
+Pustaka satu keseluruhan buku menggunakan _entry_ `@book`, sedangkan pustaka sebagian isi buku dapat menggunakan `@inbook` atau `@incollection`.
 
-#### Format Sesuai LaTeX/BibTeX: _Field_ yang Tersedia
+Anda dapat menggunakan `@book` untuk setiap karya terbitan lengkap yang memiliki penerbit jelas. Dalam kebanyakan kasus, cukup isikan saja _field_ `author`, `title`, `year`, `publisher`, dan `address` agar BibTeX dapat menghasilkan kutipan yang benar. 
 
-**Contoh:**
+Jika memakai isi dalam buku (`@inbook`/`@incollection`), _field_-sama saja, tapi pakailah `title` untuk mengisi judul bab/bagian, kemudian tambahkan `booktitle` yang diisi dengan judul bukunya.
+
+> [!NOTE]
+> Untuk mengutip sebagian buku (satu bab/bagian saja) pada gaya selingkung referensi IEEE, gantilah _entry_ `@inbook` dengan `@incollection`.
+
+#### Format Sesuai LaTeX (Disarankan)
+
+**Contoh BibTeX**
 
 ```bibtex
 @book{yunus-2022:panduan-matkul-karil,
     author    = {Mohamad Yunus and Kartono and Tuti Purwaningsih and Siti Aisyah and Dewi Juliah Ratnaningsih and Pepi Rospina and Inggit Winarni and Nang Budianto},
-    year      = {2022},
+    year      = 2022,
     title     = {Panduan Mata Kuliah Karya Ilmiah Program Sarjana dan Diploma {IV} {U}niversitas {T}erbuka},
     address   = {Tangerang Selatan},
     publisher = {Universitas Terbuka}
 }
 ```
 
+**Contoh BibLaTeX**
+
+_Entry_ tetap `@book` (tidak berganti nama), namun `year` bisa diganti `date` dan `address` diganti `location` mengikuti [tabel padanan _field_](#padanan-field-bibtex-ke-biblatex) sebelumnya.
+
+```bibtex
+@book{yunus-2022:panduan-matkul-karil,
+    author    = {Mohamad Yunus and Kartono and Tuti Purwaningsih and Siti Aisyah and Dewi Juliah Ratnaningsih and Pepi Rospina and Inggit Winarni and Nang Budianto},
+    date      = 2022,
+    title     = {Panduan Mata Kuliah Karya Ilmiah Program Sarjana dan Diploma {IV} {U}niversitas {T}erbuka},
+    location  = {Tangerang Selatan},
+    publisher = {Universitas Terbuka}
+
+}
+```
+
+**Hasil**
+
 > Yunus, M., Kartono, Purwaningsih, T., Aisyah, S., Ratnaningsih, D. J., Rospina, P., … Budianto, N. (2022). _Panduan mata kuliah karya ilmiah program sarjana dan diploma IV Universitas Terbuka_. Tangerang Selatan: Universitas Terbuka.
 
-#### Format yang Menyesuaikan Pedoman Karya Tulis Universitas Terbuka ![MKWI4560](https://img.shields.io/badge/MKWI4560-p?style=flat-square&logo=bookstack&logoColor=white&color=blue)
+#### Format yang Menyesuaikan Pedoman Karya Tulis Universitas Terbuka (APA) ![MKWI4560](https://img.shields.io/badge/MKWI4560-p?style=flat-square&logo=bookstack&logoColor=white&color=blue)
 
-Format pedoman UT tidak bertentangan dengan format LaTeX/BibTeX di atas. Anda dapat menggunakannya sesuai dengan informasi yang perlu diisi saja, misalnya `author`, `year`, `title`, `edition`, `address`, dan `publisher`. Beberapa contohnya dapat dilihat di bawah ini.
+Format pedoman UT tidak bertentangan dengan format LaTeX/Bib di atas. Anda dapat menggunakannya sesuai dengan informasi yang perlu diisi saja, misalnya `author`, `year`/`date`, `title`, `edition`, `address`/`location`, dan `publisher`. Beberapa contohnya dapat dilihat di bawah ini.
 
-##### Satu Buku Utuh: Orang sebagai Penulis (`@book`)
+<details>
+<summary>Orang sebagai penulis</summary>
+
+**Contoh BibTeX**
 
 ```bibtex
 @book{arikunto20:prosedur-penelitian,
@@ -868,9 +921,28 @@ Format pedoman UT tidak bertentangan dengan format LaTeX/BibTeX di atas. Anda da
 }
 ```
 
-> Arikunto, S. (2010). _Prosedur peenlitian: Suatu pendekatan praktik_. Rineke Cipta.
+**Contoh BibLaTeX**
 
-##### Satu Buku Utuh: Lembaga sebagai Penulis (`@book`)
+_Entry_ tetap `@book` (tidak berganti nama), namun `year` bisa diganti `date` dan `address` diganti `location` mengikuti [tabel padanan _field_](#padanan-field-bibtex-ke-biblatex) sebelumnya.
+
+```bibtex
+@book{arikunto20:prosedur-penelitian,
+    author    = {Arikunto, S},
+    date      = 2010,
+    title     = {Prosedur Penelitian: Suatu Pendekatan Praktik},
+    publisher = {Rineke Cipta}
+}
+```
+
+**Contoh Hasil**
+
+> Arikunto, S. (2010). _Prosedur peenlitian: Suatu pendekatan praktik_. Rineke Cipta.
+</details>
+
+<details>
+<summary>Lembaga sebagai Penulis</summary>
+
+**Contoh BibTeX**
 
 ```bibtex
 @book{jendral-pendidikan-tinggi1999,
@@ -881,9 +953,28 @@ Format pedoman UT tidak bertentangan dengan format LaTeX/BibTeX di atas. Anda da
 }
 ```
 
-> Direktorat Jenderal Pendidikan Tinggi. (1999). _Program pengembangan pendidikan di perguruan tinggi: Kerangka acuan kerja_. Direktorat Jenderal Pendidikan Tinggi, Departemen Pendidikan Nasional.
+**Contoh BibLaTeX**
 
-##### Satu Bab/Bagian dalam Buku (`@inbook`)
+_Entry_ tetap `@book` (tidak berganti nama), namun `year` bisa diganti `date` dan `address` diganti `location` mengikuti [tabel padanan _field_](#padanan-field-bibtex-ke-biblatex) sebelumnya.
+
+```bibtex
+@book{jendral-pendidikan-tinggi1999,
+    author    = {{Direktorat Jenderal Pendidikan Tinggi}},
+    date      = 1999,
+    title     = {Program Pengembangan Pendidikan di Perguruan Tinggi: Kerangka Acuan Kerja},
+    publisher = {{Direktorat Jenderal Pendidikan Tinggi, Departemen Pendidikan Nasional}}
+}
+```
+
+**Hasil**
+
+> Direktorat Jenderal Pendidikan Tinggi. (1999). _Program pengembangan pendidikan di perguruan tinggi: Kerangka acuan kerja_. Direktorat Jenderal Pendidikan Tinggi, Departemen Pendidikan Nasional.
+</details>
+
+<details>
+<summary>Mengutip Satu Bab/Bagian dalam Buku</summary>
+
+**Contoh BibTeX**
 
 ```bibtex
 @inbook{nizam2020:potret,
@@ -897,19 +988,45 @@ Format pedoman UT tidak bertentangan dengan format LaTeX/BibTeX di atas. Anda da
 }
 ```
 
+**Contoh BibLaTeX**
+
+_Entry_ tetap `@inbook`. Selain `date` menggantikan `year`, tidak ada perubahan lain.
+
+```bibtex
+@inbook{nizam2020:potret,
+    author    = {Nizam},
+    editor    = {Belawati and Nizam},
+    date      = 2020,
+    title     = {Potret Transformasi Digital: Mendadak Daring},
+    booktitle = {Potret Pendidikan Tinggi di Masa Covid-19},
+    pages     = {15--30},
+    publisher = {Direktorat Jenderal Pendidikan Tinggi, Kementerian Pendidikan dan Kebudayaan Republik Indonesia}
+}
+```
+
+**Hasil**
+
+_Bahasa Inggris
+
 > Nizam. (2020). Potret transformasi digital: Mendadak daring. In Belawati & Nizam (Eds.), _Potret pendidikan tinggi di masa covid-19_ (pp. 15–30). Direktorat Jenderal Pendidikan Tinggi, Kementerian Pendidikan dan Kebudayaan Republik Indonesia.
 
-> Nizam. (2020). Potret transformasi digital: Mendadak daring. Dalam Belawati & Nizam (Eds.), _Potret pendidikan tinggi di masa covid-19_ (pp. 15–30). Direktorat Jenderal Pendidikan Tinggi, Kementerian Pendidikan dan Kebudayaan Republik Indonesia.
+_Bahasa Campuran_
+
+> Nizam. (2020). Potret transformasi digital: Mendadak daring. Dalam Belawati & Nizam (Eds.), _Potret pendidikan tinggi di masa covid-19_ (hlm. 15–30). Direktorat Jenderal Pendidikan Tinggi, Kementerian Pendidikan dan Kebudayaan Republik Indonesia.
+
+_Bahasa Indonesia_
 
 > Nizam. (2020). Potret transformasi digital: Mendadak daring. Dalam Belawati & Nizam (Penyunt.), _Potret pendidikan tinggi di masa covid-19_ (hlm. 15–30). Direktorat Jenderal Pendidikan Tinggi, Kementerian Pendidikan dan Kebudayaan Republik Indonesia.
+</details>
 
-### Artikel Ilmiah (dalam Jurnal)
+
+### _Artikel Ilmiah (Diterbitkan dalam Jurnal)_
 
 Artikel ilmiah yang telah terbit di dalam jurnal menggunakan _entry_ `@article`. Anda dapat memakai `@article` untuk artikel dari jurnal, majalah, koran, atau terbitan berkala.
 
-#### Format Sesuai LaTeX/BibTeX
+Format pedoman UT tidak bertentangan dengan format LaTeX/Bib ini. Anda dapat menggunakannya sesuai dengan informasi yang perlu saja, misalnya `author`, `year`/`date`, `title`, `journal`/`journaltitle`, `volume`, `number`, `pages`, dan `doi`.
   
-**Contoh:**
+**Contoh BibTeX**
 
 ```bibtex
 @article{fitriani-2024:pelatihan-latex,
@@ -924,75 +1041,122 @@ Artikel ilmiah yang telah terbit di dalam jurnal menggunakan _entry_ `@article`.
 }
 ```
 
+**Contoh BibLaTeX**
+
+_Entry_ tetap `@article`, namun `journal` diganti `journaltitle` dan `year` diganti `date`. Lihat pula [tabel padanan _field_ BibTeX dan BibLaTeX](#padanan-field-bibtex-ke-biblatex).
+
+```bibtex
+@article{fitriani-2024:pelatihan-latex,
+    author      = {Fitriani and Ahmad Faisol and Aang Nuryaman and Dian Kurniasari and Bernadhita Herindri Samodera Utami},
+    date        = 2024,
+    title       = {Pelatihan {LaTeX} Menggunakan {O}verleaf untuk Meningkatkan Kemampuan Penulisan Karya Ilmiah bagi Dosen di {P}ringsewu},
+    journaltitle = {Jurnal Pengabdian Kepada Masyarakat TABIKPUN},
+    volume      = 5,
+    number      = 3,
+    pages       = {251--258},
+    doi         = {10.23960/jpkmt.v5i3.184}
+}
+```
+
+**Hasil**
+
 > Fitriani, Faisol, A., Nuryaman, A., Kurniasari, D., & Utami, B. H. S. (2024). Pelatihan LaTeX menggunakan Overleaf untuk meningkatkan kemampuan penulisan karya ilmiah bagi dosen di Pringsewu. _Jurnal Pengabdian Kepada Masyarakat TABIKPUN, 5_(3), 251–258. doi: 10.23960/jpkmt.v5i3.184
 
-#### Format yang Menyesuaikan Pedoman Karya Tulis Universitas Terbuka ![MKWI4560](https://img.shields.io/badge/MKWI4560-p?style=flat-square&logo=bookstack&logoColor=white&color=blue)
 
-Format pedoman UT tidak bertentangan dengan format LaTeX/BibTeX di atas. Anda dapat menggunakannya sesuai dengan informasi yang perlu saja, misalnya `author`, `year`, `title`, `journal`, `volume`, `number`, `pages`, dan `doi`.
+### _Majalah_
 
-### Majalah
+Majalah masih termasuk dalam kategori artikel. Anda dapat menggunakan _entry_ `@article` dengan format yang masih sama seperti sebelumnya, dengan tambahan informasi `month` dan `day` (atau `date={YYYY-MM-DD}` di BibLaTeX) sebagai pelengkap. Format penulisan daftar pustaka dari pedoman UT tidak bertentangan dengan format LaTeX/Bib.
 
-Majalah masih termasuk dalam kategori artikel. Anda dapat menggunakan _entry_ `@article` dengan format yang masih sama seperti sebelumnya, dengan tambahan informasi `month` dan `day` sebagai pelengkap. Format penulisan daftar pustaka dari pedoman UT tidak bertentangan dengan format LaTeX/BibTeX.
+**Contoh BibTeX**
 
 ```bibtex
 @article{risalah2025:pajak-sengsara,
     author  = {Jeje Zaenudin},
     year    = 2025,
-    month   = {September},
+    month   = sep,
     day     = 1,
-    title   = {{Pajak Negara Bikin Rakyat Sengsara}},
+    title   = {Pajak Negara Bikin Rakyat Sengsara},
     journal = {Risalah},
-    volume  = {63},
+    volume  = 63,
     pages   = {45--61}
 }
 ```
 
-> Zaenudin, J. (2025, September 1). Pajak Negara Bikin Rakyat Sengsara. _Risalah, 63_, 45–61.
+**Contoh BibLaTeX**
 
-### Berita atau Koran
+`year`, `month`, dan `day` bisa digabung menjadi satu menggunakan `date` berformat ISO.
 
-Berita atau koran masih termasuk dalam kategori artikel. Anda dapat menggunakan _entry_ `@article` dengan format yang masih sama seperti sebelumnya, dengan tambahan informasi `month`, `day`, `urldate`, dan `url` sebagai pelengkap. Format penulisan daftar pustaka dari pedoman UT tidak bertentangan dengan format LaTeX/BibTeX.
+```bibtex
+@article{risalah2025:pajak-sengsara,
+    author       = {Jeje Zaenudin},
+    date         = {2025-09-01},
+    title        = {Pajak Negara Bikin Rakyat Sengsara},
+    journaltitle = {Risalah},
+    volume       = 63,
+    pages        = {45--61}
+}
+```
+
+**Hasil**
+
+> Zaenudin, J. (2025, September 1). Pajak negara bikin rakyat sengsara. _Risalah, 63_, 45–61.
+
+
+### _Berita atau Koran_
+
+Berita atau koran masih termasuk dalam kategori artikel. Anda dapat menggunakan _entry_ `@article` dengan format yang masih sama seperti sebelumnya, dengan tambahan informasi `month`, `day`, `urldate`, dan `url` sebagai pelengkap. Format penulisan daftar pustaka dari pedoman UT tidak bertentangan dengan format LaTeX/Bib.
+
+**Contoh BibTeX**
 
 ```bibtex
 @article{stevanus2005:pemulihan-pendidikan,
     author  = {S. Stevanus},
     year    = 2005,
-    month   = {January},
+    month   = jan,
     day     = 8,
     title   = {Pemulihan Pendidikan Mulai dengan Penanganan Psikologis},
     journal = {Kompas}
 }
 ```
+
+**Contoh BibLaTeX**
+
+```bibtex
+@article{stevanus2005:pemulihan-pendidikan,
+    author       = {S. Stevanus},
+    date         = {2005-01-08},
+    title        = {Pemulihan Pendidikan Mulai dengan Penanganan Psikologis},
+    journaltitle = {Kompas}
+}
+```
+
+**Hasil**
+
+_Bahasa Inggris_
 
 > Stevanus, S. (2005, January 8). Pemulihan pendidikan mulai dengan penanganan psikologis. _Kompas_.
 
-```bibtex
-@article{stevanus2005:pemulihan-pendidikan,
-    author  = {S. Stevanus},
-    year    = 2005,
-    month   = {Januari},
-    day     = 8,
-    title   = {Pemulihan Pendidikan Mulai dengan Penanganan Psikologis},
-    journal = {Kompas}
-}
-```
+_Bahasa Indonesia_
 
 > Stevanus, S. (2005, Januari 8). Pemulihan pendidikan mulai dengan penanganan psikologis. _Kompas_.
 
-### Tesis Magister yang Tidak Dipublikasikan
+
+### _Tesis Magister yang Tidak Dipublikasikan_
 
 Tesis magister menggunakan _entry_ `@mastersthesis`.
 
 > [!NOTE]
 > Sebuah tesis, disertasi, atau skripsi dianggap tidak diterbitkan jika karya tersebut hanya tersedia di perpustakaan universitas atau repositori institusi tanpa melalui proses publikasi oleh penerbit komersial atau pers universitas formal.
 > 
-> **Ciri Utama**: Tersedia di repositori kampus (seperti e-prints), namun tidak memiliki nomor ISBN atau tidak dipasarkan secara luas oleh penerbit buku. Meskipun PDF-nya bisa diakses secara _online_, statusnya tetap _unpublished_ karena akses tersebut hanyalah bentuk arsip digital internal kampus.
+> **Ciri Utama**: Tersedia di repositori kampus (seperti _e-prints_), namun tidak memiliki nomor ISBN atau tidak dipasarkan secara luas oleh penerbit buku. Meskipun PDF-nya bisa diakses secara _online_, statusnya tetap _unpublished_ karena akses tersebut hanyalah bentuk arsip digital internal kampus.
 > 
 > Sedangkan tesis yang diterbitkan telah melalui proses penyuntingan dan diterbitkan sebagai buku oleh penerbit resmi (_publisher_) atau diterbitkan dalam seri monograf ilmiah yang memiliki jangkauan distribusi luas.
 > 
 > **Ciri Utama**: Memiliki ISBN, diterbitkan oleh perusahaan atau _Press_ Universitas tertentu, dan biasanya tersedia di toko buku atau pangkalan data. Bentuknya mungkin telah berubah menjadi artikel atau buku.
 
-Format dari pedoman UT tidak bertentangan dengan format LaTeX/BibTeX.
+Format dari pedoman UT tidak bertentangan dengan format LaTeX/Bib.
+
+**Contoh BibTeX**
 
 ```bibtex
 @mastersthesis{sitinjak2006:analisis-saham,
@@ -1003,14 +1167,34 @@ Format dari pedoman UT tidak bertentangan dengan format LaTeX/BibTeX.
 }
 ```
 
-> Sitinjak, M. P. (2006). _Analisis faktor yang memengaruhi harga saham industri perbankan
-di Bursa Efek Jakarta_ (Tesis magister tidak diterbitkan). Universitas Terbuka.
+**Contoh BibLaTeX**
+
+_Entry_ berganti dari `@mastersthesis` menjadi `@thesis` dengan `type={mathesis}`, dan `school` diganti `institution`.
+
+```bibtex
+@thesis{sitinjak2006:analisis-saham,
+    author      = {Mula Pandapotan Sitinjak},
+    type        = {mathesis},
+    date        = 2006,
+    title       = {Analisis Faktor yang Memengaruhi Harga Saham Industri Perbankan di {B}ursa {E}fek {J}akarta},
+    institution = {Universitas Terbuka}
+}
+```
+
+**Hasil**
+
+_Bahasa Inggris_
 
 > Sitinjak, M. P. (2006). _Analisis faktor yang memengaruhi harga saham industri perbankan
 di Bursa Efek Jakarta_ (Unpublished master's thesis). Universitas Terbuka.
 
+_Bahasa Indonesia_
 
-### Disertasi Doktor yang Tidak Dipublikasikan
+> Sitinjak, M. P. (2006). _Analisis faktor yang memengaruhi harga saham industri perbankan
+di Bursa Efek Jakarta_ (Tesis magister tidak diterbitkan). Universitas Terbuka.
+
+
+### _Disertasi Doktor yang Tidak Dipublikasikan_
 
 Disertasi doktor menggunakan _entry_ `@phdthesis`.
 
@@ -1023,7 +1207,9 @@ Disertasi doktor menggunakan _entry_ `@phdthesis`.
 > 
 > **Ciri Utama**: Memiliki ISBN, diterbitkan oleh perusahaan seperti Springer, Elsevier, atau Press Universitas tertentu, dan biasanya tersedia di toko buku atau pangkalan data. Bentuknya mungkin telah berubah menjadi artikel atau buku.
 
-Format dari pedoman UT tidak bertentangan dengan format LaTeX/BibTeX.
+Format dari pedoman UT tidak bertentangan dengan format LaTeX/Bib.
+
+**Contoh BibTeX**
 
 ```bibtex
 @phdthesis{rosana-2025:restorasi-lahan-gambut,
@@ -1034,12 +1220,32 @@ Format dari pedoman UT tidak bertentangan dengan format LaTeX/BibTeX.
 }
 ```
 
+**Contoh BibLaTeX**
+
+_Entry_ berganti dari `@phdthesis` menjadi `@thesis` dengan `type={phdthesis}`.
+
+```bibtex
+@thesis{rosana-2025:restorasi-lahan-gambut,
+    author      = {Elly Rosana and Pudji Muljono and Djuara P. Lubis and Anna Fatchiya},
+    type        = {phdthesis},
+    date        = 2025,
+    title       = {Proses Dialog dan Aksi Kolektif dalam Kegiatan Restorasi Lahan Gambut di {S}umatera {S}elatan},
+    institution = {Institut Pertanian Bogor}
+}
+```
+
+**Hasil**
+
+_Bahasa Inggris_
+
 > Rosana, E., Muljono, P., Lubis, D. P., & Fatchiya, A. (2025). _Proses dialog dan aksi kolektif dalam kegiatan restorasi lahan gambut di Sumatera Selatan_ (Unpublished doctoral dissertation). Institut Pertanian Bogor.
+
+_Bahasa Indonesia_
 
 > Rosana, E., Muljono, P., Lubis, D. P., & Fatchiya, A. (2025). P_roses dialog dan aksi kolektif dalam kegiatan restorasi lahan gambut di Sumatera Selatan_ (Disertasi doktor tidak diterbitkan). Institut Pertanian Bogor.
 
 
-### Skripsi, Makalah, atau Tugas Akhir yang Tidak Dipublikasikan
+### _Skripsi, Makalah, atau Tugas Akhir yang Tidak Dipublikasikan_
 
 Skripsi, makalah, atau tugas akhir umumnya tetap disebut sebagai _thesis_ dalam bahasa Inggris. _Entry_ yang digunakan adalah `@mastersthesis`, namun harus menambahkan _field_ `type`.
 
@@ -1051,6 +1257,8 @@ Skripsi, makalah, atau tugas akhir umumnya tetap disebut sebagai _thesis_ dalam 
   - Tugas Akhir dapat diberi keterangan seperti `type={Tugas akhir tidak diterbitkan}`, `type={Tugas akhir sarjana tidak diterbitkan}`, `type={Tugas akhir diploma tidak diterbitkan}`, `type={Tugas akhir sarjana terapan tidak diterbitkan}`, atau lainnya.
   - Nama penugasan akhir lainnya cukup disesuaikan seperti contoh sebelumnya.
 
+**Contoh BibTeX**
+
 ```bibtex
 @mastersthesis{dwipayana2017:parkir,
     author = {I Made Murti Wangsa Dwipayana},
@@ -1061,63 +1269,145 @@ Skripsi, makalah, atau tugas akhir umumnya tetap disebut sebagai _thesis_ dalam 
 }
 ```
 
-> Dwipayana, I. M. M. W. (2017). _Analisis karakteristik dan kebutuhan parkir di kawasan pariwisata ITDC Nusa Dua_ (Unpublished bachelor’s thesis). Universitas Udayana.
+**Contoh BibLaTeX**
 
 ```bibtex
-@mastersthesis{dwipayana2017:parkir,
-    author = {I Made Murti Wangsa Dwipayana},
-    type = {Skripsi sarjana tidak diterbitkan},
-    year = 2017,
-    title = {Analisis Karakteristik dan Kebutuhan Parkir di Kawasan Pariwisata {ITDC} {N}usa {D}ua},
-    school = {Universitas Udayana}
+@thesis{dwipayana2017:parkir,
+    author      = {I Made Murti Wangsa Dwipayana},
+    type        = {Skripsi sarjana tidak diterbitkan},
+    date        = 2017,
+    title       = {Analisis Karakteristik dan Kebutuhan Parkir di Kawasan Pariwisata {ITDC} {N}usa {D}ua},
+    institution = {Universitas Udayana}
 }
 ```
 
-> Dwipayana, I. M. M. W. (2017). _Analisis karakteristik dan kebutuhan parkir di kawasan pariwisata ITDC Nusa Dua_ (Skripsi sarjana tidak diterbitkan). Universitas Udayana.
+**Hasil**
 
-### Makalah yang Dipresentasikan
+> Dwipayana, I. M. M. W. (2017). _Analisis karakteristik dan kebutuhan parkir di kawasan pariwisata ITDC Nusa Dua_ (Unpublished bachelor’s thesis). Universitas Udayana.
 
-#### Format Sesuai LaTeX/BibTeX
+
+### _Makalah yang Dipresentasikan_
+
+#### Format Sesuai LaTeX/Bib (Disarankan)
 
 Makalah yang dipresentasikan di dalam seminar/prosiding termasuk ke dalam kategori _in-proceeding_ dengan _entry_ `@inproceedings`.
+
+**Contoh BibTeX**
 
 ```bibtex
 @inproceedings{mariam-2019:saintek-kebencanaan:pangan-darurat,
     author = {Siti Mariam},
     year = 2019,
-    month = {October},
+    month = oct,
     day = 3,
     title = {Pengembangan Pangan Darurat untuk Memenuhi Kebutuhan Gizi Masyarakat di Daerah Terdampak Bencana},
     booktitle = {Seminar Nasional Matematika, Sains, dan Teknologi},
     address = {Bandung}
 }
 ```
+
+**Contoh BibLaTeX**
+
+_Entry_ tetap `@inproceedings`, `year`/`month`/`day` bisa digabung jadi `date` dan `address` diganti `location`.
+
+```bibtex
+@inproceedings{mariam-2019:saintek-kebencanaan:pangan-darurat,
+    author    = {Siti Mariam},
+    date      = {2019-10-03},
+    title     = {Pengembangan Pangan Darurat untuk Memenuhi Kebutuhan Gizi Masyarakat di Daerah Terdampak Bencana},
+    booktitle = {Seminar Nasional Matematika, Sains, dan Teknologi},
+    location  = {Bandung}
+}
+```
+
+**Hasil**
+
+_Bahasa Inggris_
 
 > Mariam, S. (2019, October 3). Pengembangan pangan darurat untuk memenuhi kebutuhan gizi
 masyarakat di daerah terdampak bencana. In _Seminar nasional matematika, sains, dan teknologi_. Bandung.
 
-```bibtex
-@inproceedings{mariam-2019:saintek-kebencanaan:pangan-darurat,
-    author = {Siti Mariam},
-    year = 2019,
-    month = {Oktober},
-    day = 3,
-    title = {Pengembangan Pangan Darurat untuk Memenuhi Kebutuhan Gizi Masyarakat di Daerah Terdampak Bencana},
-    booktitle = {Seminar Nasional Matematika, Sains, dan Teknologi},
-    address = {Bandung}
-}
-```
+_Bahasa Indonesia_
 
 > Mariam, S. (2019, Oktober 3). Pengembangan pangan darurat untuk memenuhi kebutuhan gizi
 masyarakat di daerah terdampak bencana. Dalam _Seminar nasional matematika, sains, dan teknologi_. Bandung.
 
-#### Format yang Menyesuaikan Pedoman Karya Tulis Universitas Terbuka ![MKWI4560](https://img.shields.io/badge/MKWI4560-p?style=flat-square&logo=bookstack&logoColor=white&color=blue)
+#### Format yang Menyesuaikan Pedoman Karya Tulis Universitas Terbuka (APA) ![MKWI4560](https://img.shields.io/badge/MKWI4560-p?style=flat-square&logo=bookstack&logoColor=white&color=blue)
 
-Format pedoman UT agak berbeda dengan format LaTeX/BibTeX. Contoh yang diberikan adalah format seperti ini:
+Format APA dalam pedoman UT agak berbeda dengan format LaTeX/Bib. Contoh yang diberikan adalah format seperti ini:
 
 > `Nama penulis/penyaji`. (`Tanggal Tahun, Bulan Hari`). _`Judul makalah`_ [Paper presentation]. `Nama seminar`, `Alamat penyelenggaraan`.
 
-Cara penulisannya dalam BibTeX harus sedikit kreatif, yaitu dengan memakai `@misc` seperti berikut:
+Contoh begitu adalah format yang agak laen dalam LaTeX/Bib, yang tampak mengajarkan budaya buruk dalam penggunaan _word processor_ dan "suntikan" _reference manager_. Kemungkinan dapat terjadi saat daftar pustaka dipilih dan "disuntikkan" ke dokumen, lalu dengan sengaja menambahkan [Paper presentation] dengan diketik manual di akhir judul. Daftar pustaka yang dimunculkan oleh _reference manager_ (yang berasal dari hasil Bib dan informasi pengutipan dokumen) tidak seharusnya diubah-ubah begitu.
+
+Cara yang disarankan agar bisa sedikit mirip adalah menggunakan _entry_ `@misc` dengan format seperti ini:
+
+**Format Bahasa Inggris**
+
+```bibtex
+@misc{KATA_TUNJUK,
+    author       = {...},
+    year         = ...,
+    month        = ...,
+    day          = ...,
+    title        = {...},
+    howpublished = {[Paper presentation]. NAMA_SEMINAR/PROSIDING, ALAMAT}
+}
+```
+
+**Format Bahasa Indonesia**
+
+```bibtex
+@misc{KATA_TUNJUK,
+    author       = {...},
+    year         = ...,
+    month        = ...,
+    day          = ...,
+    title        = {...},
+    howpublished = {[Presentasi makalah]. NAMA_SEMINAR/PROSIDING, ALAMAT}
+}
+```
+
+**Contoh BibTeX**
+
+```bibtex
+@misc{mariam-2019:pangan-darurat,
+    author       = {Siti Mariam},
+    year         = 2019,
+    month        = oct,
+    day          = 3,
+    title        = {Pengembangan Pangan Darurat untuk Memenuhi Kebutuhan Gizi Masyarakat di Daerah Terdampak Bencana},
+    howpublished = {[Paper presentation]. Seminar Nasional Matematika, Sains, dan Teknologi, Bandung}
+}
+```
+
+**Hasil**
+
+> Mariam, S. (2019, October 3). _Pengembangan pangan darurat untuk memenuhi kebutuhan gizi masyarakat di daerah terdampak bencana_. [Paper presentation]. Seminar Nasional Matematika, Sains, dan Teknologi, Bandung.
+
+**Contoh BibTeX (Bahasa Indonesia)**
+
+```bibtex
+@misc{mariam-2019:pangan-darurat,
+    author       = {Siti Mariam},
+    year         = 2019,
+    month        = oct,
+    day          = 3,
+    title        = {Pengembangan Pangan Darurat untuk Memenuhi Kebutuhan Gizi Masyarakat di Daerah Terdampak Bencana},
+    howpublished = {[Presentasi makalah]. Seminar Nasional Matematika, Sains, dan Teknologi, Bandung}
+}
+```
+
+**Hasil**
+
+> Mariam, S. (2019, Oktober 3). _Pengembangan pangan darurat untuk memenuhi kebutuhan gizi masyarakat di daerah terdampak bencana_. [Presentasi makalah]. Seminar Nasional Matematika, Sains, dan Teknologi, Bandung.
+
+Hasilnya memang agak berbeda karena [Paper presentation] atau [Presentasi makalah] berada di luar judul. Jika Anda sedang menyusun karya tulis bersama pembimbing dan sedang ragu, coba beranikan untuk berdiskusi dengan pembimbing Anda. Harusnya cara ini lebih lazim digunakan, atau lebih baik gunakan _entry_ `@inproceedings` agar lebih selaras dengan fungsi Bib-nya.
+
+<details>
+<summary>Cara yang Paling Memaksa</summary>
+
+Agar tampak mirip dengan teks [Paper presentation] yang ditulis tegak (walau sebenarnya tidak disarankan), cara penulisannya dalam Bib harus sedikit kreatif, yaitu memakai `@misc` kemudian mengetikkan `\textup{[Paper presentation]}`/`\textup{[Presentasi makalah]}` di akhir judul (`title`) seperti berikut:
 
 **Format yang Sedikit Maksa dalam Bahasa Inggris**
 
@@ -1145,20 +1435,24 @@ Cara penulisannya dalam BibTeX harus sedikit kreatif, yaitu dengan memakai `@mis
 }
 ```
 
-**Contoh**:
+**Contoh BibTeX**
 
 ```bibtex
 @misc{mariam-2019:pangan-darurat,
     author       = {Siti Mariam},
     year         = 2019,
-    month        = {October},
+    month        = oct,
     day          = 3,
     title        = {Pengembangan Pangan Darurat untuk Memenuhi Kebutuhan Gizi Masyarakat di Daerah Terdampak Bencana \textup{[Paper presentation]}},
     howpublished = {Seminar Nasional Matematika, Sains, dan Teknologi, Bandung}
 }
 ```
 
+**Hasil**
+
 > Mariam, S. (2019, October 3). _Pengembangan pangan darurat untuk memenuhi kebutuhan gizi masyarakat di daerah terdampak bencana_ [Paper presentation]. Seminar Nasional Matematika, Sains, dan Teknologi, Bandung.
+
+**Contoh BibTeX (Bahasa Indonesia)**
 
 ```bibtex
 @misc{mariam-2019:pangan-darurat,
@@ -1171,9 +1465,16 @@ Cara penulisannya dalam BibTeX harus sedikit kreatif, yaitu dengan memakai `@mis
 }
 ```
 
+**Hasil**
+
 > Mariam, S. (2019, Oktober 3). _Pengembangan pangan darurat untuk memenuhi kebutuhan gizi masyarakat di daerah terdampak bencana_ [Presentasi makalah]. Seminar Nasional Matematika, Sains, dan Teknologi, Bandung.
 
-Cara lain yang lebih luwes untuk ditulis dalam BibTeX meski hasilnya akan berbeda adalah dengan format seperti ini:
+</details>
+
+<details>
+<summary>Cara Lainnya</summary>
+
+Cara lain yang dapat dicoba meski hasilnya akan berbeda adalah dengan format seperti ini:
 
 **Format Alternatif dalam Bahasa Inggris**
 
@@ -1201,71 +1502,84 @@ Cara lain yang lebih luwes untuk ditulis dalam BibTeX meski hasilnya akan berbed
 }
 ```
 
-**Contoh**:
+**Contoh BibTeX**
 
 ```bibtex
 @misc{mariam-2019:pangan-darurat,
     author       = {Siti Mariam},
     year         = 2019,
-    month        = {October},
+    month        = oct,
     day          = 3,
     title        = {Pengembangan Pangan Darurat untuk Memenuhi Kebutuhan Gizi Masyarakat di Daerah Terdampak Bencana},
     howpublished = {Paper presentation in Seminar Nasional Matematika, Sains, dan Teknologi, Bandung}
 }
 ```
 
+**Hasil**
+
 > Mariam, S. (2019, October 3). _Pengembangan pangan darurat untuk memenuhi kebutuhan gizi masyarakat di daerah terdampak bencana_. Paper presentation in Seminar Nasional Matematika, Sains, dan Teknologi, Bandung.
+
+**Contoh BibTeX**
 
 ```bibtex
 @misc{mariam-2019:pangan-darurat,
     author       = {Siti Mariam},
     year         = 2019,
-    month        = {Oktober},
+    month        = oct,
     day          = 3,
     title        = {Pengembangan Pangan Darurat untuk Memenuhi Kebutuhan Gizi Masyarakat di Daerah Terdampak Bencana},
     howpublished = {Presentasi makalah dalam Seminar Nasional Matematika, Sains, dan Teknologi, Bandung}
 }
 ```
 
+**Hasil**
+
 > Mariam, S. (2019, Oktober 3). _Pengembangan pangan darurat untuk memenuhi kebutuhan gizi masyarakat di daerah terdampak bencana_. Presentasi makalah dalam Seminar Nasional Matematika, Sains, dan Teknologi, Bandung.
 
 
-### Situs _Web Online_
+### _Situs Web Online_
 
-Situs _web online_ menggunakan _entry_ `@misc` atau bisa juga `@online`.
+Situs _web online_ menggunakan _entry_ `@misc` atau bisa juga `@online` (BibLaTeX).
+
+**Contoh BibTeX**
 
 ```bibtex
-@online{soekatno-2021:konjungsi-dimana,
+@misc{soekatno-2021:konjungsi-dimana,
     author  = {Revi Soekatno},
-    year    = {2021},
-    month   = {May},
+    year    = 2021,
+    month   = may,
     day     = 11,
     title   = {Bagaimana penggunaan kata penghubung ``di mana''? Apakah ini baku?},
     urldate = {September 14, 2025},
     url     = {https://qr.ae/p2iXdi}
 }
 ```
+
+**Contoh BibLaTeX**
+
+```bibtex
+@online{soekatno-2021:konjungsi-dimana,
+    author  = {Revi Soekatno},
+    date    = {2021-05-11},
+    title   = {Bagaimana penggunaan kata penghubung ``di mana''? Apakah ini baku?},
+    urldate = {2025-09-14},
+    url     = {https://qr.ae/p2iXdi}
+}
+```
+
+**Hasil**
+
+_Bahasa Inggris_
 
 > Soekatno, R. (2021, May 11). _Bagaimana penggunaan kata penghubung ``di mana''? Apakah ini baku?_. Retrieved September 14, 2025, from https://qr.ae/p2iXdi
 
-```bibtex
-@online{soekatno-2021:konjungsi-dimana,
-    author  = {Revi Soekatno},
-    year    = {2021},
-    month   = {Mei},
-    day     = 11,
-    title   = {Bagaimana penggunaan kata penghubung ``di mana''? Apakah ini baku?},
-    urldate = {September 14, 2025},
-    url     = {https://qr.ae/p2iXdi}
-}
-```
+_Bahasa Indonesia_
 
 > Soekatno, R. (2021, Mei 11). _Bagaimana penggunaan kata penghubung ``di mana''? Apakah ini baku?_. Diakses September 14, 2025, dari https://qr.ae/p2iXdi
 
 
 
-
-
+<br><br><br><br><br>
 <h1 align="center">Referensi Silang <img src="https://img.shields.io/badge/hyperref-package?style=flat-square&logo=hackthebox&logoColor=white&color=indianred" /></h1>
 
 ## Kutipan: Sitasi Naratif
