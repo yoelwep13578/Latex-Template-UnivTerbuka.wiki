@@ -822,7 +822,9 @@ Bila dikaitkan dengan contoh _URL Date_ sebelumnya, maka hasilnya akan menjadi:
 
 ## Memperoleh Kode dari _Reference Manager_
 
-Cara yang cukup mudah adalah menggunakan aplikasi seperti Zotero, Mendeley, atau EndNote. Pada dasarnya, semua aplikasi tersebut dapat menyediakan BibTeX untuk sumber yang Anda tambahkan. _Reference manager_ yang disarankan untuk LaTeX biasanya adalah Zotero karena kode `bib`-nya lebih mudah diambil.
+Cara yang cukup mudah adalah menggunakan aplikasi seperti Zotero, Mendeley, atau EndNote. Pada dasarnya, semua aplikasi tersebut dapat menyediakan BibTeX untuk sumber pustaka yang Anda tambahkan. _Reference manager_ yang disarankan untuk LaTeX biasanya adalah Zotero karena kode `bib`-nya lebih mudah diambil dan Anda bisa memasang _plugin_ Better Bibtex agar Zotero dapat langsung mengatur data pustaka di `reference.bib`.
+
+Langkah untuk memperoleh kode Bib dari pustaka/referensi biasanya seperti ini:
 
 1. Pilih referensi yang Anda inginkan.
 2. Klik kanan atau gunakan menu Export.
@@ -845,6 +847,7 @@ Cara yang cukup mudah adalah menggunakan aplikasi seperti Zotero, Mendeley, atau
 > 
 > Buanglah baris `file` tersebut. Bagian `file` tidak akan berguna setelah dokumennya di-_compile_.
 
+
 ## Memperoleh Kode dari Sumber Publikasi
 
 Hampir semua penyedia jurnal (seperti Google Scholar, IEEE, ScienceDirect, ZoteroBib, doi2bib, Bibsonomy, BibTeX Search, Amazon, Nelson Beebe's collection, Citebay, SemanticScholar, ottobib, atau lainnya) menyediakan tombol _"Cite"_ yang berisi salinan sitasi dengan berbagai _style_ dan juga BibTeX. 
@@ -858,6 +861,9 @@ Carilah opsi BibTeX untuk mendapatkan kode yang siap pakai, kemudian _paste_ ke 
 ## Menulis Secara Manual
 
 Ada kalanya Anda perlu sedikit memahami penulisan kode BibTeX secara manual, baik untuk menulisnya sendiri maupun untuk memperbaiki isian yang tidak lengkap dari sumber kodenya. Contoh-contohnya bisa dilihat di bawah ini.
+
+> [!NOTE]
+> Hasil berbahasa Inggris/Indonesia pada beberapa contoh BibLaTeX di bawah ini diatur lewat setelan bahasa `babel` di `main.tex`, bukan `biblang` (yang khusus BibTeX). Lihat lagi [Bahasa Gaya Selingkung Sitasi & Referensi](#bahasa-gaya-selingkung-sitasi--referensi) untuk detailnya.
 
 ### _Buku (Keseluruhan dan Sebagian)_
 
@@ -1536,6 +1542,7 @@ Cara lain yang dapat dicoba meski hasilnya akan berbeda adalah dengan format sep
 
 > Mariam, S. (2019, Oktober 3). _Pengembangan pangan darurat untuk memenuhi kebutuhan gizi masyarakat di daerah terdampak bencana_. Presentasi makalah dalam Seminar Nasional Matematika, Sains, dan Teknologi, Bandung.
 
+</details>
 
 ### _Situs Web Online_
 
@@ -1579,14 +1586,98 @@ _Bahasa Indonesia_
 
 
 
+
+
 <br><br><br><br><br>
 <h1 align="center">Referensi Silang <img src="https://img.shields.io/badge/hyperref-package?style=flat-square&logo=hackthebox&logoColor=white&color=indianred" /></h1>
 
+## Kompatibilitas Perintah Sitasi
+
+Sebelum masuk ke perintah-perintah sitasi, ada dua hal penting soal kompatibilitas perintah sitasi di _template_ ini.
+
+> [!IMPORTANT]
+> **Perintah `natbib` dapat dipakai di BibTeX atau BibLaTeX.** 
+> 
+> Perintah seperti `\citet`, `\citep`, dst. dapat digunakan di BibTeX yang dikombinasikan dengan `natbib` maupun BibLaTeX (dengan opsi `natbib=true`, sudah aktif secara bawaan untuk `biblatex-apa`/`biblatex-ieee` pada _template_ ini). Perintah tersebut berbeda dari perintah _native_ `apacite` (`\citeA`, dst.) atau _native_ BibLaTeX (`\textcite`, dst.) yang masing-masing hanya berfungsi di mesinnya sendiri. Jika Anda memakai BibLaTeX, Anda bebas memilih pemakaian perintah `natbib` atau perintah _native_ BibLaTeX.
+> 
+> **Data pustaka BibTeX bisa diproses oleh BibLaTeX, namun tidak kebalikannya.** 
+>
+> BibLaTeX dapat memproses `reference.bib` yang ditulis dengan _syntax_ BibTeX lama (`year`/`month`/`day` terpisah, `@techreport`, `address`, dst.) karena field lama bisa dikenali sebagai padanan otomatis. Akan tetapi, BibTeX klasik tidak dapat memproses _syntax_ khusus BibLaTeX (`date={...}`, `@online`, `@thesis`, `journaltitle`, dst.) dan akan menghasilkan _error_.
+
+## Perintah Pengutipan (Sitasi)
+
+### _Perintah Sitasi Native_ `apacite`
+
+Perintah berikut hanya tersedia bila memuat paket `apacite` (BibTeX, seperti yang dijadikan setelan bawaan untuk APA 6). **Tidak dikenal** oleh `natbib` murni maupun BibLaTeX.
+
+| Perintah | Fungsi | Contoh Keluaran |
+| --- | --- | --- |
+| `\citeA{key}` | Naratif | Sucipto (2025) |
+| `\cite{key}` | Dalam kurung | (Sucipto, 2025) |
+| `\citeNP{key}` | Tanpa kurung sama sekali | Sucipto, 2025 |
+| `\shortcite{key}` | Versi ringkas (tanpa nama, jika sudah pernah disebut) | (2025) |
+| `\citeauthor{key}` | Nama penulis saja | Sucipto |
+| `\citeyear{key}` | Tahun saja | 2025 |
+| `\citeyearNP{key}` | Tahun saja, tanpa kurung | 2025 |
+| `\fullcite{key}` | Kutipan lengkap ala catatan kaki | Sucipto, A. (2025). ... |
+
+
+### _Perintah Sitasi_ `natbib`
+
+Perintah berikut tersedia bila memuat paket `natbib`, yang dapat dipakai di BibTeX maupun BibLaTeX. _Template_ ini sudah menyertakan `natbib`. Keluarannya berubah tergantung gaya selingkung referensi yang dipilih. Dalam hal ini, APA menggunakan _author-year_, sementara IEEE menggunakan _nomorik_.
+
+| Perintah | Fungsi | Hasil dengan _Author-Year_ | Hasil dengan Nomorik |
+| --- | --- | --- | --- |
+| `\citet{key}` | Naratif | Sucipto (2025) | Sucipto [1] |
+| `\citep{key}` | Dalam kurung | (Sucipto, 2025) | [1] |
+| `\citet*{key}` | Naratif, paksa semua penulis | Sucipto, Ahmad, & Wijaya (2025) | Sucipto, Ahmad, dan Wijaya [1] |
+| `\citep*{key}` | Dalam kurung, paksa semua penulis | (Sucipto, Ahmad, & Wijaya, 2025) | [1] _(tidak berpengaruh karena sudah nomorik)_ |
+| `\citeauthor{key}` | Nama saja | Sucipto | Sucipto |
+| `\citeyear{key}` | Tahun saja | 2025 | 2025 _(tetap tahun meski mode `numbers` aktif)_ |
+| `\citealt{key}` | Seperti `\citet`, tanpa kurung otomatis | Sucipto 2025 | Sucipto 1 |
+| `\citealp{key}` | Seperti `\citep`, tanpa kurung terluar | Sucipto, 2025 | 1 |
+
+> [!NOTE]
+> `\citeyear{key}` selalu menampilkan tahun walau sedang memakai `IEEEtranN` dengan opsi `numbers`.
+
+
+### _Perintah Sitasi Native BibLaTeX_
+
+Perintah berikut hanya tersedia bila memuat paket `biblatex` (menggunakan setelan `biblatex` di _document class template_). Perintah berikut **tidak dikenal** oleh BibTeX klasik (baik `apacite` maupun `natbib`).
+
+| Perintah | Fungsi | Contoh Keluaran |
+| --- | --- | --- |
+| `\textcite{key}` | Naratif | Sucipto (2025) |
+| `\parencite{key}` | Dalam kurung | (Sucipto, 2025) |
+| `\autocite{key}` | Otomatis menyesuaikan `style` yang aktif | _(mengikuti `style=apa6`/`style=apa`/`style=ieee`)_ |
+| `\citeauthor{key}` | Nama saja | Sucipto |
+| `\citeyear{key}` | Tahun saja | 2025 |
+| `\footcite{key}` | Kutipan sebagai catatan kaki (_footnote_) | _(tampil di catatan kaki halaman)_ |
+| `\fullcite{key}` | Kutipan lengkap | Sucipto, A. (2025). ... |
+
+
+### _Padanan Perintah APA Cite, NatBib, dan BibLaTeX_
+
+Tabel berikut adalah padanan fungsi yang setara untuk APA Cite, NatBib, dan BibLaTeX.
+
+| Fungsi | `apacite` | `natbib` | BibLaTeX |
+| --- | --- | --- | --- |
+| Naratif | `\citeA{key}` | `\citet{key}` | `\textcite{key}` |
+| Dalam kurung | `\cite{key}` | `\citep{key}` | `\parencite{key}` |
+| Tanpa kurung | `\citeNP{key}` | `\citealt{key}`/`\citealp{key}` | — |
+| Nama saja | `\citeauthor{key}` | `\citeauthor{key}` | `\citeauthor{key}` |
+| Tahun saja | `\citeyear{key}` | `\citeyear{key}` | `\citeyear{key}` |
+| Kutipan lengkap | `\fullcite{key}` | — | `\fullcite{key}` |
+
+> [!NOTE]
+> Karena `natbib` dapat dipakai bersama BibLaTeX, perintah pada kolom `natbib` dan kolom BibLaTeX **sama-sama berfungsi** ketika memakai `biblatex-apa`/`biblatex-ieee` di _template_ ini. Silakan pilih sesuai kenyamanan.
+
+
 ## Kutipan: Sitasi Naratif
 
-Pada sitasi naratif, nama penulis maupun judul (jika tanpa penulis) ditulis berbarengan sesuai dengan alur bacaan teksnya. Untuk memunculkan sitasi naratif, gunakan perintah `\citeA{KATA_TUNJUK}` dengan `KATA_TUNJUK` yang sesuai dengan daftar pustaka.
+Pada sitasi naratif, nama penulis maupun judul (jika tanpa penulis) ditulis berbarengan sesuai dengan alur bacaan teksnya. Untuk memunculkan sitasi naratif di APA 6 BibTeX `apacite`, gunakan perintah `\citeA{KATA_TUNJUK}` dengan `KATA_TUNJUK` yang sesuai dengan daftar pustaka. Selain `\citeA`, Anda bisa menggunakan perintah `\citet` dari NatBib.
 
-### Kutipan Langsung Pendek
+### _Kutipan Langsung Pendek_
 
 Kutipan pendek berisi kurang/sama dengan 40 kata. Kutipan langsung pendek diawali dengan menggunakan tanda petik buka (`` ` ``/``` `` ```/`‘`/`“`) dan diakhiri tanda petik tutup (`'`/`''`/`’`/`”`).
 
@@ -1604,19 +1695,35 @@ Kutipan pendek berisi kurang/sama dengan 40 kata. Kutipan langsung pendek diawal
 > }
 > ```
 > 
-> **Contoh**
+> **Contoh dengan APA 6 `apacite` (BibTeX)**
 > 
 > ```tex
 > Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. Menurut \citeA{soekatno-2021:konjungsi-dimana}, ``Kata penghubung `di mana' itu tidak baku dan bahkan banyak yang mengecamnya.''
 > ```
+>
+> **Contoh dengan NatBib (BibTeX atau BibLaTeX)**
 > 
+> ```tex
+> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. Menurut \citet{soekatno-2021:konjungsi-dimana}, ``Kata penghubung `di mana' itu tidak baku dan bahkan banyak yang mengecamnya.''
+> ```
+>
+> **Contoh dengan BibLaTeX**
+> 
+> ```tex
+> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. Menurut \textcite{soekatno-2021:konjungsi-dimana}, ``Kata penghubung `di mana' itu tidak baku dan bahkan banyak yang mengecamnya.''
+> ```
+>
+> **Hasil** 
+>
 > <p align="center">
 > <img width="70%" src="https://github.com/user-attachments/assets/37af2a3d-77e5-4de3-948c-26665d914439" />
 > </p>
 
-### Kutipan Langsung Panjang
+### _Kutipan Langsung Panjang_
 
-Kutipan panjang berisi lebih dari 40 kata. Kutipan langsung panjang ditulis menggunakan _block quotation_ dengan menggunakan _environment_ `quote`.
+Kutipan panjang berisi lebih dari 40 kata. Kutipan langsung panjang ditulis menggunakan _block quotation_ dengan menggunakan _environment_ `quote`. Untuk kebutuhan estetika, _template_ ini juga sudah menyediakan _environment_ `blockquote` dan `indentbquote` dengan bantuan `tcolorbox` untuk membungkus kutipan di dalam _blockquote_ yang bergaya.
+
+> Kutipan panjang yang menggunakan `blockquote` atau `indentbquote` akan tampil mirip seperti ini.
 
 #### Contoh dengan `quote`
 
@@ -1634,10 +1741,10 @@ Kutipan panjang berisi lebih dari 40 kata. Kutipan langsung panjang ditulis meng
 > }
 > ```
 > 
-> **Contoh**
+> **Contoh dengan NatBib (BibTeX atau BibLaTeX)**
 > 
 > ```tex
-> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. > \citeA{soekatno-2021:konjungsi-dimana} melontarkan pendapatnya sebagai berikut:
+> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. > \citet{soekatno-2021:konjungsi-dimana} melontarkan pendapatnya sebagai berikut:
 > 
 > \begin{quote}
 >     Kata penghubung ``di mana'' itu tidak baku dan bahkan banyak yang mengecamnya. Di sisi lain, penggunaan ``di mana'' itu sangat praktis, terutama untuk menerjemahkan teks dari bahasa Eropa, seperti bahasa Inggris, Belanda, Prancis, Jerman, dan lainnya. Kalau tanya pendapat saya, jika tidak baku sebaiknya dihindari apabila menulis teks formal. Kecuali sulit untuk tidak menggunakannya.
@@ -1650,6 +1757,40 @@ Kutipan panjang berisi lebih dari 40 kata. Kutipan langsung panjang ditulis meng
 
 #### Contoh dengan `blockquote`
 
+> [!IMPORTANT]
+> `indentbquote` adalah bagian dari `tcolorbox`. _Template_ ini sejak versi 2 tidak lagi memuat `tcolorbox` sebagai bawaan. Jika ingin menggunakannya, Anda harus memuat `tcolorbox` dulu.
+> 
+> <details>
+> <summary>Panduan</summary>
+> 
+> Buka _file_ `main.tex` dan temukan keterangan ini:
+> 
+> ```latex
+> %===========================================%
+> %     Package yang Aman untuk Dimatikan     %
+> %===========================================%
+> ```
+>
+> Kemudian hilangkan _comment_ pada `\usepackage[most]{tcolorbox}`.
+>
+> ```latex
+> % --- Text Box [On/Off] ---
+> %
+> %     Environment yang terpengaruh:
+> %     - lstcode ------┐ lstlisting yang terintegrasi tcolorbox
+> %     - lstcodecap ---┘
+> %     - blockquote ---┐ Kutipan bergaris vertikal di kiri
+> %     - indentbquote -┘
+> %     - textbox --- Kotak teks
+> %     - theorembox ---┐ Kotak teorema
+> %     - lemmabox      |
+> %     - definitionbox |
+> %     - example ------┘
+> %
+> \usepackage[most]{tcolorbox}
+> ```
+> </details>
+
 > [!NOTE]
 > Untuk penulisan ilmiah, harap tunjukkan contoh hasil di bawah ini dan tanyakan kepada dosen pembimbing Anda apakah boleh menulis kutipan dengan cara seperti ini.
 
@@ -1667,21 +1808,57 @@ Kutipan panjang berisi lebih dari 40 kata. Kutipan langsung panjang ditulis meng
 > }
 > ```
 > 
-> **Contoh**
+> **Contoh dengan NatBib (BibTeX atau BibLaTeX)**
 > 
 > ```tex
-> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. > \citeA{soekatno-2021:konjungsi-dimana} melontarkan pendapatnya sebagai berikut:
+> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. > \citet{soekatno-2021:konjungsi-dimana} melontarkan pendapatnya sebagai berikut:
 > 
 > \begin{blockquote}
 >     Kata penghubung ``di mana'' itu tidak baku dan bahkan banyak yang mengecamnya. Di sisi lain, penggunaan ``di mana'' itu sangat praktis, terutama untuk menerjemahkan teks dari bahasa Eropa, seperti bahasa Inggris, Belanda, Prancis, Jerman, dan lainnya. Kalau tanya pendapat saya, jika tidak baku sebaiknya dihindari apabila menulis teks formal. Kecuali sulit untuk tidak menggunakannya.
 > \end{blockquote}
 > ```
 > 
+> **Hasil**
+>
 > <p align="center">
 > <img width="70%" src="https://github.com/user-attachments/assets/cab079ee-ed59-4ba9-af2c-1e2621ab7c54" />
 > </p>
 
 #### Contoh dengan `indentbquote`
+
+> [!IMPORTANT]
+> `indentbquote` adalah bagian dari `tcolorbox`. _Template_ ini sejak versi 2 tidak lagi memuat `tcolorbox` sebagai bawaan. Jika ingin menggunakannya, Anda harus memuat `tcolorbox` dulu.
+> 
+> <details>
+> <summary>Panduan</summary>
+> 
+> Buka _file_ `main.tex` dan temukan keterangan ini:
+> 
+> ```latex
+> %===========================================%
+> %     Package yang Aman untuk Dimatikan     %
+> %===========================================%
+> ```
+>
+> Kemudian hilangkan _comment_ pada `\usepackage[most]{tcolorbox}`.
+>
+> ```latex
+> % --- Text Box [On/Off] ---
+> %
+> %     Environment yang terpengaruh:
+> %     - lstcode ------┐ lstlisting yang terintegrasi tcolorbox
+> %     - lstcodecap ---┘
+> %     - blockquote ---┐ Kutipan bergaris vertikal di kiri
+> %     - indentbquote -┘
+> %     - textbox --- Kotak teks
+> %     - theorembox ---┐ Kotak teorema
+> %     - lemmabox      |
+> %     - definitionbox |
+> %     - example ------┘
+> %
+> \usepackage[most]{tcolorbox}
+> ```
+> </details>
 
 > [!NOTE]
 > Untuk penulisan ilmiah, harap tunjukkan contoh hasil di bawah ini dan tanyakan kepada dosen pembimbing Anda apakah boleh menulis kutipan dengan cara seperti ini.
@@ -1700,7 +1877,7 @@ Kutipan panjang berisi lebih dari 40 kata. Kutipan langsung panjang ditulis meng
 > }
 > ```
 > 
-> **Contoh**
+> **Contoh dengan NatBib (BibTeX atau BibLaTeX)**
 > 
 > ```tex
 > Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. > \citeA{soekatno-2021:konjungsi-dimana} melontarkan pendapatnya sebagai berikut:
@@ -1710,11 +1887,14 @@ Kutipan panjang berisi lebih dari 40 kata. Kutipan langsung panjang ditulis meng
 > \end{indentbquote}
 > ```
 > 
+> **Hasil**
+>
 > <p align="center">
 > <img width="70%" src="https://github.com/user-attachments/assets/7d3de9bf-857e-4633-956c-4554ae959fe3" />
 > </p>
 
-### Kutipan Tidak Langsung Panjang dan Pendek
+
+### _Kutipan Tidak Langsung Panjang dan Pendek_
 
 Kutipan tidak langsung biasanya ditulis mengikuti seperti paragraf yang ada, serta isinya sedikit dimodifikasi agar tidak sama persis seperti kalimat aslinya.
 
@@ -1732,12 +1912,26 @@ Kutipan tidak langsung biasanya ditulis mengikuti seperti paragraf yang ada, ser
 > }
 > ```
 > 
-> **Contoh**
+> **Contoh dengan APA 6 `apacite` (BibTeX)**
 > 
 > ```tex
 > Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. Menurut \citeA{soekatno-2021:konjungsi-dimana}, kata penghubung `di mana' yang biasa mereka gunakan sebenarnya tidak baku dalam bahasa Indonesia, bahkan tidak sedikit juga yang mengecamnya.
 > ```
 > 
+> **Contoh dengan NatBib (BibTeX atau BibLaTeX)**
+> 
+> ```tex
+> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. Menurut \citet{soekatno-2021:konjungsi-dimana}, kata penghubung `di mana' yang biasa mereka gunakan sebenarnya tidak baku dalam bahasa Indonesia, bahkan tidak sedikit juga yang mengecamnya.
+> ```
+>
+> **Contoh dengan BibLaTeX**
+> 
+> ```tex
+> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. Menurut \textcite{soekatno-2021:konjungsi-dimana}, kata penghubung `di mana' yang biasa mereka gunakan sebenarnya tidak baku dalam bahasa Indonesia, bahkan tidak sedikit juga yang mengecamnya.
+> ```
+>
+> **Hasil**
+>
 > <p align="center">
 > <img width="70%" src="https://github.com/user-attachments/assets/8bb4a466-fc72-4ecc-9dbe-7e6d9f21e6e1" />
 > </p>
@@ -1745,9 +1939,9 @@ Kutipan tidak langsung biasanya ditulis mengikuti seperti paragraf yang ada, ser
 
 ## Kutipan: Sitasi Dalam Kurung
 
-Pada sitasi dalam kurung, nama penulis maupun judul (jika tanpa penulis) ditulis di akhir kutipan. Untuk memunculkan sitasi dalam kurung, gunakan perintah `\cite{KATA_TUNJUK}` dengan `KATA_TUNJUK` yang sesuai dengan daftar pustaka.
+Pada sitasi dalam kurung, nama penulis maupun judul (jika tanpa penulis) ditulis di akhir kutipan. Untuk memunculkan sitasi dalam kurung, gunakan perintah `\cite{KATA_TUNJUK}` dengan `KATA_TUNJUK` yang sesuai dengan daftar pustaka. Selain `\cite`, Anda juga bisa memakai `\citep` dari NatBib.
 
-### Kutipan Langsung Pendek
+### _Kutipan Langsung Pendek_
 
 Kutipan pendek berisi kurang/sama dengan 40 kata. Kutipan langsung pendek diawali dengan menggunakan tanda petik buka (`` ` ``/``` `` ```/`‘`/`“`) dan diakhiri tanda petik tutup (`'`/`''`/`’`/`”`).
 
@@ -1765,17 +1959,32 @@ Kutipan pendek berisi kurang/sama dengan 40 kata. Kutipan langsung pendek diawal
 > }
 > ```
 > 
-> **Contoh**
+> **Contoh dengan BibTeX**
 > 
 > ```tex
 > Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. Salah satu pecinta wikipedia dan bahasa Indonesia berpendapat, ``Kata penghubung `di mana' itu tidak baku dan bahkan banyak yang mengecamnya'' \cite{soekatno-2021:konjungsi-dimana}.
 > ```
+>
+> **Contoh dengan NatBib (BibTeX atau BibLaTeX)**
 > 
+> ```tex
+> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. Salah satu pecinta wikipedia dan bahasa Indonesia berpendapat, ``Kata penghubung `di mana' itu tidak baku dan bahkan banyak yang mengecamnya'' \citep{soekatno-2021:konjungsi-dimana}.
+> ```
+> 
+> **Contoh dengan BibLaTeX**
+> 
+> ```tex
+> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. Salah satu pecinta wikipedia dan bahasa Indonesia berpendapat, ``Kata penghubung `di mana' itu tidak baku dan bahkan banyak yang mengecamnya'' \parentcite{soekatno-2021:konjungsi-dimana}.
+> ```
+>
+> **Hasil**
+>
 > <p align="center">
 > <img width="70%" src="https://github.com/user-attachments/assets/45d6d7ce-f194-4722-b0b7-ca2a80bc0c54" />
 > </p>
 
-### Kutipan Tidak Langsung Pendek dan Panjang
+
+### _Kutipan Tidak Langsung Pendek dan Panjang_
 
 Kutipan tidak langsung biasanya ditulis mengikuti seperti paragraf yang ada, serta isinya sedikit dimodifikasi agar tidak sama persis seperti kalimat aslinya.
 
@@ -1793,15 +2002,32 @@ Kutipan tidak langsung biasanya ditulis mengikuti seperti paragraf yang ada, ser
 > }
 > ```
 > 
-> **Contoh**
+> **Contoh dengan BibTeX**
 > 
 > ```tex
 > Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. Kata penghubung `di mana' sebenarnya tidak baku dalam bahasa Indonesia, bahkan ada beberapa kalangan yang mengecamnya \cite{soekatno-2021:konjungsi-dimana}.
 > ```
+>
+> **Contoh dengan NatBib (BibTex atau BibLaTeX)**
 > 
+> ```tex
+> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. Kata penghubung `di mana' sebenarnya tidak baku dalam bahasa Indonesia, bahkan ada beberapa kalangan yang mengecamnya \citep{soekatno-2021:konjungsi-dimana}.
+> ```
+>
+> **Contoh dengan BibLaTeX**
+> 
+> ```tex
+> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. Kata penghubung `di mana' sebenarnya tidak baku dalam bahasa Indonesia, bahkan ada beberapa kalangan yang mengecamnya \parentcite{soekatno-2021:konjungsi-dimana}.
+> ```
+> 
+> **Hasil**
+>
 > <p align="center">
 > <img width="70%" src="https://github.com/user-attachments/assets/0da1c9ce-ea51-4725-aa37-af3a628f2cbe" />
 > </p>
+
+
+
 
 
 ## _Heading_
