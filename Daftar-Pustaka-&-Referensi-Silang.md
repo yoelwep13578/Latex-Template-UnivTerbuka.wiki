@@ -852,7 +852,7 @@ Langkah untuk memperoleh kode Bib dari pustaka/referensi biasanya seperti ini:
 
 Hampir semua penyedia jurnal (seperti Google Scholar, IEEE, ScienceDirect, ZoteroBib, doi2bib, Bibsonomy, BibTeX Search, Amazon, Nelson Beebe's collection, Citebay, SemanticScholar, ottobib, atau lainnya) menyediakan tombol _"Cite"_ yang berisi salinan sitasi dengan berbagai _style_ dan juga BibTeX. 
 
-Carilah opsi BibTeX untuk mendapatkan kode yang siap pakai, kemudian _paste_ ke dalam _file_ `reference.bib`. Bagi yang menggunakan BibLaTeX namun tidak menemukan kode untuk BibLaTeX, pakai saja kode BibTeX dan sesuaikan sedikit pada _entry_ dan _field_-nya seperti yang sudah dijelaskan dalam [_Entry_ BibLaTeX](#entry-biblatex) dan [Padanan _Field_ BibTeX dan BibLaTeX](#padanan-field-bibtex-ke-biblatex).
+Carilah opsi BibTeX untuk mendapatkan kode yang siap pakai, kemudian _paste_ ke dalam _file_ `reference.bib`. Bagi yang menggunakan BibLaTeX namun tidak menemukan kode untuk BibLaTeX, pakai saja kode BibTeX dan sesuaikan sedikit pada _entry_ dan _field_-nya seperti yang sudah dijelaskan dalam [_Entry_ BibLaTeX](#entry-biblatex) dan [Padanan _Field_ BibTeX ke BibLaTeX](#padanan-field-bibtex-ke-biblatex).
 
 > [!NOTE]
 > Harap periksa lagi kode yang Anda peroleh dari penyedia sumber referensinya. Beberapa di antaranya mungkin tidak memiliki kode BibTeX yang seharusnya, entah itu salah _entry_, kurang lengkap, maupun isian _field_-nya yang tidak beres.
@@ -1049,7 +1049,7 @@ Format pedoman UT tidak bertentangan dengan format LaTeX/Bib ini. Anda dapat men
 
 **Contoh BibLaTeX**
 
-_Entry_ tetap `@article`, namun `journal` diganti `journaltitle` dan `year` diganti `date`. Lihat pula [tabel padanan _field_ BibTeX dan BibLaTeX](#padanan-field-bibtex-ke-biblatex).
+_Entry_ tetap `@article`, namun `journal` diganti `journaltitle` dan `year` diganti `date`. Lihat pula [tabel padanan _field_ BibTeX ke BibLaTeX](#padanan-field-bibtex-ke-biblatex).
 
 ```bibtex
 @article{fitriani-2024:pelatihan-latex,
@@ -1723,7 +1723,7 @@ Kutipan pendek berisi kurang/sama dengan 40 kata. Kutipan langsung pendek diawal
 
 Kutipan panjang berisi lebih dari 40 kata. Kutipan langsung panjang ditulis menggunakan _block quotation_ dengan menggunakan _environment_ `quote`. Untuk kebutuhan estetika, _template_ ini juga sudah menyediakan _environment_ `blockquote` dan `indentbquote` dengan bantuan `tcolorbox` untuk membungkus kutipan di dalam _blockquote_ yang bergaya.
 
-> Kutipan panjang yang menggunakan `blockquote` atau `indentbquote` akan tampil mirip seperti ini.
+> Kutipan panjang yang menggunakan `blockquote` atau `indentbquote` akan tampil mirip seperti ini. Iya, seperti ini, yang sedang Anda lihat/baca di Markdown.
 
 #### Contoh dengan `quote`
 
@@ -1758,7 +1758,7 @@ Kutipan panjang berisi lebih dari 40 kata. Kutipan langsung panjang ditulis meng
 #### Contoh dengan `blockquote`
 
 > [!IMPORTANT]
-> `indentbquote` adalah bagian dari `tcolorbox`. _Template_ ini sejak versi 2 tidak lagi memuat `tcolorbox` sebagai bawaan. Jika ingin menggunakannya, Anda harus memuat `tcolorbox` dulu.
+> `blockquote` adalah bagian dari `tcolorbox`. _Template_ ini sejak versi 2 tidak lagi memuat `tcolorbox` sebagai bawaan. Jika ingin menggunakannya, Anda harus memuat `tcolorbox` dulu.
 > 
 > <details>
 > <summary>Panduan</summary>
@@ -1880,7 +1880,7 @@ Kutipan panjang berisi lebih dari 40 kata. Kutipan langsung panjang ditulis meng
 > **Contoh dengan NatBib (BibTeX atau BibLaTeX)**
 > 
 > ```tex
-> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. > \citeA{soekatno-2021:konjungsi-dimana} melontarkan pendapatnya sebagai berikut:
+> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. > \citet{soekatno-2021:konjungsi-dimana} melontarkan pendapatnya sebagai berikut:
 > 
 > \begin{indentbquote}
 >     Kata penghubung ``di mana'' itu tidak baku dan bahkan banyak yang mengecamnya. Di sisi lain, penggunaan ``di mana'' itu sangat praktis, terutama untuk menerjemahkan teks dari bahasa Eropa, seperti bahasa Inggris, Belanda, Prancis, Jerman, dan lainnya. Kalau tanya pendapat saya, jika tidak baku sebaiknya dihindari apabila menulis teks formal. Kecuali sulit untuk tidak menggunakannya.
@@ -1974,7 +1974,7 @@ Kutipan pendek berisi kurang/sama dengan 40 kata. Kutipan langsung pendek diawal
 > **Contoh dengan BibLaTeX**
 > 
 > ```tex
-> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. Salah satu pecinta wikipedia dan bahasa Indonesia berpendapat, ``Kata penghubung `di mana' itu tidak baku dan bahkan banyak yang mengecamnya'' \parentcite{soekatno-2021:konjungsi-dimana}.
+> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. Salah satu pecinta wikipedia dan bahasa Indonesia berpendapat, ``Kata penghubung `di mana' itu tidak baku dan bahkan banyak yang mengecamnya'' \parencite{soekatno-2021:konjungsi-dimana}.
 > ```
 >
 > **Hasil**
@@ -2017,7 +2017,7 @@ Kutipan tidak langsung biasanya ditulis mengikuti seperti paragraf yang ada, ser
 > **Contoh dengan BibLaTeX**
 > 
 > ```tex
-> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. Kata penghubung `di mana' sebenarnya tidak baku dalam bahasa Indonesia, bahkan ada beberapa kalangan yang mengecamnya \parentcite{soekatno-2021:konjungsi-dimana}.
+> Kebiasaan menggunakan ``di mana'' selayaknya \textit{``where''} sebagai kata sambung turut membawa rasa prihatin bagi beberapa kalangan. Kata penghubung `di mana' sebenarnya tidak baku dalam bahasa Indonesia, bahkan ada beberapa kalangan yang mengecamnya \parencite{soekatno-2021:konjungsi-dimana}.
 > ```
 > 
 > **Hasil**
