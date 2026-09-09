@@ -24,11 +24,17 @@ pdf// ## Tempat simpan dokumen PDF
 preset// 
 section// ## Tempat simpan bab/bagian dokumen yang dipecah-pecah
 artikelmakalah.cls ## Pemroses pengaturan
+indonesian.lbx ## Lokalisasi bib utama Bahasa Indonesia
+indonesian-apa6.lbx ## Lokalisasi bib Bahasa Indonesia untuk APA 6
+indonesian-apa.lbx ## Lokalisasi bib Bahasa Indonesia untuk APA 7
+indonesian-ieee.lbx ## Lokalisasi bib Bahasa Indonesia untuk IEEE
 glossary.tex ## Penyimpan daftar istilah (glosarium)
 main.tex :::highlight ## File utama sebagai pemersatu
 reference.bib ## Penyimpan referensi/daftar pustaka
 variable.tex ## Penyimpan data penting
 ```
+
+<p align="center"><i>Jika diagram Mermaid tidak tampil, silakan refresh/reload web ini.</i></p>
 
 - `artikelmakalah.cls`
 
@@ -322,7 +328,51 @@ _Package_ berikut sudah di-_comment_ di _file_ `main.tex` sejak awal agar tidak 
 | `listings` | Sisipan kode program (_environment_ `lstlisting`, `lstcode`; perintah `lstinline`, `inlinesnippet`). | [CTAN](https://www.ctan.org/pkg/listings) |
 | `tcolorbox` | Kotak teks (`blockquote`, `textbox`, `theorembox`, `lemmabox`, `definitionbox`, `example`, dan `lstcode`). | [CTAN](https://www.ctan.org/pkg/tcolorbox) |
 | `glossaries-extra` | Glosarium/daftar istilah. | [CTAN](https://www.ctan.org/pkg/glossaries-extra) |
- 
+
+<details>
+<summary>Tampilkan kode</summary>
+
+```latex
+%===========================================%
+%     Package yang Aman untuk Dimatikan     %
+%===========================================%
+
+% --- Sisipan Kode Program [On/Off] ---
+%
+%     Environment yang terpengaruh:
+%     - lstlisting --- Kode program berbentuk blok (codeblock)
+%     - lstcode -----┐ lstlisting yang terintegrasi tcolorbox
+%     - lstcodecap --┘
+%
+%     Perintah yang terpengaruh:
+%     - lstinline --- Kode sebaris
+%     - inlinesnippet --- Kode sebaris berwarna seperti
+%                         markdown
+%
+%\usepackage{listings}
+
+% --- Text Box [On/Off] ---
+%
+%     Environment yang terpengaruh:
+%     - lstcode ------┐ lstlisting yang terintegrasi tcolorbox
+%     - lstcodecap ---┘
+%     - blockquote ---┐ Kutipan bergaris vertikal di kiri
+%     - indentbquote -┘
+%     - textbox --- Kotak teks
+%     - theorembox ---┐ Kotak teorema
+%     - lemmabox      |
+%     - definitionbox |
+%     - example ------┘
+%
+%\usepackage[most]{tcolorbox}
+
+% --- Glosarium [On/Off] ---
+%\usepackage[automake, numberedsection=false, nopostdot, nonumberlist]{glossaries-extra}
+
+%-------------------------------------------%
+```
+</details>
+
 ### _Dipakai Tergantung Jenis Mesinnya (PDFLaTeX & LuaLaTeX)_
  
 Pilihan huruf (`mainfont`, `sansfont`, `monofont`) dimuat lewat _package_ yang berbeda tergantung mesin kompilasi yang Anda pakai. Panduan lengkap tentang tiap pilihan huruf ada di halaman [Penyetelan Dasar _Template_](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/wiki/Penyetelan-Dasar-Template).
@@ -378,6 +428,7 @@ Pilihan huruf (`mainfont`, `sansfont`, `monofont`) dimuat lewat _package_ yang b
 
 
 
+<br><br><br><br>
 <h1 align="center">Penyetelan dan Pengaktifan Bagian Dokumen <i>Template</i></h1>
 <img src="https://github.com/user-attachments/assets/e7cc08a5-a2f3-49ec-9605-80e0aa970bba" />
 
