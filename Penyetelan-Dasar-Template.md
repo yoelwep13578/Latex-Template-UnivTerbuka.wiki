@@ -1271,11 +1271,14 @@ Selayaknya LaTeX yang menjadi penerus modern dari TeX, ada pula mesin pengolah `
 
 ## Pilihan Gaya Referensi --- `bibstyle`
 
-Sebagian besar karya tulis biasanya menggunakan _APA style_, dengan edisi terbaru APA 7. Namun ada kalanya juga gaya selingkung yang masih setia dengan APA 6, termasuk Universitas Terbuka (berdasarkan pedoman MKKI4450). Pada _template_ ini, gaya sitasi dan referensi yang dipilih adalah APA 6. _Mengapa begitu?_ Karena APA 7 hanya bisa diperoleh dengan memakai BibLaTeX, serta _template_ ini tidak ditujukan untuk langsung menggunakan BibLaTeX sebagai bawaan.
+Sebagian besar karya tulis biasanya menggunakan _APA style_, dengan edisi terbaru APA 7. Namun ada kalanya juga gaya selingkung yang masih setia dengan APA 6, termasuk Universitas Terbuka (berdasarkan pedoman MKKI4450). Pada _template_ ini, gaya sitasi dan referensi yang dipilih adalah APA 6 sebagai bawaan (mesin BibTeX). Opsi `bibstyle` menentukan gaya selingkungnya, sementara opsi `biblatex` (terpisah) menentukan mesin pemrosesnya.
+
+> [!NOTE]
+> Penjelasan lengkap soal BibTeX vs BibLaTeX, perbedaan _entry_/_field_, serta seluruh perintah sitasi (`\citeA`, `\citet`, `\textcite`, dst.) ada di halaman [Daftar Pustaka & Referensi Silang](https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/wiki/Daftar-Pustaka-%26-Referensi-Silang). Bagian ini hanya merangkum opsi `bibstyle`/`biblang` di _document class_.
 
 ### _American Psychological Association 6th Edition_ --- `bibstyle=apa6`
 
-Format lawas yang dirilis tahun 2009 dan masih banyak dipakai meski sudah ada versi baru. APA 6 biasa dipakai untuk karya tulis yang berhubungan dengan ilmu sosial, psikologi, bisnis, dan pendidikan.
+Format lawas yang dirilis tahun 2009 dan masih banyak dipakai meski sudah ada versi baru. APA 6 biasa dipakai untuk karya tulis yang berhubungan dengan ilmu sosial, psikologi, bisnis, dan pendidikan. Ini adalah gaya bawaan _template_, memakai mesin BibTeX dengan _file_ gaya `apacite`.
 
 **Contoh Hasil**
 
@@ -1286,7 +1289,7 @@ Format lawas yang dirilis tahun 2009 dan masih banyak dipakai meski sudah ada ve
 ### _American Psychological Association 7th Edition_ --- `bibstyle=apa`
 
 > [!NOTE]
-> APA 7 tidak bisa digunakan di `bibtex` karena tidak didukung oleh `apacite`. Jika memilih ini, gaya selingkung sitasi & referensinya akan memakai APA 6.
+> APA 7 tidak didukung oleh `apacite`, sehingga hanya bisa diperoleh dengan menambahkan setelan `biblatex` (mesin BibLaTeX) bersamaan dengan `bibstyle=apa`. Tanpa `biblatex`, gaya selingkungnya akan otomatis kembali ke APA 6.
 
 Edisi yang terbaru sejak 2019 untuk menyederhanakan aturan dari APA 6 dan dibuat lebih sah untuk dipakai merujuk media di era digital.
 
@@ -1298,7 +1301,10 @@ Edisi yang terbaru sejak 2019 untuk menyederhanakan aturan dari APA 6 dan dibuat
 
 ### _Institute of Electrical and Electronics Engineers_ --- `bibstyle=ieee`
 
-Gaya sitasi dan referensi yang dipakai untuk menulis karya tulis yang berhubungan dengan teknik dan teknologi, seperti teknik elektro, ilmu komputer, teknologi informasi, dan robotika.
+Gaya sitasi dan referensi yang dipakai untuk menulis karya tulis yang berhubungan dengan teknik dan teknologi, seperti teknik elektro, ilmu komputer, teknologi informasi, dan robotika. Ada dua jalur pemrosesan:
+
+- **Tanpa `biblatex`** (mesin BibTeX): memakai _file_ gaya `IEEEtranN` bersama paket `natbib`, sehingga tetap bisa menyebut nama penulis dalam sitasi naratif (mis. "Sucipto [1]") meski daftar pustaka tetap bernomor.
+- **Dengan `biblatex`** (mesin BibLaTeX): memakai `style=ieee` bawaan BibLaTeX, dengan `natbib=true` tetap aktif sehingga perintah `natbib` (`\citet`, `\citep`, dst.) tetap bisa dipakai berdampingan dengan perintah _native_ BibLaTeX (`\textcite`, `\parencite`, dst.).
 
 **Contoh Hasil**
 
