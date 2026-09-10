@@ -316,9 +316,6 @@ variable.tex ## Penyimpan data penting
 | `float` | Mengontrol penempatan objek _float_ (gambar, tabel) dengan lebih presisi. | [CTAN](https://www.ctan.org/pkg/float) |
 | `apacite` | Gaya sitasi dan daftar pustaka APA (bawaan _template_). | [CTAN](https://www.ctan.org/pkg/apacite) |
  
-> [!NOTE]
-> `apacite` adalah gaya selingkung referensi bawaan. _File_ `main.tex` juga menyediakan pilihan untuk gaya selingkung referensi IEEE (`cite` + `\bibliographystyle{ieeetr}`) yang nonaktif secara bawaan. Anda tinggal tukar saja bagian mana yang di-_comment_ jika ingin mengganti gaya sitasinya.
- 
 ### _Opsional (Nonaktif Bawaan)_
  
 _Package_ berikut sudah di-_comment_ di _file_ `main.tex` sejak awal agar tidak memberatkan _template_. Anda tinggal hilangkan _comment_-nya (tanda persen di depan) untuk mengaktifkan fitur yang dibutuhkan.
