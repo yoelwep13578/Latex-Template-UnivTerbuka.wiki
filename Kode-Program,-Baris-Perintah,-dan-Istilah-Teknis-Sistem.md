@@ -429,3 +429,30 @@ get_temp() {
 > <p align="center">
 > <img width="70%" src="https://github.com/user-attachments/assets/653985b2-93d5-4baa-9d7b-b2a7703b78a3" />
 > </p>
+
+
+## Code Block Listing Berintegrasi Tcolorbox
+
+### Polosan
+
+Environment `lstcode`
+
+### Disertai Keterangan
+
+Environment `lstcodecap`
+
+
+
+<br><br><br>
+
+# Pendekorasian Kode Program
+
+## Listing: Kode Berwarna dengan Syntax Highlighting sesuai Bahasa Program
+
+## Listing: Kode Bernomor
+
+Style `numbered`
+
+## LST Code: Kode Bernomor 
+
+Style `lstcodenumbered`
