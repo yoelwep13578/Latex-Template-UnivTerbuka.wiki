@@ -146,7 +146,7 @@ Pada _template_ ini, APA 6 (`bibstyle=apa6`) dipilih sebagai setelan bawaan.
 ```
 </details>
 
-Bagi yang mau menggunakan APA 6 dengan BibTeX di _template_ ini, tambahkan setelan `biblatex` di dalam _document class_ `artikelmakalah`.
+Bagi yang mau menggunakan APA 6 dengan BibLaTeX di _template_ ini, tambahkan setelan `biblatex` di dalam _document class_ `artikelmakalah`.
 
 <details>
 <summary>Perintah yang dijalankan di LaTeX murni</summary>
