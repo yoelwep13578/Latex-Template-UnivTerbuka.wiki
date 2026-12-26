@@ -1,20 +1,42 @@
-# Istilah Sistem dan Baris Perintah
+> [!IMPORTANT]
+> Perubahan di _template_ versi 2:
+> - Perintah `\verbinlinesnippet{}` dihapus karena tidak stabil. Gunakan `\inlinesnippet{}` sebagai gantinya.
+> - Sisipan blok kode program yang berintegrasi dengan `tcolorbox`. Dapat digunakan dengan _environment_:
+>   - `lstcode` untuk blok kode tanpa keterangan
+>   - `lstcodecap` untuk blok kode yang disertai keterangan
+> - Style kode bernomor
+>   - `[style=numbered]` hanya untuk _environment_ `lstlisting`
+>   - `[style=lstcodenumbered]` hanya untuk _environment_ `lstcode` dan `lstcodecap`
 
-## _Inline_: Cara Klasik dengan `\texttt`, `\verb`, atau `\lstinline`
+# Istilah Sistem, Baris Perintah, dan Kode Sebaris
 
-Cara yang paling klasik untuk menyisipkan istilah sistem atau baris perintah yang ramah untuk dilihat & disalin adalah dengan memakai perintah `\texttt`.
+## Teks _Monospace_ Polos (`\texttt{}`)
+
+Perintah `\texttt` digunakan untuk menulis istilah sistem atau baris perintah yang ramah untuk dilihat & disalin.
+
+**Contoh**
 
 ```tex
-Sistem operasi Linux berbasis/berturunan dari Debian umumnya menggunakan \texttt{apt} sebagai pengelola paket aplikasinya. Dalam \texttt{apt}, daftar repositori kumpulan aplikasi tersimpan di \texttt{/etc/apt/sources.list}. Rutinitas yang perlu dilakukan setelah beres menginstal sistem operasi ini adalah memperbarui daftar kesediaan aplikasi dengan menjalankan perintah \texttt{sudo apt update}, kemudian memperbarui semua aplikasi ke versi yang lebih baru dengan perintah \texttt{sudo apt upgrade}. Perhatikan bahwa di sini kita tidak lagi memakai \texttt{apt-get} karena perintah itu sudah ketinggalan zaman.
+Sistem operasi Linux berbasis/berturunan dari Debian umumnya menggunakan \texttt{apt} 
+sebagai pengelola paket aplikasinya. Dalam \texttt{apt}, daftar repositori kumpulan 
+aplikasi tersimpan di \texttt{/etc/apt/sources.list}. Rutinitas yang perlu dilakukan 
+setelah beres menginstal sistem operasi ini adalah memperbarui daftar kesediaan 
+aplikasi dengan menjalankan perintah \texttt{sudo apt update}, kemudian memperbarui 
+semua aplikasi ke versi yang lebih baru dengan perintah \texttt{sudo apt upgrade}. 
+Perhatikan bahwa di sini kita tidak lagi memakai \texttt{apt-get} karena perintah itu 
+sudah ketinggalan zaman.
 ```
 
 <p align="center">
 <img width="70%" src="https://github.com/user-attachments/assets/44f7cc56-742c-4962-a7ca-0996b43f45c2" />
 </p>
 
-Perintah `\texttt` hanya mengubah _font_-nya menjadi _monospace_, tetapi tidak mengisolasi karakter yang memicu bentrok dengan bahasa kode LaTeX. Cara lain untuk menyisipkan istilah sistem atau baris perintah yang ramah untuk dilihat & disalin adalah dengan menggunakan perintah `\verb`.
+> [!NOTE]
+> Perintah `\texttt` hanya mengubah _font_-nya menjadi _monospace_, tetapi tidak mengisolasi karakter yang memicu bentrok dengan bahasa kode LaTeX. Cara lain untuk menyisipkan istilah sistem atau baris perintah yang ramah untuk dilihat & disalin adalah dengan menggunakan perintah `\verb`.
 
-Perintah \verb (_verbatim_) sangat berguna untuk menuliskan karakter khusus (seperti garis miring, tanda persen, atau _backslash_) tanpa perlu menggunakan _escape character_. Namun, kekurangannya adalah tidak mendukung pemutusan baris (_no word-wrap_). Jika perintah yang Anda tulis terlalu panjang hingga melewati batas margin, teks tersebut akan terus memanjang ke samping keluar dari kertas.
+## Teks _Monospace_ yang Aman dengan Karakter Kode LaTeX (`\verb`)
+
+Perintah \verb (_verbatim_) dipakai untuk menuliskan karakter khusus (seperti #, %, \, ~) tanpa perlu meng-_escape character_ (seperti `\#`, `\%`, `\textbackslash`, `\textasciitilde`). Namun, kekurangannya adalah tidak mendukung pemutusan baris (_no word-wrap_). Jika perintah yang Anda tulis terlalu panjang hingga melewati batas margin, teks tersebut akan terus memanjang ke samping keluar dari kertas.
 
 > **Format `\verb`**
 > ```tex
@@ -22,39 +44,68 @@ Perintah \verb (_verbatim_) sangat berguna untuk menuliskan karakter khusus (sep
 > ```
 > Simbol `|` digunakan sebagai _delimiter_. Jika _delimiter_ ini bentrok dengan kode Anda, Anda dapat menggantinya dengan karakter lain (kanan kiri harus sama).
 
+**Contoh**
+
 ```tex
-Untuk mengamankan \textit{server}, Anda bisa mengatur hak akses pada berkas konfigurasi kunci dengan perintah \verb|chmod 600 ~/.ssh/id_rsa|. Selain itu, periksa juga apakah layanan SSH sudah berjalan dengan memantau log pada berkas \verb|/var/log/auth.log|. Perhatikan bahwa perintah \verb|systemctl status ssh| harus memberikan hasil berupa \verb|active (running)| agar koneksi jarak jauh dapat dilakukan.
+Untuk mengamankan \textit{server}, Anda bisa mengatur hak akses pada berkas konfigurasi 
+kunci dengan perintah \verb|chmod 600 ~/.ssh/id_rsa|. Selain itu, periksa juga apakah 
+layanan SSH sudah berjalan dengan memantau log pada berkas \verb|/var/log/auth.log|. 
+Perhatikan bahwa perintah \verb|systemctl status ssh| harus memberikan hasil berupa 
+\verb|active (running)| agar koneksi jarak jauh dapat dilakukan.
 ```
 
 <p align="center">
 <img width="70%" src="https://github.com/user-attachments/assets/8eab6a80-f368-4b7a-b079-cd34f68e1bc0" />
 </p>
 
-Berdasarkan kelemahan perintah _inline verbatim_ di atas, cara terbaik untuk mengatasi kelemahan tersebut adalah menggunakan perintah `\lstinline`. Perintah `\lstinline` adalah solusi terbaik jika Anda harus menuliskan perintah _terminal_ atau baris kode yang sangat panjang, sebab akan melakukan pemutusan baris (_word-wrap_) jika teks sudah mencapai margin kanan, sehingga dokumen tetap terlihat rapi.
+## Teks _Monospace_ yang Aman dengan Karakter Kode LaTeX dan Bisa Memutus Kata (`\lstinline`) ![listings](https://img.shields.io/badge/listings-package?style=flat-square&logo=hackthebox&logoColor=white&color=darkslatewhite)
 
-> **Format `\lstinline`**
+Jika kurang suka dengan kelemahan perintah _inline verbatim_ di atas, Anda bisa menggunakan perintah `\lstinline` untuk menuliskan perintah _terminal_ atau baris kode yang sangat panjang. Teks yang sudah panjang mencapai margin kanan akan di-_wrap_/diputus supaya dokumen tetap terlihat rapi.
+
+> **Format `\lstinline` dengan _Delimiter_**
 > ```tex
 > \lstinline| ... |
 > ```
 > Simbol `|` digunakan sebagai _delimiter_. Jika _delimiter_ ini bentrok dengan kode Anda, Anda dapat menggantinya dengan karakter lain (kanan kiri harus sama).
 
+> **Format `\lstinline` Lain**
+> ```tex
+> \lstinline{...}
+> ```
+
+**Contoh**
+
 ```tex
-Dalam pengelolaan Docker, terkadang kita perlu membersihkan semua sumber daya yang tidak terpakai (seperti kontainer yang berhenti, jaringan yang tidak digunakan, dan cache pembuatan citra) dengan menjalankan perintah yang cukup panjang yaitu \lstinline|docker system prune --all --force --volumes|. Jika Anda ingin melihat penggunaan penyimpanan secara detail per kontainer, Anda bisa menggunakan perintah \lstinline|docker container ls --size --format "table {{.ID}}\t{{.Names}}\t{{.Size}}"|
+Dalam pengelolaan Docker, terkadang kita perlu membersihkan semua sumber daya yang 
+tidak terpakai (seperti kontainer yang berhenti, jaringan yang tidak digunakan, dan 
+cache pembuatan citra) dengan menjalankan perintah yang cukup panjang yaitu 
+\lstinline|docker system prune --all --force --volumes|. Jika Anda ingin melihat 
+penggunaan penyimpanan secara detail per kontainer, Anda bisa menggunakan perintah 
+\lstinline|docker container ls --size --format "table {{.ID}}\t{{.Names}}\t{{.Size}}"|
 ```
 
 <p align="center">
 <img width="70%" src="https://github.com/user-attachments/assets/ba927048-3986-4230-87ff-a5b31d3f73fb" />
 </p>
 
-## _Inline_: _Markdown's Style_
+## Teks _Monospace_ Berbungkus Kotak Seperti _Markdown_ (`\inlinesnippet{}`)
 
 > [!CAUTION]
 > `\verbinlinesnippet` dan `\inlinesnippet` tidak mendukung _word-wrap_. Jadi, perhatikan panjang baris perintah yang Anda masukkan dengan hasil yang tampil di PDF kompilasi LaTeX supaya baris perintah tidak menembus margin kertas.
 
 Istilah sistem dan baris perintah yang ditampilkan akan di-_highlight_ sehingga tampilannya seolah-olah mirip _markdown_ `seperti teks ini`. Untuk memakainya, gunakan perintah `\verbinlinesnippet` atau `\inlinesnippet`.
 
+**Contoh**
+
 ```tex
-Sistem operasi Linux berbasis/berturunan dari Debian umumnya menggunakan \inlinesnippet{apt} sebagai pengelola paket aplikasinya. Dalam \inlinesnippet{apt}, daftar repositori kumpulan aplikasi tersimpan di \inlinesnippet{/etc/apt/sources.list}. Rutinitas yang perlu dilakukan setelah beres menginstal sistem operasi ini adalah memperbarui daftar kesediaan aplikasi dengan menjalankan perintah \inlinesnippet{sudo apt update}, kemudian memperbarui semua aplikasi ke versi yang lebih baru dengan perintah \inlinesnippet{sudo apt upgrade}. Perhatikan bahwa di sini kita tidak lagi memakai \inlinesnippet{apt-get} karena perintah itu sudah ketinggalan zaman.
+Sistem operasi Linux berbasis/berturunan dari Debian umumnya menggunakan 
+\inlinesnippet{apt} sebagai pengelola paket aplikasinya. Dalam \inlinesnippet{apt}, 
+daftar repositori kumpulan aplikasi tersimpan di \inlinesnippet{/etc/apt/sources.list}. 
+Rutinitas yang perlu dilakukan setelah beres menginstal sistem operasi ini adalah 
+memperbarui daftar kesediaan aplikasi dengan menjalankan perintah 
+\inlinesnippet{sudo apt update}, kemudian memperbarui semua aplikasi ke versi yang 
+lebih baru dengan perintah \inlinesnippet{sudo apt upgrade}. Perhatikan bahwa di sini 
+kita tidak lagi memakai \inlinesnippet{apt-get} karena perintah itu sudah ketinggalan zaman.
 ```
 
 <p align="center">
@@ -63,14 +114,16 @@ Sistem operasi Linux berbasis/berturunan dari Debian umumnya menggunakan \inline
 
 
 
-# Kode Program
+<br><br>
 
-## _Code Block Verbatim_
+# Blok Kode
 
-_Verbatim_ adalah cara paling dasar untuk menampilkan teks apa adanya. Semua karakter khusus akan ditampilkan persis seperti yang Anda ketik, menggunakan _font monospace_ tanpa pemrosesan warna atau nomor baris.
+## _Verbatim_
+
+_Environment_ `verbatim` digunakan untuk menampilkan teks apa adanya dengan sederhana, menggunakan _font monospace_, dan tidak ada pemrosesan warna atau nomor baris.
 
 > [!NOTE]
-> _Environment_ `verbatim` tidak mendukung _word-wrap_.
+> _Environment_ `verbatim` tidak mendukung pemutusan baris/_word-wrap_. Perhatikan lagi kode yang ditulis agar jangan terlalu lebar sampai menembus margin.
 
 > **Format**
 > ```tex
@@ -80,10 +133,13 @@ _Verbatim_ adalah cara paling dasar untuk menampilkan teks apa adanya. Semua kar
 > ```
 > `TAB` atau `SPACE` akan ikut terbaca sebagai bagian dari kode. Anda perlu menggeser kodenya ke paling kiri, bahkan jika _environment_ `verbatim` sedang ber-_indent_ jauh.
 > ```tex
+>         % misalnya indent sampai segini
 >         \begin{verbatim}
 > ...
 >         \end{verbatim}
 > ```
+
+**Contoh**
 
 ```tex
 Lihatlah log/jejak perintah di bawah ini.
@@ -103,11 +159,25 @@ total 8.0K
 <img width="70%" src="https://github.com/user-attachments/assets/a22c3dab-edfb-4bba-9f74-2d74c6885b32" />
 </p>
 
-## _Code Block Listings_ ![listings](https://img.shields.io/badge/listings-package?style=flat-square&logo=hackthebox&logoColor=white&color=darkslatewhite)
 
-_Listings_ memiliki fitur yang lebih profesional seperti bingkai, nomor baris, dan pewarnaan sintaks kode.
+## _Listing_ ![listings](https://img.shields.io/badge/listings-package?style=flat-square&logo=hackthebox&logoColor=white&color=darkslatewhite)
 
-### Polosan (_Plain Text_): Tanpa Keterangan
+_Listings_ bisa memiliki bingkai/_frame_, nomor baris, dan pewarnaan sintaks kode tergantung pengaturan yang diinginkan.
+
+> <picture>
+> <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/e56df807-3841-4c26-868d-9886b6b1fd0b" />
+> <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/9cfe7a43-02f9-41b3-80dd-ba5c5881ff53" />
+> <img width="16" />
+> </picture>
+> Pengaturan Bawaan _Template_
+>
+> - Bingkai atas-bawah (`frame={top|bottom}`)
+> - Margin kiri (`xleftmargin=24pt`)
+> - Margin kanan (`xrightmargin=24pt`)
+> - Bagian atas dan bawah berjarak (`aboveskip=\baselineskip`, `belowskip=.9\baselineskip`)
+> - Teks keterangan di bawah (`captionpos=b`)
+
+### _Listing Tanpa Keterangan_
 
 > **Format**
 > ```tex
@@ -119,10 +189,13 @@ _Listings_ memiliki fitur yang lebih profesional seperti bingkai, nomor baris, d
 > `TAB` atau `SPACE` akan ikut terbaca sebagai bagian dari kode. Anda perlu menggeser kodenya ke paling kiri, bahkan jika _environment_ `lstlisting` sedang ber-_indent_ jauh.
 > 
 > ```tex
+>         % misalnya indent segini
 >         \begin{lstlisting}
 > ...
 >         \end{lstlisting}
 > ```
+
+**Contoh**
 
 ```tex
 Lihatlah isi konfigurasi di bawah ini.
@@ -142,7 +215,7 @@ server-utama
 <img width="70%" src="https://github.com/user-attachments/assets/e7d8d122-3d0f-47a8-8057-12021b805010" />
 </p>
 
-### Polosan (_Plain Text_): Dengan Keterangan
+### _Listing yang Disertai Keterangan_
 
 > **Format**
 > ```tex
@@ -155,10 +228,13 @@ server-utama
 > 
 > `TAB` atau `SPACE` akan ikut terbaca sebagai bagian dari kode. Anda perlu menggeser kodenya ke paling kiri, bahkan jika _environment_ `lstlisting` sedang ber-_indent_ jauh.
 > ```tex
+>         % misalnya indent segini
 >         \begin{lstlisting}
 > ...
 >         \end{lstlisting}
 > ```
+
+Contoh
 
 ```tex
 Lihatlah \autoref{code:port-firewall-terbuka}.
@@ -175,7 +251,7 @@ Lihatlah \autoref{code:port-firewall-terbuka}.
 <img width="70%" src="https://github.com/user-attachments/assets/8a941c16-b2fd-4994-9e81-e239c5522728" />
 </p>
 
-### Polosan (_Plain Text_): Dengan Keterangan dan Sumber
+### _Listing yang Disertai Keterangan dan Sumber_
 
 > **Format**
 > ```tex
@@ -190,10 +266,13 @@ Lihatlah \autoref{code:port-firewall-terbuka}.
 > 
 > `TAB` atau `SPACE` akan ikut terbaca sebagai bagian dari kode. Anda perlu menggeser kodenya ke paling kiri, bahkan jika _environment_ `lstlisting` sedang ber-_indent_ jauh.
 > ```tex
+>         % misalnya indent segini
 >         \begin{lstlisting}
 > ...
 >         \end{lstlisting}
 > ```
+
+Contoh
 
 ```tex
 Lihatlah \autoref{code:port-firewall-terbuka}.
@@ -220,16 +299,16 @@ data:    Mon, 27 Aug 2012 00:33:00 GMT two
 > [!CAUTION]
 > Dalam aturan penulisan karya tulis ilmiah, sumber kode harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia kode di dalam daftar pustaka, kemudian referensikan silang di dalam `\lstsource` dengan perintah:
 > 
-> - `\citeA` untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
+> - `\citeA` (apacite), `\citet` (natbib), atau `\textcite` (biblatex murni) untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
 > - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
-> - `\citeNP` untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024
+> - `\citeNP` (apacite), `\citealp` (natbib), atau `\nptextcite` (biblatex murni) untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024
 > 
 > **Contoh di `reference.bib`: Sumber Kode dari GitHub Gist**
 > ```tex
 > @online{jlank-2012:sample-log-output,
 >     author = {John Lancaster},
 >     year = 2012,
->     month = {Agustus},
+>     month = aug,
 >     day = 27,
 >     title = {Sample log output},
 >     publisher = {GitHub Gist},
@@ -253,31 +332,166 @@ data:    Mon, 27 Aug 2012 00:33:00 GMT two
 > data:    Mon, 27 Aug 2012 00:33:00 GMT two
 > ...97 more lines
 > \end{lstlisting}
-> \lstsource{\citeNP{jlank-2012:sample-log-output}}
+> \lstsource{\citeNP{jlank-2012:sample-log-output}} %<-- referensi silang sumber
 > ```
 > 
 > <p align="center">
 > <img width="70%" src="https://github.com/user-attachments/assets/2f511b1f-29fa-44d8-9ff9-a166381dd238" />
 > </p>
 
-### _Syntax-Highlighted_ Berdasarkan Bahasa Kode: Tanpa Keterangan
+## _Listing_ Berintegrasi _Tcolorbox_
+
+### Polosan
+
+Environment `lstcode`
+
+### Disertai Keterangan
+
+Environment `lstcodecap`
+
+
+
+<br><br>
+
+# Pendekorasian Kode Program
+
+## Kode Berwarna dengan Penyorotan Sintaks sesuai Bahasa Program
+
+Tambahkan pengaturan `language` di dalam bagian bertanda siku `[]` seperti format ini.
 
 > **Format**
 > ```tex
-> \begin{lstlisting}[language=BAHASA_PROGRAM]
+> \begin{lstlisting}[language={BAHASA_PROGRAM}]
 > ...
 > \end{lstlisting}
 > ```
-> 
-> - Isilah `BAHASA_PROGRAM` dengan bahasa program yang sesuai dengan kode Anda.
-> 
-> `TAB` atau `SPACE` akan ikut terbaca sebagai bagian dari kode. Anda perlu menggeser kodenya ke paling kiri, bahkan jika _environment_ `lstlisting` sedang ber-_indent_ jauh.
-> 
-> ```tex
->         \begin{lstlisting}
-> ...
->         \end{lstlisting}
-> ```
+>
+> `BAHASA_PROGRAM` diisi dengan nama bahasa pemrograman. 
+
+- Ada nama bahasa program yang bisa ditulis langsung. Misalnya ingin memakai penyorotan sintaks bahasa HTML, maka dapat ditulis `[language={HTML}]` di pengaturan _Listing_.
+- Ada nama bahasa program yang perlu ditulis `[DIALEK]NAMA`. Misalnya ingin memakai penyorotan sintaks bahasa LaTeX dan memakai dialek TeX, maka dapat ditulis `[language={[TeX]LaTeX}]` di pengaturan _Listing_.
+
+Bahasa pemrograman (dan dialeknya) yang didukung dan yang ditambahkan _template_ ini dapat dilihat pada tabel di bawah ini.
+
+<details>
+<summary>Tabel bahasa pemrograman yang tersedia dalam bawaan <code>lstlisting</code></summary>
+<div align="center">
+
+| Dialek | Bahasa Program |
+| -----: | :------------- |
+| R/2 4.3, R/2 5.0, R/3 3.1, R/3 4.6C, **R/3 6.10** | ABAP |
+| - | ACM |
+| - | ACMscript |
+| - | ACSL |
+| **2005**, 83, 95 | Ada |
+| 60, **68** | Algol |
+| - | Ant |
+| Motorola68k, riscv, x86masm | Assembler |
+| **gnu**, POSIX | Awk |
+| - | bash |
+| **Visual** | Basic |
+| **ANSI**, Handel, Objective, Sharp | C |
+| 11, ANSI, GNU, **ISO**, Visual | C++ |
+| **light**, Objective | Caml |
+| - | CIL |
+| - | Clean |
+| - | CMake |
+| 1974, **1985**, ibm | Cobol |
+| - | Comal 80 |
+| **WinXP** | command.com |
+| - | Comsol |
+| - | csh |
+| - | Delphi |
+| - | Eiffel |
+| - | Elan |
+| - | elisp |
+| - | erlang |
+| - | Euphoria |
+| 03, 08, 18, 77, 90, **95** | Fortran |
+| - | GAP |
+| - | GCL |
+| - | Gnuplot |
+| - | Go |
+| - | hansl |
+| - | Haskell |
+| - | HTML |
+| empty, **CORBA** | IDL |
+| - | Inform |
+| empty, **AspectJ** | Java |
+| - | JVMIS |
+| - | ksh |
+| - | Lingo |
+| empty, **Auto** | Lisp |
+| - | LLVM |
+| - | Logo |
+| 5.0, 5.1, 5.2, **5.3** | Lua |
+| empty, **gnu** | make |
+| 1.0, **11.0**, 3.0, 5.2 | Mathematica |
+| empty, 5.1 | Matlab |
+| - | Mercury |
+| - | MetaPost |
+| - | Miranda |
+| - | Mizar |
+| - | ML |
+| - | Modula-2 |
+| - | MuPAD |
+| - | NASTRAN |
+| - | Oberon-2 |
+| **decorative**, **OMG** | OCL |
+| - | Octave |
+| - | OORexx |
+| - | Oz |
+| Borland6, **Standard**, XSC | Pascal |
+| - | Perl |
+| - | PHP |
+| - | PL/I |
+| - | PostScript |
+| - | Plasm |
+| - | Prolog |
+| - | POV |
+| - | PSTricks |
+| - | Promela |
+| - | R |
+| **2**, 3 | Python |
+| empty, **VM/XA** | Rexx |
+| - | Reduce |
+| - | Ruby |
+| - | RSL |
+| - | SAS |
+| empty, PLUS | S |
+| - | Scilab |
+| empty, 3.0 | Scala |
+| - | SHELXL |
+| - | sh |
+| - | SPARQL |
+| **67**, CII, DEC, IBM | Simula |
+| - | Swift |
+| - | SQL |
+| empty, **tk** | tcl |
+| AllLaTeX, common, LaTeX, **plain**, primitive | TeX |
+| - | Verilog |
+| - | VBScript |
+| **97** | VRML |
+| empty, **AMS** | VHDL |
+| - | XSLT |
+| - | XML |
+
+_Sumber: Dokumentasi The Listings Package v1.11 bagian 2.4_
+
+</div>
+</details>
+
+<details>
+<summary>Tabel bahasa program tambahan <code>lstlisting</code> yang ditambahkan <i>template</i> ini</summary>
+
+| Bahasa Program Tambahan | Penulis |
+| ----------------------- | ------- |
+| JavaScript              | [ghammock](https://github.com/ghammock/LaTeX_Listings_JavaScript_ES6) |
+| Rust                    | [denki](https://github.com/denki/listings-rust) |
+
+</details>
+
+**Contoh: Bahasa Python**
 
 ```tex
 Lihatlah kode di bawah ini.
@@ -301,155 +515,8 @@ print(hitung_rata_rata('data_mahasiswa.csv'))
 <img width="70%" src="https://github.com/user-attachments/assets/20e20601-7041-406d-9eb7-95d7c0ad7044" />
 </p>
 
-### _Syntax-Highlighted_ Berdasarkan Bahasa Kode: Dengan Keterangan
 
-> **Format**
-> ```tex
-> \begin{lstlisting}[language=BAHASA_PROGRAM, caption={ISI_KETERANGAN}, label={KATA_TUNJUK}]
-> ...
-> \end{lstlisting}
-> ```
-> - Isilah `BAHASA_PROGRAM` dengan bahasa program yang sesuai dengan kode Anda.
-> - Isilah `ISI_KETERANGAN` dengan keterangan kode.
-> - Isilah `KATA_TUNJUK` dengan nama untuk direferensikan silang. Biasanya diawali dengan `code:` seperti `code:nama`
-> 
-> `TAB` atau `SPACE` akan ikut terbaca sebagai bagian dari kode. Anda perlu menggeser kodenya ke paling kiri, bahkan jika _environment_ `lstlisting` sedang ber-_indent_ jauh.
-> ```tex
->         \begin{lstlisting}
-> ...
->         \end{lstlisting}
-> ```
-
-```tex
-Lihatlah \autoref{code:struktur-percabangan}.
-
-\begin{lstlisting}[language=C++, caption={Implementasi Struktur Percabangan C++}, label={code:struktur-percabangan}]
-#include <iostream>
-using namespace std;
-
-int main() {
-    int angka;
-    cout << "Masukkan angka: ";
-    cin >> angka;
-
-    if (angka % 2 == 0) {
-        cout << "Angka genap" << endl;
-    } else {
-        cout << "Angka ganjil" << endl;
-    }
-    return 0;
-}
-\end{lstlisting}
-```
-
-<p align="center">
-<img width="70%" src="https://github.com/user-attachments/assets/7c5d3454-318b-4a7c-8c5c-00c39db9de28" />
-</p>
-
-### _Syntax-Highlighted_ Berdasarkan Bahasa Kode: Dengan Keterangan dan Sumber
-
-> **Format**
-> ```tex
-> \begin{lstlisting}[language=BAHASA_PROGRAM, caption={ISI_KETERANGAN}, label={KATA_TUNJUK}]
-> ...
-> \end{lstlisting}
-> \lstsource{SUMBER}
-> ```
-> - Isilah `BAHASA_PROGRAM` dengan bahasa program yang sesuai dengan kode Anda.
-> - Isilah `ISI_KETERANGAN` dengan keterangan kode.
-> - Isilah `KATA_TUNJUK` dengan nama untuk direferensikan silang. Biasanya diawali dengan `code:` seperti `code:nama`
-> - Isilah `SUMBER` dengan sumber perolehan kodenya.
-> 
-> `TAB` atau `SPACE` akan ikut terbaca sebagai bagian dari kode. Anda perlu menggeser kodenya ke paling kiri, bahkan jika _environment_ `lstlisting` sedang ber-_indent_ jauh.
-> ```tex
->         \begin{lstlisting}
-> ...
->         \end{lstlisting}
-> ```
-
-```tex
-Lihatlah \autoref{code:baca-temperatur}.
-
-\begin{lstlisting}[language=sh, caption={Pembacaan Data Temperatur CPU}, label={code:baca-temperatur}]
-# Function to get temperature for target
-get_temp() {
-  if [[ "$target" == "allCPU" ]]; then
-    sensors | grep -i 'Package id 0' | awk '{gsub(/\+/, "", $4); printf "%d", $4}'
-  elif [[ "$target" == "overall" ]]; then
-    sensors acpitz-acpi-0 | awk -F'[+:]' '/temp1/ {print $3}' | awk '{printf "%d", $1}'
-  else
-    sensors | grep -i "Core $target" | awk '{gsub(/\+/, "", $3); printf "%d", $3}'
-  fi
-}
-\end{lstlisting}
-\lstsource{\url{https://github.com/yoelwep13578/Resource-Viewer-Plasma-Widget}}
-```
-
-<p align="center">
-<img width="70%" src="https://github.com/user-attachments/assets/69166f1c-8663-4d71-9b33-f5c6789b92de" />
-</p>
-
-> [!CAUTION]
-> Dalam aturan penulisan karya tulis ilmiah, sumber kode harus dimasukkan ke dalam daftar pustaka. Untuk memenuhi aturan ini, Anda dapat menuliskan situs/sumber penyedia kode di dalam daftar pustaka, kemudian referensikan silang di dalam `\lstsource` dengan perintah:
-> 
-> - `\citeA` untuk memunculkan `NAMA (TAHUN)`. Contoh: Fitriani (2024)
-> - `\citeauthor` untuk memunculkan `NAMA` saja. Contoh: Fitriani
-> - `\citeNP` untuk memunculkan `NAMA, TAHUN`. Contoh: Fitriani, 2024
-> 
-> **Contoh di `reference.bib`: Sumber Kode dari GitHub**
-> ```tex
-> @online{yoeru-2024:resource-viewer,
->     author = {Yoeru},
->     year = 2024,
->     title = {{Resource-Viewer-Plasma-Widget}},
->     publisher = {GitHub},
->     url = {https://github.com/yoelwep13578/Resource-Viewer-Plasma-Widget}
-> }
-> ```
-> 
-> **Contoh di Isian Dokumen**
-> ```tex
-> Lihatlah \autoref{code:baca-temperatur}.
-> 
-> \begin{lstlisting}[language=sh, caption={Pembacaan Data Temperatur CPU}, label={code:baca-temperatur}]
-> # Function to get temperature for target
-> get_temp() {
->   if [[ "$target" == "allCPU" ]]; then
->     sensors | grep -i 'Package id 0' | awk '{gsub(/\+/, "", $4); printf "%d", $4}'
->   elif [[ "$target" == "overall" ]]; then
->     sensors acpitz-acpi-0 | awk -F'[+:]' '/temp1/ {print $3}' | awk '{printf "%d", $1}'
->   else
->     sensors | grep -i "Core $target" | awk '{gsub(/\+/, "", $3); printf "%d", $3}'
->   fi
-> }
-> \end{lstlisting}
-> \lstsource{\citeNP{yoeru-2024:resource-viewer}}
-> ```
-> 
-> <p align="center">
-> <img width="70%" src="https://github.com/user-attachments/assets/653985b2-93d5-4baa-9d7b-b2a7703b78a3" />
-> </p>
-
-
-## Code Block Listing Berintegrasi Tcolorbox
-
-### Polosan
-
-Environment `lstcode`
-
-### Disertai Keterangan
-
-Environment `lstcodecap`
-
-
-
-<br><br><br>
-
-# Pendekorasian Kode Program
-
-## Listing: Kode Berwarna dengan Syntax Highlighting sesuai Bahasa Program
-
-## Listing: Kode Bernomor
+## Kode Bernomor
 
 Style `numbered`
 
